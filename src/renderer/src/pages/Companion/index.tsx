@@ -52,13 +52,14 @@ function CompanionPage(): React.JSX.Element {
   const [showCorners, setShowCorners] = useState(false);
   const hasCaption = !!subtitle?.text;
 
-  // При перетаскивании меняем только размеры области. Markdown при этом
-  // не разбирается заново, положение и масштаб модели не меняются.
+  // С обеих сторон убираем столько, сколько ушло за ближайший край экрана.
+  // Дальше min-width удерживает ширину, и текст уходит за край вместе с моделью.
   useEffect(() => {
     const frame = captionRef.current;
     if (!hasCaption || !frame) return undefined;
-    return window.electronCompanion.onSubtitleInsets((insets) => {
-      frame.style.inset = insets.map((n) => `${n}px`).join(' ');
+    return window.electronCompanion.onSubtitleInsets(([top, right, bottom, left]) => {
+      frame.style.inset = `${top}px 0 ${bottom}px`;
+      frame.style.width = `calc(100% - ${2 * Math.max(left, right)}px)`;
     });
   }, [hasCaption]);
 
@@ -209,7 +210,11 @@ function CompanionPage(): React.JSX.Element {
     (async (): Promise<void> => {
       try {
         const saved = await window.electronAvatar.getTransform();
-        if (saved) engine.setModelTransform(saved);
+        if (disposed) return;
+        if (saved) {
+          engine.setModelTransform(saved);
+          container.style.setProperty('--avatar-scale', String(engine.getModelTransform().scale));
+        }
       } catch (err) {
         console.error('[Companion] Failed to restore transform:', err);
       }
@@ -239,12 +244,17 @@ function CompanionPage(): React.JSX.Element {
       {/* React-оверлей соседствует с канвасом, который движок добавляет в этот же
           контейнер, — тот же паттерн, что на Home (canvas-container + оверлеи). */}
       {subtitle?.text && (
-        <div ref={captionRef} className={classes.captionFrame}>
+        <div
+          ref={captionRef}
+          className={classes.captionFrame}
+          style={{ fontSize: subtitle.fontSize }}
+        >
           <SubtitlesOverlay
             text={subtitle.text}
             hiding={subtitle.hiding}
             fontSize={subtitle.fontSize}
             color={subtitle.color}
+            bottomOffset="20px"
           />
         </div>
       )}

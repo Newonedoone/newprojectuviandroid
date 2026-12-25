@@ -23,7 +23,7 @@ services you already use, like Google Calendar and Spotify. Run AI models
 locally, use your own API keys for cloud services or combine the two.
 
 <p align="center">
-  <img src=".github/images/companion.webp" width="820" alt="Uvi in companion mode, with the avatar standing on the macOS Dock beside the main window">
+  <img src=".github/images/companion-demo.webp" width="832" alt="Uvi speaks and gestures beside the main window. The window minimizes, and Uvi is dragged to the center of the desktop and flashes a peace sign.">
 </p>
 
 ## Highlights

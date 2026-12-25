@@ -23,6 +23,14 @@
 .captionFrame {
   position: absolute;
   inset: 0;
+  margin-inline: auto;
+
+  // Оцениваем размер модели по короткой стороне кадра и масштабу камеры.
+  // Для крупного плана ограничиваем эту оценку половиной ширины окна.
+  $model-width: min(50%, 65vmin * var(--avatar-scale, 1));
+  // С учётом полей SubtitlesOverlay (по 8%) из 14em под текст остаётся около 12em.
+  min-width: min(100%, max(14em, $model-width));
+  overflow-wrap: anywhere;
   pointer-events: none;
 }
 
