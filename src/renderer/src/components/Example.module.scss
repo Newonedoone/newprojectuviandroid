@@ -1,0 +1,16 @@
+@use '@renderer/assets/styles/mantine' as mantine;
+
+.title {
+  // light-dark function is handled by PostCSS
+  font-size: mantine.rem(100px);
+  font-weight: 900;
+  letter-spacing: mantine.rem(-2px);
+
+  @include mantine.light {
+    background-color: red;
+  }
+
+  @include mantine.dark {
+    background-color: blue;
+  }
+}

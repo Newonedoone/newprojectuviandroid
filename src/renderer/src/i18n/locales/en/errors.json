@@ -1,0 +1,26 @@
+{
+  "pipeline": {
+    "module": {
+      "stt": "Speech-to-text (STT)",
+      "llm": "LLM",
+      "tts": "Text-to-speech (TTS)"
+    },
+    "notConfiguredTitle": "{{module}} is not configured",
+    "disabledTitle": "{{module}} is turned off",
+    "errorTitle": "{{module}} error",
+    "notConfigured": {
+      "stt": "Voice conversations need a speech-to-text provider to hear you.",
+      "llm": "Replies need an LLM provider.",
+      "tts": "Speaking replies out loud needs a text-to-speech provider."
+    },
+    "disabled": {
+      "stt": "The speech-to-text module is switched off, so your voice isn't heard right now.",
+      "llm": "The LLM module is switched off, so there are no replies right now.",
+      "tts": "The text-to-speech module is switched off, so replies aren't spoken out loud right now."
+    },
+    "pickProvider": "Pick a provider in the Modules section to continue.",
+    "turnOnQuestion": "Turn it back on?",
+    "turnOn": "Turn on",
+    "openModules": "Open Modules"
+  }
+}

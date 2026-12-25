@@ -1,0 +1,96 @@
+{
+  "wizardTitle": "Assistente de configuração",
+  "invite": {
+    "text": "Oi! Eu sou a Uvi 👋 Ainda não consigo ouvir nem falar — uma configuração rapidinha resolve isso."
+  },
+  "welcome": {
+    "intro": "Conexão de provedores de IA para a audição (reconhecimento de fala), o modelo de linguagem e a voz (síntese de fala). {{providers}} à escolha, incluindo locais (Ollama / LM Studio ou seu próprio servidor).",
+    "providers_one": "{{count}} provedor",
+    "providers_other": "{{count}} provedores",
+    "recommended": "Recomendado",
+    "recommendedHint": "Provedores comprovados para a melhor qualidade e a menor latência: ElevenLabs para a audição e a voz, mais um modelo de linguagem à sua escolha. Dá para começar de graça e trocar de provedor a qualquer momento.",
+    "minimal": "Mínimo",
+    "minimalHint": "O jeito mais rápido de começar a conversar. Um provedor da lista de suportados para o modelo de linguagem. Comece a conversar por texto agora mesmo — audição e voz podem ser conectadas depois.",
+    "manual": "Configuração manual",
+    "manualHint": "Escolha qualquer provedor da lista de suportados para cada módulo: audição, modelo de linguagem e voz.",
+    "skip": "Pular"
+  },
+  "manual": {
+    "intro": "Configure cada módulo no seu ritmo: a lista mostra o que já está funcionando. Você pode voltar a qualquer momento pelo “Assistente de configuração” na seção Módulos.",
+    "guidance": {
+      "stt": "Transforma sua voz em texto. Quanto mais rápido o reconhecimento, mais cedo a resposta começa.",
+      "llm": "Prefira modelos rápidos e multimodais com suporte a ferramentas — habilidades, conectores e outros recursos de agente dependem delas.",
+      "tts": "A voz com que as respostas soam. Provedores com síntese em streaming dão o menor atraso até você ouvi-la."
+    },
+    "notConfigured": "Não configurado",
+    "configure": "Configurar",
+    "back": "Voltar",
+    "done": "Concluído"
+  },
+  "rec": {
+    "errors": {
+      "unauthorized": "O provedor rejeitou esta chave de API. Confira e tente de novo.",
+      "unreachable": "Não foi possível falar com o provedor. Verifique sua conexão com a internet e tente de novo.",
+      "restricted": "Esta chave está restrita e não tem acesso aos recursos necessários. No ElevenLabs, crie uma chave com “Restrict Key” desativado."
+    },
+    "steps": {
+      "voice": "Voz",
+      "finish": "Conclusão"
+    },
+    "success": {
+      "title": "Tudo pronto!",
+      "body": "Audição, mente e voz já estão no lugar. Diga um oi.",
+      "sayHi": "Dizer oi no Início"
+    },
+    "variant": {
+      "separate": "Chaves separadas",
+      "openrouter": "Uma chave do OpenRouter"
+    },
+    "el": {
+      "intro": "O ElevenLabs cuida tanto da audição (reconhecimento de fala, {{sttModel}}) quanto da voz ({{ttsModel}}). O modelo de linguagem é conectado à parte, no próximo passo. Dá para começar de graça: o ElevenLabs e alguns provedores de modelo de linguagem oferecem uso gratuito.",
+      "noAccount": "Ainda não tem conta?",
+      "createKey": "Crie uma chave em elevenlabs.io",
+      "restrictHint": "Ao criar a chave, desative a opção “Restrict Key”: caso contrário, a chave não terá acesso ao reconhecimento e à síntese de fala.",
+      "keyLabel": "Chave de API do ElevenLabs"
+    },
+    "or": {
+      "intro": "O OpenRouter cobre audição ({{sttModel}}), modelo de linguagem ({{llmModel}}) e voz ({{ttsModel}}), os três módulos com uma única chave compartilhada. Precisa de saldo carregado."
+    },
+    "voice": {
+      "intro": "Escolha a voz com que as respostas vão soar. As vozes vêm da sua biblioteca do ElevenLabs — dá para trocar a qualquer momento em Módulos.",
+      "introOpenRouter": "Escolha a voz com que as respostas vão soar ou cole o voice_id de uma voz do ElevenLabs. Dá para trocar a qualquer momento em Módulos.",
+      "loading": "Carregando sua biblioteca de vozes…",
+      "voiceLabel": "Voz",
+      "voicePlaceholder": "Escolha uma voz",
+      "voiceIdLabel": "ID da voz",
+      "voiceIdHint": "Não foi possível carregar a biblioteca de vozes — cole manualmente um voice_id do ElevenLabs."
+    },
+    "llm": {
+      "intro": "Escolha um provedor para o modelo de linguagem entre os recomendados com a menor latência. Dá para trocar a qualquer momento em Módulos.",
+      "providerPlaceholder": "Escolha um provedor",
+      "why": {
+        "openrouter": "O OpenRouter dá acesso a centenas de modelos com uma chave só. Aqui ele roda o {{model}} e precisa de saldo carregado.",
+        "gemini": "{{model}} direto do Google: um dos modelos mais rápidos com visão e chamada de ferramentas. O nível gratuito basta para começar.",
+        "alibaba": "{{model}} na Alibaba Cloud: rápido e estável, com visão e chamada de ferramentas. Os modelos Qwen têm uma cota gratuita nos primeiros 90 dias."
+      },
+      "createKey": "Crie uma chave em {{site}}",
+      "keyLabel": "Chave de API do {{provider}}"
+    },
+    "finish": {
+      "intro": "Pronto para aplicar. O assistente adiciona entradas próprias de provedor e as torna ativas — seus provedores existentes ficam intocados.",
+      "switchWarning": "Os provedores ativos de {{modules}} serão trocados pelas entradas do assistente. Você pode voltar atrás a qualquer momento em Módulos.",
+      "outro": "Esta configuração é um ponto de partida comprovado: quando você se sentir à vontade com os provedores, escolha qualquer um dos {{count}} suportados em Módulos.",
+      "apply": "Aplicar configuração"
+    },
+    "continue": "Continuar",
+    "back": "Voltar"
+  },
+  "to": {
+    "intro": "Escolha o provedor de IA para o LLM.",
+    "modelIntro": "Escolha um modelo adequado na lista abaixo.",
+    "subtitlesHint": "As respostas também aparecerão sobre o avatar — na tela inicial e na janela do companheiro. Tamanho e cor: Configurações → Aparência.",
+    "success": {
+      "body": "Tudo pronto para conversar por texto. Diga um oi. A audição e a voz podem ser adicionadas a qualquer momento em Módulos ou com o Assistente de configuração."
+    }
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "title": "Configurações",
+  "tabs": {
+    "security": "Segurança",
+    "voice": "Voz",
+    "appearance": "Aparência",
+    "privacy": "Privacidade",
+    "tools": "Ferramentas",
+    "api": "API"
+  },
+  "language": {
+    "ariaLabel": "Idioma da interface"
+  },
+  "security": {
+    "permissionsTitle": "Permissões",
+    "approvalPolicyLabel": "Política de aprovação",
+    "policy": {
+      "ask": "Perguntar sempre",
+      "balanced": "Equilibrada",
+      "autonomous": "Autônoma"
+    },
+    "policyHint": "Controla quando o companheiro pede confirmação antes de executar uma ação (ferramenta). <b>Perguntar sempre</b> confirma cada ação. <b>Equilibrada</b> executa ações seguras automaticamente e pergunta nas sensíveis ou perigosas. <b>Autônoma</b> executa tudo sem pedir confirmação.",
+    "allowlistTitle": "Ferramentas sempre permitidas",
+    "allowlistEmpty": "Nenhuma ferramenta sempre permitida por enquanto. Quando o companheiro pedir para executar uma ação, escolher <b>Permitir sempre</b> no diálogo de confirmação adiciona a ferramenta aqui: ela passa a executar sem perguntar, independentemente da política de aprovação acima.",
+    "toolColumn": "Ferramenta",
+    "removeToolTooltip": "Remover das sempre permitidas",
+    "removeToolAria": "Remover {{name}} das sempre permitidas",
+    "fileAccessTitle": "Acesso a arquivos",
+    "fileAccessHint": "Pastas das quais o companheiro pode ler. As ações de arquivo (ler um arquivo, listar uma pasta, buscar por nome) só funcionam dentro dessas pastas: tudo fora delas fica fora de alcance. Na política Equilibrada, a leitura ainda pede confirmação, a menos que você a permita sempre.",
+    "folderPlaceholder": "Caminho de uma pasta",
+    "chooseFolder": "Escolher uma pasta",
+    "addFolderError": "Não foi possível adicionar a pasta.",
+    "rootsEmpty": "Nenhuma pasta permitida por enquanto — o companheiro não consegue ler arquivo nenhum. Adicione uma pasta acima para liberar a leitura ali.",
+    "pathColumn": "Caminho",
+    "removeFolderTooltip": "Remover pasta",
+    "removeFolderAria": "Remover {{path}}"
+  },
+  "voice": {
+    "voiceTitle": "Voz",
+    "bargeIn": {
+      "label": "Interrupção por voz (modo contínuo)",
+      "description": "Permite interromper o companheiro começando a falar enquanto ele responde — só no modo de escuta contínua (SEMPRE). A detecção é conservadora para o companheiro não se cortar com a própria voz, então pode ser preciso falar com clareza. Não afeta o botão Parar nem o “Aperte para falar”.",
+      "sensitivityLabel": "Sensibilidade da interrupção",
+      "low": "Baixa",
+      "medium": "Média",
+      "high": "Alta",
+      "sensitivityHint": "Sensibilidade mais alta interrompe com mais facilidade, mas pode disparar com ruído de fundo ou com a própria voz do companheiro. Mais baixa é mais robusta, mas exige fala mais clara e longa para interromper."
+    },
+    "wakeWord": {
+      "label": "Palavra de ativação (modo contínuo)",
+      "description": "No modo de escuta contínua (SEMPRE), o companheiro só reage a frases que começam com uma palavra de ativação — ex.: “Uvi, como está o tempo?” — e ignora todo o resto em silêncio. Digite uma palavra de ativação abaixo para ativar. O “Aperte para falar” e o atalho do companheiro não são afetados.",
+      "namesLabel": "Palavra de ativação (pode ter várias)",
+      "namesPlaceholder": "ex.: Uvi, Querida",
+      "namesHint": "Você pode listar várias palavras de ativação separadas por vírgula: o companheiro reage a qualquer uma delas. Vale qualquer idioma, e a correspondência tolera pequenos erros do reconhecimento de fala, então variações da palavra também são reconhecidas. Palavras comuns (como “Querida”) também funcionam, mas qualquer fala que comece com elas vai acionar o companheiro.",
+      "nameRequired": "Adicione pelo menos uma palavra de ativação: sem ela, o companheiro não tem a que reagir."
+    },
+    "speakers": {
+      "title": "Reconhecimento de quem fala",
+      "label": "Reconhecer quem fala pela voz",
+      "description": "Permite ao companheiro saber quem está falando pela voz: cada fala é comparada com as vozes salvas localmente, e o nome reconhecido é anexado à mensagem. Para ensinar uma voz nova, é só pedir — ex.: “memorize a voz do meu amigo Alex” — e deixar o Alex dizer algumas palavras.",
+      "modelMissing": "O arquivo do modelo de reconhecimento de voz está faltando nesta instalação, então o reconhecimento de quem fala não pode funcionar.",
+      "savedTitle": "Vozes salvas",
+      "savedEmpty": "Nenhuma voz salva por enquanto. As vozes são adicionadas conversando com o companheiro: peça para ele memorizar uma voz, deixe a pessoa dizer algumas palavras e ela aparece aqui.",
+      "nameColumn": "Nome",
+      "samplesColumn": "Amostras",
+      "forgetTooltip": "Esquecer esta voz",
+      "forgetAria": "Esquecer a voz de {{name}}"
+    }
+  },
+  "appearance": {
+    "themeTitle": "Tema",
+    "light": "Claro",
+    "dark": "Escuro",
+    "system": "Sistema",
+    "subtitles": {
+      "title": "Legendas",
+      "enable": {
+        "label": "Mostrar legendas sobre o avatar",
+        "description": "As respostas aparecem como legendas na parte de baixo da área do avatar: na tela inicial e na janela do companheiro. Só a última resposta é mostrada; textos longos se dissolvem no topo."
+      },
+      "fontSize": "Tamanho da fonte",
+      "fontColor": "Cor da fonte",
+      "autoHide": {
+        "label": "Ocultar legendas após a resposta",
+        "description": "Quando ativado, as legendas somem após o atraso definido abaixo assim que uma resposta termina. Quando desativado, a última resposta permanece na tela até a próxima."
+      },
+      "hideDelay": "Atraso para ocultar (segundos)"
+    }
+  },
+  "privacy": {
+    "title": "Estatísticas de uso",
+    "analytics": {
+      "label": "Enviar estatísticas de uso anônimas",
+      "description": "Nos ajuda a entender quantas pessoas usam o aplicativo e com que frequência ele é aberto. São enviados apenas a versão do aplicativo, o sistema operacional e o idioma da interface, vinculados a um identificador aleatório."
+    }
+  },
+  "tools": {
+    "title": "Ferramentas integradas",
+    "hint": "Escolha quais ferramentas integradas o companheiro pode usar. Funciona com modelos que suportam ferramentas (function calling).",
+    "all": {
+      "label": "Usar ferramentas integradas",
+      "description": "Desativado, o companheiro usa só as ferramentas dos conectores. Suas escolhas abaixo são mantidas."
+    },
+    "columns": {
+      "tool": "Ferramenta",
+      "risk": "Risco",
+      "description": "O que faz",
+      "enabled": "Ativa"
+    },
+    "groups": {
+      "screen": "Tela",
+      "web": "Web",
+      "files-read": "Leitura de arquivos",
+      "files-write": "Alteração de arquivos",
+      "apps": "Apps e links",
+      "memory": "Memória",
+      "time": "Hora e agendamento",
+      "system": "Área de transferência e sistema",
+      "messengers": "Arquivos de mensageiros e da API",
+      "other": "Outras"
+    },
+    "items": {
+      "take_screenshot": "Faz uma captura de tela para ver o que está nela.",
+      "web_search": "Pesquisa informações atuais na internet.",
+      "web_fetch": "Abre uma página da web e lê o texto dela.",
+      "download_file": "Baixa um arquivo de um link para uma pasta permitida.",
+      "read_file": "Lê arquivos de texto e documentos: PDF, Word, Excel e outros.",
+      "list_dir": "Mostra o conteúdo de uma pasta.",
+      "search_files": "Encontra arquivos pelo nome.",
+      "search_in_files": "Encontra texto dentro de arquivos e documentos.",
+      "read_image": "Vê arquivos de imagem.",
+      "write_file": "Cria arquivos de texto, reescreve ou adiciona texto ao final.",
+      "edit_file": "Altera uma parte de um arquivo de texto.",
+      "delete_file": "Move arquivos para a lixeira.",
+      "move_file": "Move e renomeia arquivos e pastas.",
+      "copy_file": "Copia arquivos e pastas.",
+      "create_folder": "Cria pastas.",
+      "open_url": "Abre links no navegador.",
+      "open_path": "Abre arquivos e pastas no app padrão.",
+      "open_app": "Abre apps pelo nome.",
+      "show_in_folder": "Mostra um arquivo ou pasta no gerenciador de arquivos.",
+      "remember": "Salva fatos na memória de longo prazo.",
+      "recall": "Procura na memória de longo prazo.",
+      "update_user": "Atualiza as informações sobre você (USER.md).",
+      "get_time": "Consulta a data e a hora atuais.",
+      "set_reminder": "Cria lembretes únicos.",
+      "schedule_task": "Agenda tarefas para depois ou com repetição.",
+      "list_scheduled": "Mostra os lembretes e tarefas agendados.",
+      "wait": "Faz uma pausa de até 30 segundos antes da próxima etapa.",
+      "clipboard_read": "Lê a área de transferência.",
+      "clipboard_write": "Copia texto para a área de transferência.",
+      "system_info": "Consulta o sistema operacional, a memória e o espaço livre em disco.",
+      "save_attachment": "Salva arquivos recebidos em mensageiros ou pela API.",
+      "send_file": "Envia arquivos para chats de mensageiros ou de volta pela API.",
+      "compact_conversation": "Resume uma conversa longa para liberar contexto.",
+      "load_skill": "Abre as instruções de uma habilidade quando o pedido corresponde a ela."
+    }
+  },
+  "api": {
+    "title": "Acesso via API",
+    "status": {
+      "running": "Em execução",
+      "error": "Erro",
+      "stopped": "Parado"
+    },
+    "enable": {
+      "label": "Ativar servidor de API",
+      "description": "Permite que ferramentas e scripts externos falem com o companheiro por HTTP: envie um POST com uma mensagem (e arquivos opcionais) para o endpoint abaixo, e ela é tratada como um turno normal de conversa."
+    },
+    "startError": "O servidor não conseguiu iniciar: {{error}}",
+    "portLabel": "Porta",
+    "endpointHint": "O endpoint é <code>POST http://127.0.0.1:{{port}}/v1/message</code>. Envie JSON {message, voice?} ou multipart/form-data com arquivos anexos.",
+    "lan": {
+      "label": "Permitir acesso pela rede local",
+      "description": "Aceita solicitações de outros dispositivos da sua rede local (celulares, hubs de automação, outras máquinas), não só deste computador."
+    },
+    "lanWarning": "As solicitações usam HTTP puro, sem criptografia. Deixe desligado, a menos que você confie na rede.",
+    "tokenLabel": "Token de acesso",
+    "tokenPlaceholder": "Gerado na primeira vez que o servidor é ativado",
+    "copyToken": "Copiar token",
+    "regenerate": "Gerar novo",
+    "exampleLabel": "Exemplo de solicitação",
+    "copyExample": "Copiar solicitação"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "loadingAvatar": "Carregando avatar…",
+  "loadingAvatarAria": "Carregando avatar",
+  "loadError": "Não foi possível carregar o modelo",
+  "companion": {
+    "starting": "Iniciando o companheiro…",
+    "running": "Modo companheiro ativo",
+    "runningHint": "O avatar vive em uma janela separada sobre a área de trabalho. Aperte “Parar companheiro” para trazê-lo de volta."
+  },
+  "session": {
+    "new": "Nova sessão",
+    "waitReply": "Espere a resposta atual terminar"
+  },
+  "edit": {
+    "start": "Editar posição e escala (arraste para girar, botão direito ou Shift+arrastar para mover na vertical, roda do mouse para escalar)",
+    "startAria": "Editar posição",
+    "save": "Salvar posição e escala",
+    "saveAria": "Salvar posição",
+    "exit": "Sair sem salvar",
+    "reset": "Restaurar a posição padrão",
+    "resetAria": "Restaurar posição",
+    "help": "Como funciona a edição",
+    "helpAria": "Como funciona a edição",
+    "helpModal": {
+      "title": "Edição da posição do avatar",
+      "intro": "Ajuste como o avatar aparece no quadro: gire, mova para cima ou para baixo, aproxime ou afaste. A conversa fica pausada enquanto você edita.",
+      "rotateLabel": "Girar",
+      "rotateBody": "Segure o botão esquerdo do mouse e arraste: para os lados gira o avatar, para cima e para baixo inclina.",
+      "moveLabel": "Mover para cima ou para baixo",
+      "moveBody": "Arraste com o botão direito do mouse, ou segure Shift e arraste com o esquerdo: o avatar acompanha o cursor.",
+      "zoomLabel": "Zoom",
+      "zoomBody": "Gire a roda do mouse (ou role no trackpad) para aproximar ou afastar o avatar.",
+      "saveLabel": "Salvar",
+      "saveBody": "O botão de disquete no canto superior direito guarda a posição atual e sai do modo de edição.",
+      "resetLabel": "Restaurar",
+      "resetBody": "Devolve o avatar ao enquadramento padrão. Você continua no modo de edição e pode seguir ajustando.",
+      "exitLabel": "Sair sem salvar",
+      "exitBody": "A seta no canto superior esquerdo sai do modo de edição e desfaz as alterações não salvas."
+    }
+  },
+  "controlBar": {
+    "status": {
+      "standby": "EM ESPERA",
+      "ready": "PRONTA",
+      "noProvider": "NÃO CONFIGURADO",
+      "llmDisabled": "DESLIGADO",
+      "transcribing": "TRANSCREVENDO…",
+      "thinking": "PENSANDO…",
+      "speaking": "FALANDO…",
+      "micError": "ERRO DE MICROFONE",
+      "editing": "EDITANDO…"
+    },
+    "setupHint": "Clique para abrir o Assistente de configuração",
+    "disabledHint": "Clique para ligar de novo",
+    "stop": "Parar",
+    "micOff": "Desligar o microfone",
+    "micOn": "Ligar o microfone",
+    "micAria": "Microfone",
+    "pttTooltip": "Modo “Aperte para falar” (PTT) — toque para ativar o modo contínuo",
+    "alwaysTooltip": "Modo contínuo — toque para ativar o “Aperte para falar”",
+    "ptt": "PTT",
+    "always": "SEMPRE",
+    "hold": "Segure (Espaço)",
+    "send": "Enviar"
+  },
+  "mute": {
+    "voiceOffTooltip": "Voz desligada — toque para ativar",
+    "voiceOnTooltip": "Voz ligada — toque para silenciar",
+    "enableVoice": "Ativar voz",
+    "muteVoice": "Silenciar voz"
+  }
+}

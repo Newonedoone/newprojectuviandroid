@@ -1,0 +1,84 @@
+{
+  "title": "スケジューラー",
+  "addTask": "タスクを追加",
+  "empty": "予定されたタスクはまだありません。",
+  "errors": {
+    "load": "タスクの読み込みに失敗しました: {{error}}",
+    "run": "タスクの実行に失敗しました: {{error}}",
+    "delete": "タスクの削除に失敗しました: {{error}}",
+    "save": "タスクの保存に失敗しました: {{error}}",
+    "create": "タスクの作成に失敗しました: {{error}}",
+    "titleRequired": "タイトルを入力してください。",
+    "pickDateTime": "日付と時刻を選択してください。",
+    "invalidDateTime": "日付と時刻が正しくありません。",
+    "futureTime": "未来の時刻を選択してください。",
+    "intervalMin": "間隔は 1 以上にしてください。",
+    "pickTime": "時刻を選択してください。",
+    "dayOfMonthRange": "日付は 1〜31 の範囲で指定してください。"
+  },
+  "notice": {
+    "running": "「{{title}}」を実行します。",
+    "busy": "コンパニオンは今、手が離せないか、LLM プロバイダーが未設定です。少し経ってからもう一度お試しください。"
+  },
+  "editor": {
+    "addTitle": "タスクを追加",
+    "addHint": "ここでタスクを追加できるほか、コンパニオンに頼んで登録してもらうこともできます。",
+    "editTitle": "タスクを編集",
+    "titleLabel": "タイトル",
+    "titlePlaceholder": "例: ニュースダイジェスト",
+    "instructionsLabel": "指示",
+    "instructionsHint": "タスクの実行時に何をさせますか？空欄なら、ただのリマインダーになります。",
+    "instructionsPlaceholder": "例: 今日の主要ニュースを Web で検索して要約し、ノートに保存して。",
+    "oneTime": "1 回のみ",
+    "recurring": "繰り返し",
+    "when": "日時",
+    "whenPlaceholder": "日付と時刻を選択",
+    "repeatEvery": "繰り返し間隔",
+    "unit": "単位",
+    "onWeekday": "曜日",
+    "onDayOfMonth": "日にち（毎月）",
+    "startingAt": "起点",
+    "atTime": "時刻",
+    "startingAtHint": "サイクルの起点を揃えます。初回の実行は、今以降で最初に来るスロットです。",
+    "create": "作成"
+  },
+  "units": {
+    "minute_other": "分",
+    "hour_other": "時間",
+    "day_other": "日",
+    "week_other": "週間",
+    "month_other": "か月"
+  },
+  "card": {
+    "recurring": "繰り返し",
+    "done": "完了",
+    "scheduled": "予定済み",
+    "runNow": "今すぐ実行",
+    "runAria": "タスクを今すぐ実行",
+    "deleteTask": "タスクを削除",
+    "next": "次回 {{rel}}",
+    "every": {
+      "minute_other": "{{count}} 分ごと",
+      "hour_other": "{{count}} 時間ごと",
+      "day_other": "{{count}} 日ごと",
+      "week_other": "{{count}} 週間ごと",
+      "month_other": "{{count}} か月ごと"
+    },
+    "fromTime": "{{every}}（{{time}} から）",
+    "everyHourAt": "毎時 {{minutes}} 分",
+    "atTime": "{{every}} {{time}}",
+    "onWeekdayAt": "{{every}}、{{weekday}} {{time}}",
+    "onDayAt": "{{every}}、{{day}} 日 {{time}}",
+    "relative": {
+      "dueNow": "まもなく",
+      "lessMin": "1 分以内",
+      "min": "{{count}} 分後",
+      "hours": "{{count}} 時間後",
+      "days": "{{count}} 日後"
+    }
+  },
+  "deleteModal": {
+    "title": "タスクを削除",
+    "body": "タスク <b>{{title}}</b> を削除しますか？今後は実行されなくなります。"
+  }
+}

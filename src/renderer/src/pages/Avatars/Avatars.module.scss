@@ -1,0 +1,59 @@
+// Сетка карточек каталога аватаров. Превью — статичный PNG (офскрин-рендер),
+// без живого three.js: карточка дешёвая независимо от размера каталога.
+
+.previewSection {
+  position: relative;
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  // Тёмная ветка — dark-6: карточка живёт на --app-surface-card,
+  // и подложка превью ушла на ступень НИЖЕ неё — медиа-область читается
+  // «углублением», а не ещё одной плашкой поверх карточки.
+  background: light-dark(var(--mantine-color-gray-1), var(--mantine-color-dark-6));
+  overflow: hidden;
+}
+
+.previewImage {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+// Кликабельный слой превью: настоящая кнопка (UnstyledButton) поверх
+// картинки/лоадера открывает модалку подробностей — фокус по Tab и Enter/Space
+// бесплатно, без вложенности button-в-button. Ховер-подсветки нет (решение
+// владельца), только cursor: pointer; фокусное кольцо приносит сам UnstyledButton.
+.previewButton {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  cursor: pointer;
+}
+
+// Галочка «выбрано» поверх превью — над кликабельным слоем.
+.selectedBadge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 2;
+}
+
+// Кнопка удаления поверх превью — над кликабельным слоем, чтобы клик по ней не
+// открывал модалку (без stopPropagation).
+.deleteButton {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 2;
+}
+
+// Превью в модалке подробностей: тот же фон, что у карточки; картинка внутри —
+// до 400px высотой, по центру, без растяжения по ширине.
+.detailsPreview {
+  display: flex;
+  justify-content: center;
+  background: light-dark(var(--mantine-color-gray-1), var(--mantine-color-dark-6));
+  border-radius: var(--mantine-radius-md);
+  overflow: hidden;
+}

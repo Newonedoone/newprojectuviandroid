@@ -1,0 +1,26 @@
+{
+  "pipeline": {
+    "module": {
+      "stt": "Reconhecimento de fala (STT)",
+      "llm": "LLM",
+      "tts": "Síntese de fala (TTS)"
+    },
+    "notConfiguredTitle": "O módulo “{{module}}” não está configurado",
+    "disabledTitle": "O módulo “{{module}}” está desligado",
+    "errorTitle": "Erro no módulo “{{module}}”",
+    "notConfigured": {
+      "stt": "Para conversar por voz, é preciso um provedor de reconhecimento de fala que ouça você.",
+      "llm": "Para responder, é preciso um provedor de LLM.",
+      "tts": "Para falar as respostas em voz alta, é preciso um provedor de síntese de fala."
+    },
+    "disabled": {
+      "stt": "O módulo de reconhecimento de fala está desligado. Agora sua voz não é ouvida.",
+      "llm": "O módulo de LLM está desligado. Por enquanto não há respostas.",
+      "tts": "O módulo de síntese de fala está desligado. Agora as respostas não são faladas em voz alta."
+    },
+    "pickProvider": "Escolha um provedor na seção Módulos para continuar.",
+    "turnOnQuestion": "Quer ligar de novo?",
+    "turnOn": "Ligar",
+    "openModules": "Abrir Módulos"
+  }
+}

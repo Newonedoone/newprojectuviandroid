@@ -1,0 +1,20 @@
+Uvi character and default avatar
+
+Kin created the Uvi character design and 3D model.
+https://www.artstation.com/kinbulger3
+
+The character design, 3D model (default.vrm) and rendered preview (default.png)
+are licensed under Creative Commons Attribution-NonCommercial 4.0 International
+(CC BY-NC 4.0).
+https://creativecommons.org/licenses/by-nc/4.0/
+
+You may use, modify and share these works for noncommercial purposes, including
+separately from the Uvi app. When sharing the original or an adaptation, credit
+Kin, include the license or a link to it, indicate any changes and keep
+previous change notices.
+
+The Uvi project updated the model's metadata and rendered the preview.
+
+The license does not grant trademark rights or imply endorsement by Kin or
+the Uvi project. See the full terms, including the disclaimer of warranties,
+at https://creativecommons.org/licenses/by-nc/4.0/legalcode.en

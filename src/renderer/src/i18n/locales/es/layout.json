@@ -1,0 +1,135 @@
+{
+  "appName": "UVI",
+  "appTagline": "Compañero de voz con IA",
+  "nav": {
+    "home": "Inicio",
+    "modules": "Módulos",
+    "avatars": "Avatares",
+    "character": "Personaje",
+    "scheduler": "Planificador",
+    "connectors": "Conectores",
+    "skills": "Habilidades",
+    "settings": "Ajustes",
+    "history": "Historial"
+  },
+  "profiles": {
+    "switch": "Cambiar de perfil",
+    "newProfile": "Nuevo perfil",
+    "renameAria": "Renombrar perfil",
+    "deleteAria": "Eliminar perfil",
+    "switchFailed": "No se pudo cambiar de perfil: {{error}}",
+    "nameLabel": "Nombre",
+    "nameRequired": "Escribe un nombre",
+    "nameTaken": "Ya existe un perfil con este nombre",
+    "create": {
+      "title": "Nuevo perfil",
+      "source": "Empezar desde",
+      "sourceDefault": "Plantilla predeterminada",
+      "sourceDefaultHint": "Uvi como en la primera instalación: la personalidad y los ajustes originales. Los proveedores de IA se configuran desde cero.",
+      "sourceCopy": "Copia de un perfil",
+      "sourceCopyHint": "Ajustes, Personalidad, Sobre mí y Memoria. El historial de chats empieza de cero.",
+      "copyFrom": "Perfil que copiar",
+      "submit": "Crear",
+      "failed": "No se pudo crear el perfil: {{error}}"
+    },
+    "rename": {
+      "title": "Renombrar perfil",
+      "failed": "No se pudo renombrar el perfil: {{error}}"
+    },
+    "delete": {
+      "title": "Eliminar perfil",
+      "body": "¿Eliminar el perfil <b>{{name}}</b>? El perfil, junto con su personalidad, su memoria y el historial de chats, se moverá a la papelera.",
+      "failed": "No se pudo eliminar el perfil: {{error}}"
+    }
+  },
+  "companion": {
+    "settingsButton": "Ajustes del compañero",
+    "run": "Iniciar compañero",
+    "stop": "Detener compañero"
+  },
+  "companionSettings": {
+    "title": "Ajustes del compañero",
+    "animation": "Animación del avatar",
+    "animationHint": "Se aplica en Inicio y en la ventana del compañero.",
+    "speechGestures": "Gestos al hablar",
+    "gestureError": {
+      "load": "No se pudo cargar el modelo de gestos.",
+      "compute": "No se pudieron calcular los gestos.",
+      "stopped": "El proceso de gestos se detuvo."
+    },
+    "retryGestures": "Reintentar los gestos",
+    "idleAnimations": "Animaciones en reposo",
+    "idleFolderHint": "Añade archivos .vrma a esta carpeta compartida. El avatar los reproducirá al azar cuando esté en reposo.",
+    "openIdleFolder": "Abrir carpeta de animaciones",
+    "idleFolderError": "No se pudo abrir la carpeta de animaciones.",
+    "animationError": "No se pudieron cargar o guardar los ajustes de animación.",
+    "resizable": "Ventana redimensionable",
+    "resizableHint": "Arrastra un borde o una esquina. El tamaño se recuerda; «Restablecer tamaño» vuelve al de Inicio.",
+    "resetSize": "Restablecer tamaño",
+    "showCorners": "Mostrar esquinas de la ventana",
+    "clickThrough": "Traspaso de clics",
+    "clickThroughHint": "Los clics atraviesan el avatar. No puedes arrastrar la ventana ni cambiar su tamaño.",
+    "interactionReplies": "Responder a las interacciones con el avatar",
+    "interactionRepliesHint": "Tu compañero puede responder si le tiras de la mano o del pie o si lo arrastras por el escritorio.",
+    "shortcut": "Atajo",
+    "shortcutHint": "Púlsalo en cualquier aplicación: el compañero escucha una frase y responde. Funciona mientras el compañero está en marcha.",
+    "recording": "Pulsa un atajo… (Esc para cancelar)",
+    "notSet": "sin definir",
+    "saveShortcut": "Guardar atajo",
+    "changeShortcut": "Cambiar atajo",
+    "recordingHint": "¿No reacciona? El atajo lo usa el sistema u otra aplicación. Prueba con otro.",
+    "savedAlert": "Atajo guardado",
+    "failedAlert": "Este atajo lo usa el sistema u otra aplicación. Elige otro."
+  },
+  "chatWindow": {
+    "open": "Abrir ventana de chat"
+  },
+  "tray": {
+    "show": "Mostrar {{app}}",
+    "openChat": "Abrir chat",
+    "closeCompanion": "Cerrar compañero",
+    "standUp": "Levantarse",
+    "resizable": "Ventana redimensionable",
+    "resetSize": "Restablecer tamaño",
+    "showCorners": "Mostrar esquinas de la ventana",
+    "clickThrough": "Traspaso de clics del compañero",
+    "restartUpdate": "Reiniciar para aplicar la actualización",
+    "mic": "Micrófono",
+    "mute": "Silenciar voz",
+    "ptt": "Pulsa para hablar",
+    "always": "Escucha continua",
+    "about": "Acerca de {{app}}",
+    "aboutVersion": "Versión",
+    "aboutWebsite": "Sitio web",
+    "aboutClose": "Cerrar",
+    "quit": "Salir"
+  },
+  "appMenu": {
+    "about": "Acerca de {{app}}",
+    "services": "Servicios",
+    "hide": "Ocultar {{app}}",
+    "hideOthers": "Ocultar otros",
+    "unhide": "Mostrar todo",
+    "quit": "Salir de {{app}}",
+    "edit": "Edición",
+    "undo": "Deshacer",
+    "redo": "Rehacer",
+    "cut": "Cortar",
+    "copy": "Copiar",
+    "paste": "Pegar",
+    "selectAll": "Seleccionar todo",
+    "window": "Ventana",
+    "minimize": "Minimizar",
+    "zoom": "Zoom",
+    "close": "Cerrar",
+    "front": "Traer todo al frente",
+    "help": "Ayuda",
+    "documentation": "Documentación"
+  },
+  "updates": {
+    "title": "Actualización lista",
+    "restartNow": "Reiniciar",
+    "download": "Descargar",
+    "quitInstall": "Instalar"
+  }
+}

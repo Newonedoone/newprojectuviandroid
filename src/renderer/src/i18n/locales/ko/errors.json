@@ -1,0 +1,26 @@
+{
+  "pipeline": {
+    "module": {
+      "stt": "음성 인식 (STT)",
+      "llm": "LLM",
+      "tts": "음성 합성 (TTS)"
+    },
+    "notConfiguredTitle": "{{module}} 모듈이 설정되지 않았어요",
+    "disabledTitle": "{{module}} 모듈이 꺼져 있어요",
+    "errorTitle": "{{module}} 모듈 오류",
+    "notConfigured": {
+      "stt": "음성으로 대화하려면 목소리를 알아듣는 음성 인식 제공업체가 필요해요.",
+      "llm": "답변하려면 LLM 제공업체가 필요해요.",
+      "tts": "답을 소리 내어 말하려면 음성 합성 제공업체가 필요해요."
+    },
+    "disabled": {
+      "stt": "음성 인식 모듈이 꺼져 있어서 지금은 목소리를 들을 수 없어요.",
+      "llm": "LLM 모듈이 꺼져 있어서 지금은 답할 수 없어요.",
+      "tts": "음성 합성 모듈이 꺼져 있어서 지금은 답을 소리 내어 말할 수 없어요."
+    },
+    "pickProvider": "계속하려면 모듈 섹션에서 제공업체를 선택해 주세요.",
+    "turnOnQuestion": "다시 켤까요?",
+    "turnOn": "켜기",
+    "openModules": "모듈 열기"
+  }
+}

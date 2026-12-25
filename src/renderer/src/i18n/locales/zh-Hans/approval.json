@@ -1,0 +1,11 @@
+{
+  "risk": {
+    "safe": "安全",
+    "sensitive": "敏感",
+    "dangerous": "危险"
+  },
+  "toolLabel": "工具：",
+  "deny": "拒绝",
+  "allowAlways": "始终允许",
+  "allow": "允许"
+}

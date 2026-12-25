@@ -1,0 +1,15 @@
+{
+  "title": "Character Settings",
+  "tabs": {
+    "agent": "Personality",
+    "me": "About Me",
+    "memory": "Memory"
+  },
+  "editor": {
+    "loadError": "Failed to load document: {{error}}",
+    "saveError": "Failed to save document: {{error}}",
+    "preview": "Preview",
+    "edit": "Edit",
+    "sourceAria": "Markdown source"
+  }
+}

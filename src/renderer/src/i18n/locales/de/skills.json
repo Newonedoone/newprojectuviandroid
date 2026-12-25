@@ -1,0 +1,55 @@
+{
+  "title": "Fähigkeiten",
+  "tabs": {
+    "added": "Hinzugefügt",
+    "explore": "Katalog"
+  },
+  "added": {
+    "create": "Fähigkeit erstellen",
+    "upload": "Fähigkeit hochladen",
+    "empty": "Noch keine Fähigkeiten. Erstelle eine eigene, lade eine hoch oder hol dir eine aus dem Katalog.",
+    "deleteTitle": "Fähigkeit löschen",
+    "deleteConfirm": "<b>{{name}}</b> löschen? Der Ordner der Fähigkeit wird mit allen Dateien entfernt. Das lässt sich nicht rückgängig machen.",
+    "deleteInUse": "Die Fähigkeit <b>{{name}}</b> ist in anderen Profilen aktiviert: {{profiles}}. Deaktiviere sie dort, um sie zu löschen."
+  },
+  "card": {
+    "scriptsBadge": "Enthält Skripte",
+    "scriptsTooltip": "Mitgelieferte Skripte werden gespeichert, aber nie ausgeführt",
+    "enable": "Aktivieren",
+    "disable": "Deaktivieren",
+    "toggleAria": "Fähigkeit umschalten",
+    "edit": "Fähigkeit bearbeiten",
+    "delete": "Fähigkeit löschen"
+  },
+  "explore": {
+    "empty": "Im Katalog sind gerade keine Fähigkeiten verfügbar.",
+    "download": "Herunterladen",
+    "downloaded": "Heruntergeladen"
+  },
+  "upload": {
+    "nameLabel": "Name",
+    "nameDescription": "Optional — überschreibt den Anzeigenamen der Fähigkeit. Erforderlich, wenn die Datei kein Frontmatter hat.",
+    "namePlaceholder": "Meine Fähigkeit",
+    "descriptionLabel": "Beschreibung",
+    "descriptionDescription": "Optional — überschreibt die Beschreibung aus SKILL.md.",
+    "descriptionPlaceholder": "Was die Fähigkeit tut und wann man sie nutzt",
+    "rejectError": "Datei abgelehnt. Es werden nur .zip-Archive oder SKILL.md bis 30 MB unterstützt.",
+    "dropTitle": "Zieh eine Fähigkeit hierher oder klicke zum Auswählen",
+    "dropHint": "Eine .zip des Ordners der Fähigkeit (Format Agent Skills) oder eine einzelne SKILL.md. Mitgelieferte Skripte werden gespeichert, aber nie ausgeführt."
+  },
+  "editor": {
+    "createTitle": "Fähigkeit erstellen",
+    "editTitle": "Fähigkeit bearbeiten",
+    "back": "Zurück",
+    "nameLabel": "Name",
+    "namePlaceholder": "Meine Fähigkeit",
+    "nameHintEdit": "Anzeigename auf der Karte; die ID der Fähigkeit „{{id}}“ bleibt unverändert.",
+    "nameHintCreate": "Aus diesem Namen wird die ID der Fähigkeit (der Ordnername) erzeugt.",
+    "descriptionLabel": "Beschreibung",
+    "descriptionPlaceholder": "Was die Fähigkeit tut und wann man sie nutzt. Anhand dieses Texts wird die Fähigkeit ausgewählt.",
+    "bodyLabel": "Anweisungen (SKILL.md)",
+    "preview": "Vorschau",
+    "edit": "Bearbeiten",
+    "sourceAria": "Markdown-Quelltext"
+  }
+}

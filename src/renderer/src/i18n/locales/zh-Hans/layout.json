@@ -1,0 +1,135 @@
+{
+  "appName": "UVI",
+  "appTagline": "AI 语音伙伴",
+  "nav": {
+    "home": "主页",
+    "modules": "模块",
+    "avatars": "形象",
+    "character": "角色",
+    "scheduler": "计划任务",
+    "connectors": "连接器",
+    "skills": "技能",
+    "settings": "设置",
+    "history": "历史"
+  },
+  "profiles": {
+    "switch": "切换档案",
+    "newProfile": "新建档案",
+    "renameAria": "重命名档案",
+    "deleteAria": "删除档案",
+    "switchFailed": "切换档案失败：{{error}}",
+    "nameLabel": "名称",
+    "nameRequired": "请输入名称",
+    "nameTaken": "已有同名档案",
+    "create": {
+      "title": "新建档案",
+      "source": "创建方式",
+      "sourceDefault": "默认模板",
+      "sourceDefaultHint": "与首次安装时相同的 Uvi：原始性格和设置，AI 提供商需要重新配置。",
+      "sourceCopy": "复制现有档案",
+      "sourceCopyHint": "复制设置、性格、关于我和记忆，对话记录从零开始。",
+      "copyFrom": "要复制的档案",
+      "submit": "创建",
+      "failed": "创建档案失败：{{error}}"
+    },
+    "rename": {
+      "title": "重命名档案",
+      "failed": "重命名档案失败：{{error}}"
+    },
+    "delete": {
+      "title": "删除档案",
+      "body": "确定删除档案 <b>{{name}}</b>？该档案及其性格、记忆和对话记录将被移到回收站。",
+      "failed": "删除档案失败：{{error}}"
+    }
+  },
+  "companion": {
+    "settingsButton": "伙伴模式设置",
+    "run": "启动伙伴模式",
+    "stop": "停止伙伴模式"
+  },
+  "companionSettings": {
+    "title": "伙伴模式设置",
+    "animation": "虚拟形象动画",
+    "animationHint": "设置适用于主页和伙伴窗口。",
+    "speechGestures": "说话时的手势",
+    "gestureError": {
+      "load": "无法加载手势模型。",
+      "compute": "无法计算手势。",
+      "stopped": "手势进程已停止。"
+    },
+    "retryGestures": "重新启用手势",
+    "idleAnimations": "待机动画",
+    "idleFolderHint": "将 .vrma 文件放入此共享文件夹，虚拟形象待机时会随机播放这些动画。",
+    "openIdleFolder": "打开待机动画文件夹",
+    "idleFolderError": "无法打开待机动画文件夹。",
+    "animationError": "无法加载或保存动画设置。",
+    "resizable": "可调整窗口大小",
+    "resizableHint": "拖动边缘或角落即可调整。大小会被记住，“重置大小”可恢复为主页上的大小。",
+    "resetSize": "重置大小",
+    "showCorners": "显示窗口四角",
+    "clickThrough": "鼠标穿透",
+    "clickThroughHint": "点击会穿透虚拟形象。无法拖动窗口或调整窗口大小。",
+    "interactionReplies": "回应与虚拟形象的互动",
+    "interactionRepliesHint": "拉动伙伴的手或脚，或在桌面上拖动伙伴时，伙伴可能会回应。",
+    "shortcut": "快捷键",
+    "shortcutHint": "在任何应用里按下，桌面伙伴会听你说一句话并回复。仅在伙伴模式运行时有效。",
+    "recording": "请按下快捷键…（Esc 取消）",
+    "notSet": "未设置",
+    "saveShortcut": "保存快捷键",
+    "changeShortcut": "更改快捷键",
+    "recordingHint": "没有反应？说明该快捷键已被系统或其他应用占用，换一个试试。",
+    "savedAlert": "快捷键已保存",
+    "failedAlert": "该快捷键已被系统或其他应用占用，请换一个。"
+  },
+  "chatWindow": {
+    "open": "打开聊天窗口"
+  },
+  "tray": {
+    "show": "显示 {{app}}",
+    "openChat": "打开聊天窗口",
+    "closeCompanion": "关闭伙伴模式",
+    "standUp": "站起来",
+    "resizable": "可调整窗口大小",
+    "resetSize": "重置大小",
+    "showCorners": "显示窗口四角",
+    "clickThrough": "伙伴模式鼠标穿透",
+    "restartUpdate": "重启以应用更新",
+    "mic": "麦克风",
+    "mute": "静音",
+    "ptt": "按住说话",
+    "always": "常开收听",
+    "about": "关于 {{app}}",
+    "aboutVersion": "版本",
+    "aboutWebsite": "网站",
+    "aboutClose": "关闭",
+    "quit": "退出"
+  },
+  "appMenu": {
+    "about": "关于 {{app}}",
+    "services": "服务",
+    "hide": "隐藏 {{app}}",
+    "hideOthers": "隐藏其他",
+    "unhide": "全部显示",
+    "quit": "退出 {{app}}",
+    "edit": "编辑",
+    "undo": "撤销",
+    "redo": "重做",
+    "cut": "剪切",
+    "copy": "拷贝",
+    "paste": "粘贴",
+    "selectAll": "全选",
+    "window": "窗口",
+    "minimize": "最小化",
+    "zoom": "缩放",
+    "close": "关闭",
+    "front": "前置全部窗口",
+    "help": "帮助",
+    "documentation": "文档"
+  },
+  "updates": {
+    "title": "更新已就绪",
+    "restartNow": "重启",
+    "download": "下载",
+    "quitInstall": "安装"
+  }
+}

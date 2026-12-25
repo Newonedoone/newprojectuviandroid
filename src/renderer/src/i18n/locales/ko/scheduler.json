@@ -1,0 +1,84 @@
+{
+  "title": "스케줄러",
+  "addTask": "작업 추가",
+  "empty": "아직 예약된 작업이 없어요.",
+  "errors": {
+    "load": "작업을 불러오지 못했어요: {{error}}",
+    "run": "작업을 실행하지 못했어요: {{error}}",
+    "delete": "작업을 삭제하지 못했어요: {{error}}",
+    "save": "작업을 저장하지 못했어요: {{error}}",
+    "create": "작업을 만들지 못했어요: {{error}}",
+    "titleRequired": "제목을 입력해 주세요.",
+    "pickDateTime": "날짜와 시간을 선택해 주세요.",
+    "invalidDateTime": "날짜와 시간이 올바르지 않아요.",
+    "futureTime": "미래의 시간을 선택해 주세요.",
+    "intervalMin": "간격은 1 이상이어야 해요.",
+    "pickTime": "시간을 선택해 주세요.",
+    "dayOfMonthRange": "일은 1에서 31 사이여야 해요."
+  },
+  "notice": {
+    "running": "‘{{title}}’ 작업을 지금 실행해요.",
+    "busy": "컴패니언이 지금 바쁘거나 LLM 제공업체가 없어서 잠시 후 다시 시도해 주세요."
+  },
+  "editor": {
+    "addTitle": "작업 추가",
+    "addHint": "여기서 작업을 추가할 수도 있고, 컴패니언에게 등록해 달라고 부탁해도 돼요.",
+    "editTitle": "작업 편집",
+    "titleLabel": "제목",
+    "titlePlaceholder": "예: 뉴스 요약",
+    "instructionsLabel": "지시 사항",
+    "instructionsHint": "작업이 실행될 때 무엇을 하면 될까요? 비워 두면 단순 알림이 돼요.",
+    "instructionsPlaceholder": "예: 오늘의 주요 뉴스를 웹에서 검색해 요약하고 노트에 저장해 줘.",
+    "oneTime": "일회성",
+    "recurring": "반복",
+    "when": "언제",
+    "whenPlaceholder": "날짜와 시간 선택",
+    "repeatEvery": "반복 주기",
+    "unit": "단위",
+    "onWeekday": "요일",
+    "onDayOfMonth": "날짜(일)",
+    "startingAt": "시작 시각",
+    "atTime": "실행 시각",
+    "startingAtHint": "주기의 기준점을 맞춰요. 첫 실행은 지금 또는 그 이후의 가장 가까운 슬롯이에요.",
+    "create": "만들기"
+  },
+  "units": {
+    "minute_other": "분",
+    "hour_other": "시간",
+    "day_other": "일",
+    "week_other": "주",
+    "month_other": "개월"
+  },
+  "card": {
+    "recurring": "반복",
+    "done": "완료됨",
+    "scheduled": "예약됨",
+    "runNow": "지금 실행",
+    "runAria": "작업 지금 실행",
+    "deleteTask": "작업 삭제",
+    "next": "다음 실행: {{rel}}",
+    "every": {
+      "minute_other": "{{count}}분마다",
+      "hour_other": "{{count}}시간마다",
+      "day_other": "{{count}}일마다",
+      "week_other": "{{count}}주마다",
+      "month_other": "{{count}}개월마다"
+    },
+    "fromTime": "{{every}}, {{time}}부터",
+    "everyHourAt": "매시 {{minutes}}분",
+    "atTime": "{{every}} {{time}}에",
+    "onWeekdayAt": "{{every}} {{weekday}} {{time}}에",
+    "onDayAt": "{{every}} {{day}}일 {{time}}에",
+    "relative": {
+      "dueNow": "곧 실행",
+      "lessMin": "1분 이내",
+      "min": "{{count}}분 후",
+      "hours": "{{count}}시간 후",
+      "days": "{{count}}일 후"
+    }
+  },
+  "deleteModal": {
+    "title": "작업 삭제",
+    "body": "<b>{{title}}</b> 작업을 삭제할까요? 더 이상 실행되지 않아요."
+  }
+}

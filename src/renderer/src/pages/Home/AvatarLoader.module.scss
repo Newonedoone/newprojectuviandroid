@@ -1,0 +1,71 @@
+// Индикатор загрузки на Home. Три кольца вращаются с разной скоростью.
+
+// Приглушённые кольца видны и на фоне сцены, и на светлой подложке.
+$ring-muted: var(--mantine-color-dark-6);
+
+.root {
+  position: relative;
+  box-sizing: border-box;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 3px solid;
+  border-color: $ring-muted $ring-muted transparent transparent;
+  animation: rotation 1s linear infinite;
+}
+
+.root::after,
+.root::before {
+  content: '';
+  box-sizing: border-box;
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  border-radius: 50%;
+  border: 3px solid;
+  transform-origin: center center;
+}
+
+// Среднее кольцо: акцентное, встречное вращение, самое быстрое.
+.root::after {
+  width: 40px;
+  height: 40px;
+  border-color: transparent transparent var(--mantine-primary-color-filled)
+    var(--mantine-primary-color-filled);
+  animation: rotation-back 0.5s linear infinite;
+}
+
+// Внутреннее кольцо: приглушённо-белое, попутное вращение, самое медленное.
+.root::before {
+  width: 32px;
+  height: 32px;
+  border-color: $ring-muted $ring-muted transparent transparent;
+  animation: rotation 1.5s linear infinite;
+}
+
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rotation-back {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(-360deg);
+  }
+}
+
+// Системная настройка «уменьшить движение» — статичные кольца без вращения.
+@media (prefers-reduced-motion: reduce) {
+  .root,
+  .root::after,
+  .root::before {
+    animation: none;
+  }
+}

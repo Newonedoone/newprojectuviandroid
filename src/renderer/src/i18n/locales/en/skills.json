@@ -1,0 +1,55 @@
+{
+  "title": "Skills",
+  "tabs": {
+    "added": "Added",
+    "explore": "Explore"
+  },
+  "added": {
+    "create": "Create skill",
+    "upload": "Upload skill",
+    "empty": "No skills yet. Create your own, upload one, or download from the Explore tab.",
+    "deleteTitle": "Delete skill",
+    "deleteConfirm": "Delete <b>{{name}}</b>? This removes the skill folder with all its files and cannot be undone.",
+    "deleteInUse": "The skill <b>{{name}}</b> is enabled in other profiles: {{profiles}}. Disable it there to delete it."
+  },
+  "card": {
+    "scriptsBadge": "Contains scripts",
+    "scriptsTooltip": "Bundled scripts are stored but never executed",
+    "enable": "Enable",
+    "disable": "Disable",
+    "toggleAria": "Toggle skill",
+    "edit": "Edit skill",
+    "delete": "Delete skill"
+  },
+  "explore": {
+    "empty": "No skills available in the catalog right now.",
+    "download": "Download",
+    "downloaded": "Downloaded"
+  },
+  "upload": {
+    "nameLabel": "Name",
+    "nameDescription": "Optional — overrides the skill's display name. Required if the file has no frontmatter.",
+    "namePlaceholder": "My skill",
+    "descriptionLabel": "Description",
+    "descriptionDescription": "Optional — overrides the description from SKILL.md.",
+    "descriptionPlaceholder": "What the skill does and when to use it",
+    "rejectError": "File rejected. Only .zip archives or SKILL.md up to 30 MB are supported.",
+    "dropTitle": "Drag a skill here or click to select",
+    "dropHint": "A .zip of the skill folder (Agent Skills format) or a single SKILL.md. Bundled scripts are stored but never executed."
+  },
+  "editor": {
+    "createTitle": "Create skill",
+    "editTitle": "Edit skill",
+    "back": "Back",
+    "nameLabel": "Name",
+    "namePlaceholder": "My skill",
+    "nameHintEdit": "Display name on the card; the skill id “{{id}}” stays unchanged.",
+    "nameHintCreate": "A skill id (folder name) will be generated from this name.",
+    "descriptionLabel": "Description",
+    "descriptionPlaceholder": "What the skill does and when to use it. The skill is chosen based on this text.",
+    "bodyLabel": "Instructions (SKILL.md)",
+    "preview": "Preview",
+    "edit": "Edit",
+    "sourceAria": "Markdown source"
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "title": "模块",
+  "subtitle": "配置听觉、思维、声音和联网能力背后的 AI 提供商。",
+  "setupAssistant": "设置向导",
+  "notConfigured": "未配置",
+  "moduleSwitchAria": "开关 {{module}}",
+  "meta": {
+    "stt": {
+      "title": "语音识别",
+      "tech": "语音转文字（STT）",
+      "description": "把你的声音转成文字——说出口的话就成了对话里的一条消息。"
+    },
+    "llm": {
+      "title": "语言模型",
+      "tech": "语言模型（LLM）",
+      "description": "思考并决定如何回应——必备模块。"
+    },
+    "tts": {
+      "title": "语音合成",
+      "tech": "文字转语音（TTS）",
+      "description": "把回答说出来，形象就用这个声音说话。"
+    }
+  },
+  "searchMeta": {
+    "title": "网页搜索",
+    "tech": "搜索引擎",
+    "description": "搜索网页、阅读页面，让回答保持新鲜、贴合最新信息。"
+  },
+  "detail": {
+    "back": "返回",
+    "backToModules": "返回模块列表",
+    "unknown": "未知模块。",
+    "providerType": "提供商",
+    "freeTier": "{{name}}（免费额度）",
+    "noActive": "还没有启用的提供商：点击某个提供商上的“使用”后，此模块才会生效。",
+    "empty": "还没有提供商。在上方选择提供商，然后点击“添加”。",
+    "addTitle": "添加 {{kind}} 提供商",
+    "editTitle": "编辑 {{kind}} 提供商",
+    "deleteTitle": "删除提供商",
+    "deleteConfirm": "确定删除提供商“{{name}}”？此操作无法撤销。"
+  },
+  "card": {
+    "inUse": "使用中",
+    "useThis": "使用",
+    "delete": "删除",
+    "deleteAria": "删除提供商",
+    "toolsBadge": "工具",
+    "toolsTooltip": "支持工具（函数调用）",
+    "visionBadge": "视觉",
+    "visionTooltip": "支持视觉（多模态）",
+    "detailVoice": "声音：{{voice}}",
+    "detailLang": "语言：{{lang}}"
+  },
+  "search": {
+    "subtitle": "搜索网页并阅读页面",
+    "noActive": "尚未选择提供商：点击某个提供商上的“使用”后，网页搜索才会生效。",
+    "empty": "还没有提供商。在上方选择提供商，点击“添加”，再点“使用”即可启用网页搜索。"
+  },
+  "form": {
+    "name": "名称",
+    "apiKey": "API 密钥",
+    "model": "模型",
+    "voiceModel": "语音模型",
+    "baseUrl": "Base URL",
+    "instanceUrl": "实例 URL",
+    "plan": "套餐",
+    "namePlaceholder": "我的 {{brand}}",
+    "namePlaceholderGeneric": "我的提供商",
+    "namePlaceholderLocal": "我的本地服务器",
+    "namePlaceholderLocalOllama": "我的本地 Ollama",
+    "suggested": "推荐",
+    "allModels": "全部模型",
+    "allVoices": "全部声音",
+    "formats": {
+      "pcm": "PCM（原始流，延迟更低）",
+      "mp3": "MP3（压缩）",
+      "wav": "WAV",
+      "wavGroq": "WAV（Groq 只返回这一种格式）"
+    },
+    "extras": {
+      "languageLabel": "语言",
+      "languageHint": "可选。留空则自动检测（如 en、fr）。",
+      "languagePlaceholder": "自动检测",
+      "voiceLabel": "声音",
+      "voicePlaceholder": "声音 ID 或名称",
+      "formatLabel": "格式",
+      "formatHint": "播放时解码的音频格式。",
+      "toolsLabel": "支持工具（函数调用）",
+      "toolsHint": "为该模型启用智能体循环（工具/操作）。模型不支持函数调用时请关闭，回复会退回为纯文本。",
+      "visionLabel": "支持视觉（多模态）",
+      "visionHint": "为该模型启用屏幕视觉和图片识别。模型不接受图片时请关闭。"
+    },
+    "hints": {
+      "local": {
+        "baseUrl": {
+          "stt": "提供 /audio/transcriptions 的 OpenAI 兼容服务器，如 speaches（faster-whisper）、whisper.cpp server、LocalAI。",
+          "llm": "提供 /chat/completions 的 OpenAI 兼容服务器，如 llama.cpp server、vLLM、LocalAI。",
+          "tts": "提供 /audio/speech 的 OpenAI 兼容服务器，如 Kokoro-FastAPI、openedai-speech、LocalAI。"
+        },
+        "apiKey": "可选，仅当你的本地服务器需要时填写。"
+      },
+      "elevenlabs": {
+        "modelStt": "用于转写的 ElevenLabs model_id（scribe 系列）。",
+        "modelTts": "用于语音合成的 ElevenLabs model_id（eleven 系列）。",
+        "voice": "来自你 ElevenLabs 库的声音（需要 API 密钥）。"
+      },
+      "groq": {
+        "apiKey": "到 console.groq.com/keys 获取（有免费套餐）。"
+      },
+      "ollamaCloud": {
+        "apiKey": "到 ollama.com/settings/keys 获取，无需本地安装。",
+        "model": "云端目录里的模型 ID（不带 -cloud 后缀）。"
+      },
+      "opencode": {
+        "apiKey": "在 opencode.ai/auth 登录，然后到控制台取密钥。"
+      },
+      "ollamaLmstudio": {
+        "baseUrl": "Ollama：{{ollama}} · LM Studio：{{lmstudio}}",
+        "model": "本地服务器上已安装的模型。"
+      },
+      "mistral": {
+        "apiKey": "console.mistral.ai/api-keys，需先在 Billing 里激活套餐（免费的 Experiment 套餐即可）。",
+        "modelStt": "Voxtral 转写模型（voxtral 系列）。",
+        "modelLlm": "对话模型（mistral-*-latest 别名始终指向最新版）。"
+      },
+      "deepseek": {
+        "apiKey": "platform.deepseek.com/api_keys，需先充值（没有免费额度）。"
+      },
+      "zai": {
+        "apiKey": "z.ai/manage-apikey/apikey-list（国际版 z.ai 账号，而非 bigmodel.cn）。Flash 系列模型免费。"
+      },
+      "cerebras": {
+        "apiKey": "到 cloud.cerebras.ai 获取。",
+        "model": "目录很小且更新频繁，请以实时列表为准。"
+      },
+      "nvidia": {
+        "apiKey": "build.nvidia.com，注册即送免费推理额度，无需绑卡。免费档可能较慢（要排队）。",
+        "model": "带厂商前缀的 ID（meta/…、nvidia/…）。"
+      },
+      "together": {
+        "apiKey": "together.ai 控制台 → API keys。",
+        "modelStt": "转写模型（whisper / parakeet 系列）。",
+        "modelLlm": "HF 风格的 ID，区分大小写。"
+      },
+      "fireworks": {
+        "apiKey": "fireworks.ai 控制台 → API keys。",
+        "model": "带 accounts/fireworks/models/ 前缀的完整 ID。"
+      },
+      "moonshot": {
+        "apiKey": "platform.moonshot.ai（国际版账号，而非 .cn 平台）。"
+      },
+      "minimax": {
+        "apiKey": "minimax.io 控制台（国际版平台）。",
+        "model": "区分大小写的 ID（MiniMax-M3）。"
+      },
+      "deepgram": {
+        "apiKey": "console.deepgram.com → API Keys。",
+        "modelStt": "Deepgram 模型（nova 系列，推荐 nova-3）。",
+        "modelTts": "Aura 语音模型，模型本身就是声音（aura-2-*）。",
+        "language": "可选。留空 = 模型默认（en），并非自动检测；multi = 混合语言（nova-3）。"
+      },
+      "xai": {
+        "apiKey": "console.x.ai → API Keys。",
+        "model": "目录里的模型全部支持多模态（视觉）和工具。",
+        "voice": "xAI 的 voice_id（所有声音都支持多语言）。"
+      },
+      "openai": {
+        "apiKey": "platform.openai.com → API keys。",
+        "modelStt": "转写模型（gpt-4o-*-transcribe、whisper-1）。",
+        "modelTts": "语音模型（gpt-4o-mini-tts、tts-1）。",
+        "modelLlm": "对话模型。"
+      },
+      "gemini": {
+        "apiKey": "aistudio.google.com → Get API key。",
+        "model": "Flash 系列模型速度快、多模态且支持工具。",
+        "voice": "Gemini 的声音名称（所有声音都支持多语言）。"
+      },
+      "alibaba": {
+        "apiKey": "Alibaba Cloud Model Studio 或 qwencloud.com，两边控制台的密钥都能用。",
+        "modelLlm": "qwen-flash 最快；qwen3.7-plus 和 qwen3.7-max 更强。",
+        "modelStt": "qwen3-asr-flash：多语言，自动识别语种。",
+        "modelTts": "qwen3-tts-flash：多语言流式合成。"
+      },
+      "fishaudio": {
+        "apiKey": "fish.audio/app/api-keys — s2.1-pro-free 模型免费使用。",
+        "modelTts": "s2.1-pro-free 免费（与 s2.1-pro 同一模型）；s2-pro 和 s1 是旧一代。",
+        "voice": "来自 fish.audio 市场的声音：“推荐”= 你的声音，“全部声音”= 热门公开声音（需要 API 密钥）。"
+      }
+    },
+    "searchHints": {
+      "brave": "到 api-dashboard.search.brave.com 获取 API 密钥",
+      "tavily": "到 app.tavily.com 获取 API 密钥",
+      "firecrawl": "到 firecrawl.dev 获取 API 密钥",
+      "searxng": "你的 SearXNG 实例 URL，需在其设置中启用 JSON 输出",
+      "ollama": "ollama.com/settings/keys，与 Ollama Cloud（LLM）用同一个密钥",
+      "minimax": "minimax.io 平台的 API 密钥，与 MiniMax（LLM）相同",
+      "xai": "console.x.ai，与 xAI（LLM / STT / TTS）用同一个密钥"
+    },
+    "xaiSearchModel": "执行搜索循环的 Grok 模型。按 token 计费，每次搜索调用另加 $0.005。"
+  }
+}

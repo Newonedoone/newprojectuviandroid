@@ -1,0 +1,11 @@
+{
+  "risk": {
+    "safe": "안전",
+    "sensitive": "민감",
+    "dangerous": "위험"
+  },
+  "toolLabel": "도구:",
+  "deny": "거부",
+  "allowAlways": "항상 허용",
+  "allow": "허용"
+}

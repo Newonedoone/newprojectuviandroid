@@ -1,0 +1,201 @@
+{
+  "title": "Modules",
+  "subtitle": "Configure les fournisseurs d'IA derrière l'ouïe, l'esprit, la voix et l'accès au web.",
+  "setupAssistant": "Assistant de configuration",
+  "notConfigured": "Non configuré",
+  "moduleSwitchAria": "Activer/désactiver « {{module}} »",
+  "meta": {
+    "stt": {
+      "title": "Reconnaissance vocale",
+      "tech": "Parole vers texte (STT)",
+      "description": "Transforme ta voix en texte — ce que tu dis à voix haute devient un message dans la conversation."
+    },
+    "llm": {
+      "title": "Modèle de langage",
+      "tech": "Modèle de langage (LLM)",
+      "description": "Réfléchit et décide comment répondre — un module obligatoire."
+    },
+    "tts": {
+      "title": "Synthèse vocale",
+      "tech": "Texte vers parole (TTS)",
+      "description": "Prononce la réponse à voix haute — c'est la voix de l'avatar."
+    }
+  },
+  "searchMeta": {
+    "title": "Recherche web",
+    "tech": "Moteur de recherche",
+    "description": "Cherche sur le web et lit des pages pour que les réponses restent fraîches et à jour."
+  },
+  "detail": {
+    "back": "Retour",
+    "backToModules": "Retour aux modules",
+    "unknown": "Module inconnu.",
+    "providerType": "Fournisseur",
+    "freeTier": "{{name}} (gratuit pour commencer)",
+    "noActive": "Aucun fournisseur actif — ce module reste inactif tant que tu n'en choisis pas un avec « Utiliser ».",
+    "empty": "Pas encore de fournisseur. Choisis un fournisseur ci-dessus et clique sur « Ajouter ».",
+    "addTitle": "Ajouter un fournisseur {{kind}}",
+    "editTitle": "Modifier le fournisseur {{kind}}",
+    "deleteTitle": "Supprimer le fournisseur",
+    "deleteConfirm": "Supprimer le fournisseur « {{name}} » ? C'est irréversible."
+  },
+  "card": {
+    "inUse": "Utilisé",
+    "useThis": "Utiliser",
+    "delete": "Supprimer",
+    "deleteAria": "Supprimer le fournisseur",
+    "toolsBadge": "Outils",
+    "toolsTooltip": "Prend en charge les outils (function calling)",
+    "visionBadge": "Vision",
+    "visionTooltip": "Prend en charge la vision (multimodal)",
+    "detailVoice": "voix : {{voice}}",
+    "detailLang": "langue : {{lang}}"
+  },
+  "search": {
+    "subtitle": "Cherche sur le web et lit des pages",
+    "noActive": "Aucun fournisseur sélectionné — la recherche web reste inactive tant que tu n'en choisis pas un avec « Utiliser ».",
+    "empty": "Pas encore de fournisseur. Choisis un fournisseur ci-dessus, clique sur « Ajouter », puis sur « Utiliser » pour activer la recherche web."
+  },
+  "form": {
+    "name": "Nom",
+    "apiKey": "Clé API",
+    "model": "Modèle",
+    "voiceModel": "Modèle de voix",
+    "baseUrl": "Base URL",
+    "instanceUrl": "URL de l'instance",
+    "plan": "Plan",
+    "namePlaceholder": "Mon {{brand}}",
+    "namePlaceholderGeneric": "Mon fournisseur",
+    "namePlaceholderLocal": "Mon serveur local",
+    "namePlaceholderLocalOllama": "Mon Ollama local",
+    "suggested": "Suggestions",
+    "allModels": "Tous les modèles",
+    "allVoices": "Toutes les voix",
+    "formats": {
+      "pcm": "PCM (brut, latence plus faible)",
+      "mp3": "MP3 (compressé)",
+      "wav": "WAV",
+      "wavGroq": "WAV (le seul format renvoyé par Groq)"
+    },
+    "extras": {
+      "languageLabel": "Langue",
+      "languageHint": "Facultatif. Laisse vide pour la détection automatique (ex. en, fr).",
+      "languagePlaceholder": "détection automatique",
+      "voiceLabel": "Voix",
+      "voicePlaceholder": "ID ou nom de la voix",
+      "formatLabel": "Format",
+      "formatHint": "Format audio décodé pour la lecture.",
+      "toolsLabel": "Prend en charge les outils (function calling)",
+      "toolsHint": "Active la boucle d'agent (outils / actions) pour ce modèle. Désactive pour les modèles sans function calling — les réponses seront alors en texte simple.",
+      "visionLabel": "Prend en charge la vision (multimodal)",
+      "visionHint": "Active la vision de l'écran et la reconnaissance d'images pour ce modèle. Désactive pour les modèles qui n'acceptent pas les images."
+    },
+    "hints": {
+      "local": {
+        "baseUrl": {
+          "stt": "Serveur compatible OpenAI exposant /audio/transcriptions — ex. speaches (faster-whisper), whisper.cpp server, LocalAI.",
+          "llm": "Serveur compatible OpenAI exposant /chat/completions — ex. llama.cpp server, vLLM, LocalAI.",
+          "tts": "Serveur compatible OpenAI exposant /audio/speech — ex. Kokoro-FastAPI, openedai-speech, LocalAI."
+        },
+        "apiKey": "Facultatif — seulement si ton serveur local en exige une."
+      },
+      "elevenlabs": {
+        "modelStt": "model_id ElevenLabs pour la transcription (famille scribe).",
+        "modelTts": "model_id ElevenLabs pour la synthèse vocale (famille eleven).",
+        "voice": "Voix de ta bibliothèque ElevenLabs (clé API requise)."
+      },
+      "groq": {
+        "apiKey": "Obtiens-en une sur console.groq.com/keys (offre gratuite disponible)."
+      },
+      "ollamaCloud": {
+        "apiKey": "Obtiens-en une sur ollama.com/settings/keys. Aucune installation locale requise.",
+        "model": "ID de modèle du catalogue cloud (sans le suffixe -cloud)."
+      },
+      "opencode": {
+        "apiKey": "Connecte-toi sur opencode.ai/auth et récupère la clé dans la console."
+      },
+      "ollamaLmstudio": {
+        "baseUrl": "Ollama : {{ollama}} · LM Studio : {{lmstudio}}",
+        "model": "Modèles installés sur le serveur local."
+      },
+      "mistral": {
+        "apiKey": "console.mistral.ai/api-keys : active d'abord une offre dans Billing (l'offre gratuite Experiment suffit).",
+        "modelStt": "Modèle de transcription Voxtral (famille voxtral).",
+        "modelLlm": "Modèle de chat (les alias mistral-*-latest restent à jour)."
+      },
+      "deepseek": {
+        "apiKey": "platform.deepseek.com/api_keys — recharge d'abord ton solde (pas d'offre gratuite)."
+      },
+      "zai": {
+        "apiKey": "z.ai/manage-apikey/apikey-list (compte international z.ai, pas bigmodel.cn). Les modèles Flash sont gratuits."
+      },
+      "cerebras": {
+        "apiKey": "Obtiens-en une sur cloud.cerebras.ai.",
+        "model": "Petit catalogue qui change souvent. Fie-toi à la liste en direct plutôt qu'à ta mémoire."
+      },
+      "nvidia": {
+        "apiKey": "build.nvidia.com : crédits d'inférence gratuits à l'inscription, sans carte bancaire. L'offre gratuite peut être lente (file d'attente).",
+        "model": "ID préfixés par le fournisseur (meta/…, nvidia/…)."
+      },
+      "together": {
+        "apiKey": "Console together.ai → API keys.",
+        "modelStt": "Modèle de transcription (familles whisper / parakeet).",
+        "modelLlm": "ID au format HF, sensibles à la casse."
+      },
+      "fireworks": {
+        "apiKey": "Console fireworks.ai → API keys.",
+        "model": "ID complets avec le préfixe accounts/fireworks/models/."
+      },
+      "moonshot": {
+        "apiKey": "platform.moonshot.ai (compte international, pas la plateforme .cn)."
+      },
+      "minimax": {
+        "apiKey": "Console minimax.io (plateforme internationale).",
+        "model": "ID sensibles à la casse (MiniMax-M3)."
+      },
+      "deepgram": {
+        "apiKey": "console.deepgram.com → API Keys.",
+        "modelStt": "Modèle Deepgram (famille nova ; nova-3 recommandé).",
+        "modelTts": "Modèle de voix Aura — le modèle EST la voix (aura-2-*).",
+        "language": "Facultatif. Vide = valeur par défaut du modèle (en), PAS la détection automatique ; multi = alternance de langues (nova-3)."
+      },
+      "xai": {
+        "apiKey": "console.x.ai → API Keys.",
+        "model": "Tous les modèles du catalogue sont multimodaux (vision) avec outils.",
+        "voice": "voice_id xAI (toutes les voix sont multilingues)."
+      },
+      "openai": {
+        "apiKey": "platform.openai.com → API keys.",
+        "modelStt": "Modèle de transcription (gpt-4o-*-transcribe, whisper-1).",
+        "modelTts": "Modèle de synthèse (gpt-4o-mini-tts, tts-1).",
+        "modelLlm": "Modèle de chat."
+      },
+      "gemini": {
+        "apiKey": "aistudio.google.com → Get API key.",
+        "model": "Les modèles Flash sont rapides, multimodaux et prennent en charge les outils.",
+        "voice": "Nom de voix Gemini (toutes les voix sont multilingues)."
+      },
+      "alibaba": {
+        "apiKey": "Alibaba Cloud Model Studio ou qwencloud.com — les clés des deux consoles fonctionnent.",
+        "modelLlm": "qwen-flash est le plus rapide ; qwen3.7-plus et qwen3.7-max sont plus puissants.",
+        "modelStt": "qwen3-asr-flash — multilingue avec détection automatique de la langue.",
+        "modelTts": "qwen3-tts-flash — synthèse multilingue en streaming."
+      },
+      "fishaudio": {
+        "apiKey": "fish.audio/app/api-keys — le modèle s2.1-pro-free est gratuit.",
+        "modelTts": "s2.1-pro-free est gratuit (même modèle que s2.1-pro) ; s2-pro et s1 sont des générations précédentes.",
+        "voice": "Voix du catalogue fish.audio : « Suggestions » = tes voix, « Toutes les voix » = voix publiques populaires (clé API requise)."
+      }
+    },
+    "searchHints": {
+      "brave": "Obtiens une clé API sur api-dashboard.search.brave.com",
+      "tavily": "Obtiens une clé API sur app.tavily.com",
+      "firecrawl": "Obtiens une clé API sur firecrawl.dev",
+      "searxng": "URL de ton instance SearXNG : la sortie JSON doit être activée dans ses paramètres",
+      "ollama": "ollama.com/settings/keys — la même clé qu'Ollama Cloud (LLM)",
+      "minimax": "Clé API de la plateforme minimax.io — la même que MiniMax (LLM)",
+      "xai": "console.x.ai — la même clé que xAI (LLM / STT / TTS)"
+    },
+    "xaiSearchModel": "Modèle Grok qui mène la boucle de recherche. Facturé au token + 0,005 $ par appel de recherche."
+  }
+}

@@ -1,0 +1,152 @@
+// Пузырь появляется со стороны аватара. Анимации отключаются через prefers-reduced-motion.
+
+.bubble {
+  position: relative;
+  max-width: 100%;
+  padding: var(--mantine-spacing-sm) var(--mantine-spacing-md);
+  padding-right: calc(var(--mantine-spacing-md) + 16px); // место под крестик
+  background-color: light-dark(var(--mantine-color-white), var(--app-surface-card));
+  // Тень отделяет пузырь от сцены.
+  // «Чатовое» скругление: три угла крупные, нижний левый — маленький, к аватару.
+  border-radius: var(--mantine-radius-lg) var(--mantine-radius-lg) var(--mantine-radius-lg) 4px;
+  box-shadow: var(--mantine-shadow-md);
+  transform-origin: 0% 100%; // нижний левый угол (сторона аватара) — из него «вырастаем»
+  animation:
+    bubble-pop 300ms cubic-bezier(0.34, 1.56, 0.64, 1) both,
+    bubble-float 4s ease-in-out 2.4s infinite;
+}
+
+.leaving {
+  animation: bubble-leave 200ms ease-in both;
+}
+
+.dismiss {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+}
+
+.text {
+  overflow-wrap: break-word;
+}
+
+.caret {
+  display: inline-block;
+  width: 2px;
+  height: 1em;
+  margin-left: 2px;
+  vertical-align: text-bottom;
+  background-color: var(--mantine-color-text);
+  animation: caret-blink 900ms steps(2, start) infinite;
+}
+
+// Typing-индикатор «она набирает»: три прыгающие точки до старта печати.
+.typingDots {
+  display: inline-flex;
+  gap: 4px;
+  padding-block: 6px;
+
+  span {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: var(--mantine-color-dimmed);
+    animation: dot-bounce 1.2s ease-in-out infinite;
+
+    &:nth-child(2) {
+      animation-delay: 0.15s;
+    }
+
+    &:nth-child(3) {
+      animation-delay: 0.3s;
+    }
+  }
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--mantine-spacing-xs);
+  margin-top: var(--mantine-spacing-sm);
+  animation: actions-fade 180ms ease-out both;
+}
+
+@keyframes bubble-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes bubble-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes bubble-leave {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+}
+
+@keyframes caret-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes dot-bounce {
+  0%,
+  60%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.5;
+  }
+  30% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+}
+
+@keyframes actions-fade {
+  from {
+    opacity: 0;
+    transform: translateY(2px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bubble,
+  .caret,
+  .typingDots span,
+  .actions {
+    animation: none;
+  }
+
+  .leaving {
+    animation: none;
+    opacity: 0;
+  }
+}

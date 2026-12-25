@@ -1,0 +1,188 @@
+{
+  "title": "Коннекторы",
+  "refreshTooltip": "Перепроверить подключения",
+  "refreshAria": "Обновить коннекторы",
+  "filter": {
+    "all": "Все",
+    "connected": "Подключённые",
+    "preset": "Пресеты",
+    "custom": "Добавленные"
+  },
+  "addCustom": "Добавить коннектор",
+  "empty": "Здесь пока нет коннекторов.",
+  "card": {
+    "connected": "Подключён",
+    "connecting": "Подключение…",
+    "error": "Ошибка",
+    "signIn": "Вход",
+    "unsupported": "Не поддерживается",
+    "disabled": "Отключён",
+    "custom": "Добавленный",
+    "auth": "авторизация: {{auth}}",
+    "toolsCount_one": "{{count}} инструмент",
+    "toolsCount_few": "{{count}} инструмента",
+    "toolsCount_many": "{{count}} инструментов",
+    "enable": "Включить",
+    "disable": "Выключить",
+    "toggleAria": "Переключить коннектор",
+    "delete": "Удалить коннектор"
+  },
+  "errors": {
+    "load": "Не удалось загрузить коннекторы: {{error}}",
+    "refresh": "Не удалось обновить: {{error}}",
+    "update": "Не удалось обновить коннектор: {{error}}",
+    "delete": "Не удалось удалить коннектор: {{error}}",
+    "nameRequired": "Укажи название.",
+    "urlRequired": "Для http/sse нужен URL.",
+    "credsRequired": "Нужны client ID и секрет.",
+    "tarballRequired": "Выбери .tgz-файл локального пакета.",
+    "pkgRequired": "Для stdio нужен npm-пакет.",
+    "connectionFailed": "Не удалось подключиться: {{error}}",
+    "signInFailed": "Не удалось войти: {{error}}",
+    "signInTimeout": "Время входа истекло. Попробуй ещё раз."
+  },
+  "form": {
+    "name": "Название",
+    "namePlaceholder": "напр. Мой MCP-сервер",
+    "description": "Описание",
+    "descriptionPlaceholder": "Необязательно",
+    "transport": "Транспорт",
+    "transportHttp": "HTTP (Streamable)",
+    "transportSse": "SSE",
+    "transportStdio": "stdio (npm-пакет)",
+    "authentication": "Авторизация",
+    "authNone": "Нет",
+    "authApiKey": "API-ключ",
+    "authOauth": "OAuth",
+    "packageSource": "Источник пакета",
+    "pkgNpm": "Реестр npm",
+    "pkgLocal": "Локальный архив (.tgz)",
+    "npmPackage": "npm-пакет",
+    "npmPackagePlaceholder": "напр. @scope/mcp-server",
+    "npmPackageHint": "Устанавливается по требованию и запускается встроенным в приложение Node.",
+    "localTarball": "Локальный архив",
+    "localTarballHint": "Архив пакета, собранный командой npm pack, — тот же файл, что публикуется в реестр. Когда файл меняется, пакет переустанавливается при следующем подключении (выключи и включи коннектор).",
+    "chooseTgz": "Выбрать .tgz-файл…",
+    "noFile": "Файл не выбран",
+    "packageInfo": "Пакет: {{pkg}}",
+    "serverUrl": "URL сервера",
+    "presetMeta": "Транспорт: {{transport}} · Авторизация: {{auth}}",
+    "arguments": "Аргументы",
+    "argumentsHint": "Через пробелы или с новой строки; значения с пробелами бери в кавычки.",
+    "argumentsHintPreset": "Через пробелы или с новой строки; значения с пробелами бери в кавычки. Очисти поле, чтобы вернуть значение по умолчанию.",
+    "envTitle": "Переменные окружения",
+    "envHint": "Настройки и секреты (например, API-токены), передаваемые серверу.",
+    "envValuePlaceholder": "значение",
+    "removeVarAria": "Удалить переменную",
+    "addVariable": "Добавить переменную",
+    "apiKey": "API-ключ",
+    "apiKeySaved": "•••••••• (сохранён — оставь пустым, чтобы не менять)",
+    "apiKeyPlaceholder": "Вставь свой API-ключ",
+    "oauthClientId": "OAuth client ID",
+    "oauthClientIdHintRequired": "Создай OAuth-клиент (Desktop app) в своём проекте Google Cloud и вставь его сюда.",
+    "oauthClientIdHintOptional": "Необязательно — только для серверов без динамической регистрации.",
+    "oauthClientSecret": "OAuth client secret",
+    "oauthCredsSaved": "•••• (сохранено — оставь пустым, чтобы не менять)"
+  },
+  "watch": {
+    "ownerId": "ID владельца",
+    "ownerHint": "Твой числовой ID пользователя. В личных чатах компаньон отвечает только ему.",
+    "ownerEmpty": "Пусто = компаньон не отвечает никому.",
+    "ownerPlaceholder": "напр. 123456789",
+    "voice": "Озвучивать ответы вслух",
+    "voiceHint": "Ответы в мессенджер также проговариваются вслух на десктопе. Выключено — ответы только текстом.",
+    "trustedTitle": "Доверенные чаты",
+    "trustedHint": "Групповые чаты, в которых компаньон тоже отвечает. Все их участники общаются с одним и тем же компаньоном и делят контекст его разговора.",
+    "chatIdPlaceholder": "ID чата",
+    "labelPlaceholder": "Метка (необязательно)",
+    "mentionsOnly": "Упоминание",
+    "allMessages": "Все",
+    "removeChatAria": "Удалить доверенный чат",
+    "addChat": "Добавить чат",
+    "saved": "Сохранено",
+    "save": "Сохранить настройки"
+  },
+  "oauth": {
+    "inFlight": "Заверши вход в браузере и возвращайся сюда.",
+    "signedIn": "Вход выполнен. Нажми «Подключить», чтобы включить этот коннектор.",
+    "explain": "Вход откроет браузер для авторизации. Доступ остаётся на этом устройстве.",
+    "page": {
+      "successTitle": "Вход выполнен",
+      "successText": "Можно закрыть эту вкладку и вернуться в {{app}}.",
+      "errorTitle": "Не удалось войти",
+      "errorText": "Вернитесь в {{app}} и попробуйте ещё раз."
+    }
+  },
+  "postSignIn": {
+    "connectFirst": "Сначала подключи коннектор, потом входи.",
+    "browser": "Заверши вход в браузере…",
+    "checking": "Проверяем статус входа…",
+    "signedIn": "Вход выполнен. Компаньон может пользоваться этим коннектором.",
+    "required": "Чтобы компаньон мог пользоваться этим коннектором, нужно войти.",
+    "reauth": "Войти заново"
+  },
+  "test": {
+    "ok_one": "Соединение в порядке — {{count}} инструмент: {{list}}",
+    "ok_few": "Соединение в порядке — {{count}} инструмента: {{list}}",
+    "ok_many": "Соединение в порядке — {{count}} инструментов: {{list}}"
+  },
+  "actions": {
+    "test": "Проверить",
+    "disconnect": "Отключить",
+    "signIn": "Войти",
+    "connect": "Подключить"
+  },
+  "deleteModal": {
+    "title": "Удалить коннектор",
+    "body": "Удалить коннектор <b>{{name}}</b>? Его инструменты пропадут у твоего компаньона.",
+    "inUse": "Коннектор <b>{{name}}</b> включён в других профилях: {{profiles}}. Чтобы удалить его, выключи его там."
+  },
+  "presets": {
+    "playwright": {
+      "description": "Управление браузером: открывать страницы, кликать, печатать и читать содержимое."
+    },
+    "uvi-motions": {
+      "description": "Встроенный пак движений аватара: взмахи рукой, позы, прыжки, воздушный поцелуй и другое; проигрываются на 3D-аватаре по запросу. Animation credits to pixiv Inc.'s VRoid Project."
+    },
+    "uvi-dances": {
+      "description": "Встроенный пак танцев аватара: разные настроения и стили; проигрываются на 3D-аватаре по запросу."
+    },
+    "telegram-bot": {
+      "description": "Общайся из Telegram: сообщения твоему боту приходят сюда, а ответ приходит прямо в чат Telegram.",
+      "watch": {
+        "ownerHint": "Telegram: отправь своему боту /setup, и он покажет твой ID.",
+        "chatPlaceholder": "ID чата (напр. -1001234567890)"
+      }
+    },
+    "discord-bot": {
+      "description": "Общайся из Discord: напиши боту в личку, и ответ придёт в чат; добавь бота в доверенный канал, чтобы общаться вместе с друзьями.",
+      "watch": {
+        "ownerHint": "Discord: включи режим разработчика (Настройки → Расширенные), затем клик правой кнопкой по своему нику → «Копировать ID пользователя».",
+        "chatPlaceholder": "ID канала (правый клик по каналу → «Копировать ID канала»)"
+      }
+    },
+    "gmail": {
+      "description": "Читай, ищи, отправляй и разбирай свою почту Gmail: письма, черновики, цепочки и ярлыки. Нужны Client ID и Client Secret OAuth Google Cloud (тип Desktop app) с включённым Gmail API."
+    },
+    "google-calendar": {
+      "description": "Читай и веди свой Google Календарь: список, поиск, создание и изменение событий, проверка занятости. Нужны Client ID и Client Secret OAuth Google Cloud (тип Desktop app) с включённым Google Calendar API."
+    },
+    "notion": {
+      "description": "Поиск и управление твоими страницами, базами и комментариями Notion."
+    },
+    "todoist": {
+      "description": "Управляй задачами и проектами Todoist: добавляй, завершай, переноси и ищи задачи, комментарии и метки."
+    },
+    "spotify": {
+      "description": "Управляй плеером Spotify: воспроизведение, пауза, пропуск, очередь, устройства, поиск, плейлисты и библиотека. Нужен Client ID Spotify (developer.spotify.com). Добавь Redirect URI http://127.0.0.1:8888/callback. Управление воспроизведением требует Spotify Premium."
+    },
+    "twitch": {
+      "description": "Доступ к чату Twitch-стрима: читать последние сообщения, отвечать и реагировать на происходящее. Нужен пользовательский access-токен Twitch со scopes chat:read + chat:edit (например, с twitchtokengenerator.com) и канал для подключения.",
+      "watch": {
+        "ownerHint": "Twitch: логин твоего канала строчными буквами (имя в twitch.tv/<login>).",
+        "chatPlaceholder": "Логин канала (строчными, без #)",
+        "trustedNote": "Доверенные чаты — это другие каналы Twitch; сначала бот должен к ним присоединиться (env TWITCH_CHANNEL или инструмент joinChannel)."
+      }
+    }
+  }
+}

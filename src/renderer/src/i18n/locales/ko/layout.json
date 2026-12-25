@@ -1,0 +1,135 @@
+{
+  "appName": "UVI",
+  "appTagline": "AI 음성 파트너",
+  "nav": {
+    "home": "홈",
+    "modules": "모듈",
+    "avatars": "아바타",
+    "character": "캐릭터",
+    "scheduler": "스케줄러",
+    "connectors": "커넥터",
+    "skills": "스킬",
+    "settings": "설정",
+    "history": "기록"
+  },
+  "profiles": {
+    "switch": "프로필 전환",
+    "newProfile": "새 프로필",
+    "renameAria": "프로필 이름 변경",
+    "deleteAria": "프로필 삭제",
+    "switchFailed": "프로필을 전환하지 못했어요: {{error}}",
+    "nameLabel": "이름",
+    "nameRequired": "이름을 입력해 주세요",
+    "nameTaken": "같은 이름의 프로필이 이미 있어요",
+    "create": {
+      "title": "새 프로필",
+      "source": "시작 방식",
+      "sourceDefault": "기본 템플릿",
+      "sourceDefaultHint": "처음 설치했을 때의 우비예요. 원래 성격과 설정으로 시작하고, AI 제공업체는 처음부터 설정해요.",
+      "sourceCopy": "프로필 복사",
+      "sourceCopyHint": "설정, 성격, 내 소개, 메모리를 복사해요. 채팅 기록은 새로 시작해요.",
+      "copyFrom": "복사할 프로필",
+      "submit": "만들기",
+      "failed": "프로필을 만들지 못했어요: {{error}}"
+    },
+    "rename": {
+      "title": "프로필 이름 변경",
+      "failed": "프로필 이름을 변경하지 못했어요: {{error}}"
+    },
+    "delete": {
+      "title": "프로필 삭제",
+      "body": "<b>{{name}}</b> 프로필을 삭제할까요? 프로필이 성격, 메모리, 채팅 기록과 함께 휴지통으로 이동해요.",
+      "failed": "프로필을 삭제하지 못했어요: {{error}}"
+    }
+  },
+  "companion": {
+    "settingsButton": "컴패니언 설정",
+    "run": "컴패니언 실행",
+    "stop": "컴패니언 중지"
+  },
+  "companionSettings": {
+    "title": "컴패니언 설정",
+    "animation": "아바타 애니메이션",
+    "animationHint": "홈과 컴패니언 창에 적용됩니다.",
+    "speechGestures": "말할 때 제스처",
+    "gestureError": {
+      "load": "제스처 모델을 불러오지 못했습니다.",
+      "compute": "제스처를 계산하지 못했습니다.",
+      "stopped": "제스처 처리가 중지되었습니다."
+    },
+    "retryGestures": "제스처 다시 시도",
+    "idleAnimations": "대기 중 애니메이션",
+    "idleFolderHint": "이 공유 폴더에 .vrma 파일을 추가하면 아바타가 대기 중에 무작위로 재생합니다.",
+    "openIdleFolder": "대기 애니메이션 폴더 열기",
+    "idleFolderError": "대기 애니메이션 폴더를 열 수 없습니다.",
+    "animationError": "애니메이션 설정을 불러오거나 저장하지 못했습니다.",
+    "resizable": "창 크기 조절",
+    "resizableHint": "가장자리나 모서리를 드래그하세요. 크기는 기억되고, ‘크기 초기화’를 누르면 홈에서의 크기로 돌아가요.",
+    "resetSize": "크기 초기화",
+    "showCorners": "창 모서리 표시",
+    "clickThrough": "클릭 통과",
+    "clickThroughHint": "클릭이 아바타를 통과해요. 창을 끌거나 크기를 바꿀 수 없어요.",
+    "interactionReplies": "아바타와의 상호작용에 응답하기",
+    "interactionRepliesHint": "컴패니언의 손이나 발을 당기거나 바탕 화면에서 드래그하면 대답할 수 있어요.",
+    "shortcut": "단축키",
+    "shortcutHint": "어떤 앱에서든 누르면 컴패니언이 한 마디를 듣고 답해요. 컴패니언이 실행 중일 때 동작해요.",
+    "recording": "단축키를 눌러 주세요… (Esc — 취소)",
+    "notSet": "설정 안 됨",
+    "saveShortcut": "단축키 저장",
+    "changeShortcut": "단축키 변경",
+    "recordingHint": "반응이 없다면 시스템이나 다른 앱이 이 단축키를 쓰고 있어요. 다른 조합을 시도해 보세요.",
+    "savedAlert": "단축키가 저장되었어요",
+    "failedAlert": "이 단축키는 시스템이나 다른 앱이 쓰고 있어요. 다른 조합을 선택해 주세요."
+  },
+  "chatWindow": {
+    "open": "채팅 창 열기"
+  },
+  "tray": {
+    "show": "{{app}} 표시",
+    "openChat": "채팅 열기",
+    "closeCompanion": "컴패니언 닫기",
+    "standUp": "일어서기",
+    "resizable": "창 크기 조절",
+    "resetSize": "크기 초기화",
+    "showCorners": "창 모서리 표시",
+    "clickThrough": "컴패니언 클릭 통과",
+    "restartUpdate": "다시 시작하여 업데이트 적용",
+    "mic": "마이크",
+    "mute": "음성 끄기",
+    "ptt": "눌러서 말하기",
+    "always": "상시 듣기",
+    "about": "{{app}} 정보",
+    "aboutVersion": "버전",
+    "aboutWebsite": "웹사이트",
+    "aboutClose": "닫기",
+    "quit": "종료"
+  },
+  "appMenu": {
+    "about": "{{app}} 정보",
+    "services": "서비스",
+    "hide": "{{app}} 가리기",
+    "hideOthers": "기타 가리기",
+    "unhide": "모두 보기",
+    "quit": "{{app}} 종료",
+    "edit": "편집",
+    "undo": "실행 취소",
+    "redo": "실행 복귀",
+    "cut": "오려두기",
+    "copy": "복사하기",
+    "paste": "붙여넣기",
+    "selectAll": "전체 선택",
+    "window": "윈도우",
+    "minimize": "최소화",
+    "zoom": "확대/축소",
+    "close": "닫기",
+    "front": "모두 앞으로 가져오기",
+    "help": "도움말",
+    "documentation": "문서"
+  },
+  "updates": {
+    "title": "업데이트 준비 완료",
+    "restartNow": "다시 시작",
+    "download": "다운로드",
+    "quitInstall": "설치"
+  }
+}

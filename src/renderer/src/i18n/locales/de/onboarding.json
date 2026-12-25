@@ -1,0 +1,96 @@
+{
+  "wizardTitle": "Einrichtungsassistent",
+  "invite": {
+    "text": "Hi! Ich bin Uvi 👋 Ich kann noch nicht hören und sprechen. Eine kurze Einrichtung ändert das."
+  },
+  "welcome": {
+    "intro": "Anbindung von KI-Anbietern für Gehör (Spracherkennung), Sprachmodell und Stimme (Sprachsynthese). {{providers}} zur Auswahl, auch lokale (Ollama / LM Studio oder eigener Server).",
+    "providers_one": "{{count}} Anbieter",
+    "providers_other": "{{count}} Anbieter",
+    "recommended": "Empfohlen",
+    "recommendedHint": "Bewährte Anbieter für beste Qualität und minimale Latenz: ElevenLabs für Gehör und Stimme, dazu ein Sprachmodell deiner Wahl. Du kannst kostenlos starten und die Anbieter jederzeit wechseln.",
+    "minimal": "Minimal",
+    "minimalHint": "Der schnellste Weg, loszulegen. Ein Anbieter aus der Liste der unterstützten für das Sprachmodell. Schreib sofort per Text. Gehör und Stimme lassen sich später anbinden.",
+    "manual": "Manuelle Einrichtung",
+    "manualHint": "Wähle für jedes Modul (Gehör, Sprachmodell und Stimme) einen beliebigen Anbieter aus der Liste der unterstützten.",
+    "skip": "Überspringen"
+  },
+  "manual": {
+    "intro": "Richte jedes Modul in deinem Tempo ein — die Checkliste zeigt, was gerade läuft. Du kommst jederzeit über „Einrichtungsassistent“ im Bereich „Module“ hierher zurück.",
+    "guidance": {
+      "stt": "Wandelt deine Stimme in Text um. Je schneller die Erkennung, desto früher beginnt die Antwort.",
+      "llm": "Nimm am besten schnelle multimodale Modelle mit Tool-Unterstützung — Fähigkeiten, Konnektoren und andere Agent-Funktionen bauen auf Tools auf.",
+      "tts": "Die Stimme, in der die Antworten klingen. Anbieter mit Streaming-Synthese liefern die kürzeste Verzögerung, bis du sie hörst."
+    },
+    "notConfigured": "Nicht konfiguriert",
+    "configure": "Einrichten",
+    "back": "Zurück",
+    "done": "Fertig"
+  },
+  "rec": {
+    "errors": {
+      "unauthorized": "Der Anbieter hat diesen API-Schlüssel abgelehnt. Überprüf ihn und versuch es noch einmal.",
+      "unreachable": "Der Anbieter war nicht erreichbar. Prüf deine Internetverbindung und versuch es noch einmal.",
+      "restricted": "Dieser Schlüssel ist eingeschränkt und hat keinen Zugriff auf die benötigten Funktionen. Erstelle in ElevenLabs einen Schlüssel mit ausgeschaltetem „Restrict Key“."
+    },
+    "steps": {
+      "voice": "Stimme",
+      "finish": "Abschluss"
+    },
+    "success": {
+      "title": "Alles bereit!",
+      "body": "Gehör, Verstand und Stimme sind eingerichtet. Sag Hallo.",
+      "sayHi": "Auf der Startseite Hallo sagen"
+    },
+    "variant": {
+      "separate": "Getrennte Schlüssel",
+      "openrouter": "Ein OpenRouter-Schlüssel"
+    },
+    "el": {
+      "intro": "ElevenLabs liefert sowohl das Gehör (Spracherkennung, {{sttModel}}) als auch die Stimme ({{ttsModel}}). Das Sprachmodell wird separat verbunden, im nächsten Schritt. Du kannst kostenlos starten: ElevenLabs und einige Anbieter von Sprachmodellen haben ein kostenloses Kontingent.",
+      "noAccount": "Noch kein Konto?",
+      "createKey": "Erstelle einen Schlüssel auf elevenlabs.io",
+      "restrictHint": "Schalte beim Erstellen des Schlüssels den Schalter „Restrict Key“ aus: sonst hat der Schlüssel keinen Zugriff auf Spracherkennung und Sprachsynthese.",
+      "keyLabel": "ElevenLabs API-Schlüssel"
+    },
+    "or": {
+      "intro": "OpenRouter deckt Gehör ({{sttModel}}), Sprachmodell ({{llmModel}}) und Stimme ({{ttsModel}}) ab, alle drei Module mit einem gemeinsamen Schlüssel. Dafür muss das Guthaben aufgeladen sein."
+    },
+    "voice": {
+      "intro": "Wähle die Stimme, in der die Antworten klingen sollen. Die Stimmen kommen aus deiner ElevenLabs-Bibliothek. Du kannst sie jederzeit in den Modulen ändern.",
+      "introOpenRouter": "Wähle die Stimme, in der die Antworten klingen sollen, oder füge die voice_id einer ElevenLabs-Stimme ein. Du kannst sie jederzeit in den Modulen ändern.",
+      "loading": "Deine Stimmbibliothek wird geladen…",
+      "voiceLabel": "Stimme",
+      "voicePlaceholder": "Wähle eine Stimme",
+      "voiceIdLabel": "Stimm-ID",
+      "voiceIdHint": "Die Stimmbibliothek ließ sich nicht laden: Füge eine ElevenLabs voice_id manuell ein."
+    },
+    "llm": {
+      "intro": "Wähle einen Anbieter für das Sprachmodell aus den empfohlenen mit minimaler Latenz. Du kannst jederzeit in den Modulen wechseln.",
+      "providerPlaceholder": "Wähle einen Anbieter",
+      "why": {
+        "openrouter": "OpenRouter öffnet Hunderte von Modellen mit einem Schlüssel. Hier läuft {{model}}, dafür muss das Guthaben aufgeladen sein.",
+        "gemini": "{{model}} direkt von Google: eines der schnellsten Modelle mit Vision und Tool-Aufrufen. Für den Start reicht das kostenlose Kontingent.",
+        "alibaba": "{{model}} bei Alibaba Cloud: schnell und stabil, mit Vision und Tool-Aufrufen. Qwen-Modelle haben ein kostenloses Kontingent für die ersten 90 Tage."
+      },
+      "createKey": "Erstelle einen Schlüssel auf {{site}}",
+      "keyLabel": "{{provider}} API-Schlüssel"
+    },
+    "finish": {
+      "intro": "Bereit zum Anwenden. Der Assistent legt eigene Anbieter-Einträge an und aktiviert sie; deine bestehenden Anbieter bleiben unberührt.",
+      "switchWarning": "Die aktiven Anbieter für {{modules}} werden auf die Einträge des Assistenten umgestellt. Du kannst jederzeit in den Modulen zurückwechseln.",
+      "outro": "Diese Einrichtung ist ein bewährter Startpunkt: Sobald du dich mit Anbietern auskennst, wähle in den Modulen einen beliebigen der {{count}} unterstützten.",
+      "apply": "Einrichtung anwenden"
+    },
+    "continue": "Weiter",
+    "back": "Zurück"
+  },
+  "to": {
+    "intro": "Wähle den KI-Anbieter für das LLM.",
+    "modelIntro": "Wähle unten ein passendes Modell aus der Liste.",
+    "subtitlesHint": "Antworten erscheinen auch über dem Avatar, auf der Startseite und im Companion-Fenster. Größe und Farbe: Einstellungen → Erscheinungsbild.",
+    "success": {
+      "body": "Alles bereit für den Text-Chat. Sag Hallo. Gehör und Stimme kannst du jederzeit in den Modulen oder über den Einrichtungsassistenten ergänzen."
+    }
+  }
+}

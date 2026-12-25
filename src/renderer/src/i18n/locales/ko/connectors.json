@@ -1,0 +1,184 @@
+{
+  "title": "커넥터",
+  "refreshTooltip": "연결 다시 확인",
+  "refreshAria": "커넥터 새로고침",
+  "filter": {
+    "all": "전체",
+    "connected": "연결됨",
+    "preset": "프리셋",
+    "custom": "추가됨"
+  },
+  "addCustom": "커넥터 추가",
+  "empty": "아직 커넥터가 없어요.",
+  "card": {
+    "connected": "연결됨",
+    "connecting": "연결 중…",
+    "error": "오류",
+    "signIn": "로그인",
+    "unsupported": "지원 안 됨",
+    "disabled": "꺼짐",
+    "custom": "추가됨",
+    "auth": "인증: {{auth}}",
+    "toolsCount_other": "도구 {{count}}개",
+    "enable": "켜기",
+    "disable": "끄기",
+    "toggleAria": "커넥터 켜기/끄기",
+    "delete": "커넥터 삭제"
+  },
+  "errors": {
+    "load": "커넥터를 불러오지 못했어요: {{error}}",
+    "refresh": "새로고침에 실패했어요: {{error}}",
+    "update": "커넥터를 업데이트하지 못했어요: {{error}}",
+    "delete": "커넥터를 삭제하지 못했어요: {{error}}",
+    "nameRequired": "이름을 입력해 주세요.",
+    "urlRequired": "http/sse에는 URL이 필요해요.",
+    "credsRequired": "클라이언트 ID와 시크릿이 필요해요.",
+    "tarballRequired": "로컬 패키지의 .tgz 파일을 선택해 주세요.",
+    "pkgRequired": "stdio에는 npm 패키지가 필요해요.",
+    "connectionFailed": "연결에 실패했어요: {{error}}",
+    "signInFailed": "로그인에 실패했어요: {{error}}",
+    "signInTimeout": "로그인 시간이 초과되었어요. 다시 시도해 주세요."
+  },
+  "form": {
+    "name": "이름",
+    "namePlaceholder": "예: 내 MCP 서버",
+    "description": "설명",
+    "descriptionPlaceholder": "선택 사항",
+    "transport": "전송 방식",
+    "transportHttp": "HTTP (Streamable)",
+    "transportSse": "SSE",
+    "transportStdio": "stdio (npm 패키지)",
+    "authentication": "인증",
+    "authNone": "없음",
+    "authApiKey": "API 키",
+    "authOauth": "OAuth",
+    "packageSource": "패키지 소스",
+    "pkgNpm": "npm 레지스트리",
+    "pkgLocal": "로컬 타르볼 (.tgz)",
+    "npmPackage": "npm 패키지",
+    "npmPackagePlaceholder": "예: @scope/mcp-server",
+    "npmPackageHint": "필요할 때 설치되고, 앱에 내장된 Node로 실행돼요.",
+    "localTarball": "로컬 타르볼",
+    "localTarballHint": "npm pack으로 만든 패키지 타르볼(레지스트리에 게시되는 것과 같은 파일이에요). 파일이 바뀌면 다음 연결 때 패키지가 다시 설치돼요(커넥터를 껐다가 켜 주세요).",
+    "chooseTgz": ".tgz 파일 선택…",
+    "noFile": "선택된 파일 없음",
+    "packageInfo": "패키지: {{pkg}}",
+    "serverUrl": "서버 URL",
+    "presetMeta": "전송 방식: {{transport}} · 인증: {{auth}}",
+    "arguments": "인수",
+    "argumentsHint": "공백이나 줄바꿈으로 구분해요. 공백이 있는 값은 따옴표로 감싸 주세요.",
+    "argumentsHintPreset": "공백이나 줄바꿈으로 구분해요. 공백이 있는 값은 따옴표로 감싸 주세요. 비우면 기본값으로 돌아가요.",
+    "envTitle": "환경 변수",
+    "envHint": "서버에 전달되는 설정과 시크릿(예: API 토큰)이에요.",
+    "envValuePlaceholder": "값",
+    "removeVarAria": "변수 삭제",
+    "addVariable": "변수 추가",
+    "apiKey": "API 키",
+    "apiKeySaved": "•••••••• (저장됨 — 유지하려면 비워 두세요)",
+    "apiKeyPlaceholder": "API 키를 붙여넣으세요",
+    "oauthClientId": "OAuth 클라이언트 ID",
+    "oauthClientIdHintRequired": "Google Cloud 프로젝트에서 OAuth 클라이언트(Desktop app)를 만들고 여기에 붙여넣으세요.",
+    "oauthClientIdHintOptional": "선택 사항 — 동적 등록을 지원하지 않는 서버에만 필요해요.",
+    "oauthClientSecret": "OAuth 클라이언트 시크릿",
+    "oauthCredsSaved": "•••• (저장됨 — 유지하려면 비워 두세요)"
+  },
+  "watch": {
+    "ownerId": "소유자 ID",
+    "ownerHint": "내 숫자 사용자 ID — 1:1 채팅에서는 이 ID에게만 답해요.",
+    "ownerEmpty": "비워 두면 아무에게도 답하지 않아요.",
+    "ownerPlaceholder": "예: 123456789",
+    "voice": "답장을 소리 내어 말하기",
+    "voiceHint": "메신저로 보내는 답장을 데스크톱에서도 소리 내어 읽어요. 끄면 텍스트로만 답해요.",
+    "trustedTitle": "신뢰할 수 있는 채팅",
+    "trustedHint": "컴패니언이 함께 답하는 그룹 채팅이에요. 그곳의 모두가 같은 컴패니언과 대화하고 대화 컨텍스트를 공유해요.",
+    "chatIdPlaceholder": "채팅 ID",
+    "labelPlaceholder": "라벨 (선택)",
+    "mentionsOnly": "멘션",
+    "allMessages": "전체",
+    "removeChatAria": "신뢰할 수 있는 채팅 삭제",
+    "addChat": "채팅 추가",
+    "saved": "저장됨",
+    "save": "설정 저장"
+  },
+  "oauth": {
+    "inFlight": "브라우저에서 로그인을 마친 뒤 여기로 돌아오세요.",
+    "signedIn": "로그인되었어요. ‘연결’을 눌러 이 커넥터를 켜 주세요.",
+    "explain": "로그인하면 브라우저가 열려 권한을 승인해요. 접근 권한은 이 기기에만 남아요.",
+    "page": {
+      "successTitle": "로그인되었어요",
+      "successText": "이 탭을 닫고 {{app}} 앱으로 돌아가세요.",
+      "errorTitle": "로그인에 실패했어요",
+      "errorText": "{{app}} 앱으로 돌아가서 다시 시도해 주세요."
+    }
+  },
+  "postSignIn": {
+    "connectFirst": "먼저 연결한 다음 로그인해 주세요.",
+    "browser": "브라우저에서 로그인을 완료해 주세요…",
+    "checking": "로그인 상태 확인 중…",
+    "signedIn": "로그인되었어요. 이제 컴패니언이 이 커넥터를 사용할 수 있어요.",
+    "required": "컴패니언이 이 커넥터를 사용하려면 로그인이 필요해요.",
+    "reauth": "다시 로그인"
+  },
+  "test": {
+    "ok_other": "연결 정상 — 도구 {{count}}개: {{list}}"
+  },
+  "actions": {
+    "test": "테스트",
+    "disconnect": "연결 해제",
+    "signIn": "로그인",
+    "connect": "연결"
+  },
+  "deleteModal": {
+    "title": "커넥터 삭제",
+    "body": "<b>{{name}}</b> 커넥터를 삭제할까요? 이 커넥터의 도구들이 컴패니언에서 제거돼요.",
+    "inUse": "<b>{{name}}</b> 커넥터는 다른 프로필에서 켜져 있어요: {{profiles}}. 삭제하려면 그 프로필에서 꺼 주세요."
+  },
+  "presets": {
+    "playwright": {
+      "description": "웹 브라우저 조작 — 페이지 열기, 클릭, 입력, 내용 읽기."
+    },
+    "uvi-motions": {
+      "description": "내장 아바타 모션 팩: 손 흔들기, 포즈, 점프, 손키스 등을 요청하면 3D 아바타가 재생해요. Animation credits to pixiv Inc.'s VRoid Project."
+    },
+    "uvi-dances": {
+      "description": "내장 아바타 댄스 팩: 다양한 분위기와 스타일의 춤을 요청하면 3D 아바타가 재생해요."
+    },
+    "telegram-bot": {
+      "description": "Telegram에서 대화하세요: 봇에게 보낸 메시지가 여기로 전달되고, 답장은 Telegram 채팅으로 바로 돌아와요.",
+      "watch": {
+        "ownerHint": "Telegram: 봇에게 /setup을 보내면 내 ID를 알려줘요.",
+        "chatPlaceholder": "채팅 ID (예: -1001234567890)"
+      }
+    },
+    "discord-bot": {
+      "description": "Discord에서 대화하세요: 봇에게 DM을 보내면 답장이 채팅으로 돌아오고, 신뢰할 수 있는 채널에 봇을 추가하면 친구들과 함께 대화할 수 있어요.",
+      "watch": {
+        "ownerHint": "Discord: 개발자 모드를 켠 뒤(설정 → 고급), 내 이름을 우클릭 → ‘사용자 ID 복사하기’.",
+        "chatPlaceholder": "채널 ID (채널 우클릭 → ‘채널 ID 복사하기’)"
+      }
+    },
+    "gmail": {
+      "description": "Gmail을 읽고, 검색하고, 보내고, 정리해요: 메일, 임시보관 메일, 대화 스레드, 라벨. Gmail API가 활성화된 Google Cloud OAuth(Desktop app 유형)의 클라이언트 ID와 클라이언트 시크릿이 필요해요."
+    },
+    "google-calendar": {
+      "description": "Google Calendar를 읽고 관리해요: 일정 목록, 검색, 생성, 수정, 한가함/바쁨 확인. Google Calendar API가 활성화된 Google Cloud OAuth(Desktop app 유형)의 클라이언트 ID와 클라이언트 시크릿이 필요해요."
+    },
+    "notion": {
+      "description": "Notion 페이지, 데이터베이스, 댓글을 검색하고 관리해요."
+    },
+    "todoist": {
+      "description": "Todoist 작업과 프로젝트를 관리해요: 작업 추가·완료·일정 변경·검색은 물론 댓글과 라벨도 다뤄요."
+    },
+    "spotify": {
+      "description": "Spotify 플레이어를 조작해요: 재생, 일시정지, 건너뛰기, 대기열, 기기, 검색, 플레이리스트, 라이브러리. Spotify 클라이언트 ID가 필요해요(developer.spotify.com). Redirect URI http://127.0.0.1:8888/callback을 추가하세요. 재생 제어에는 Spotify Premium이 필요해요."
+    },
+    "twitch": {
+      "description": "Twitch 방송 채팅 접근: 최근 메시지를 읽고, 답장을 보내고, 상황에 반응해요. chat:read + chat:edit 스코프가 있는 Twitch 사용자 액세스 토큰(예: twitchtokengenerator.com에서 발급)과 입장할 채널이 필요해요.",
+      "watch": {
+        "ownerHint": "Twitch: 내 채널의 로그인 아이디를 소문자로 입력해요(twitch.tv/<login>의 이름).",
+        "chatPlaceholder": "채널 로그인 아이디 (소문자, # 없이)",
+        "trustedNote": "신뢰할 수 있는 채팅은 다른 Twitch 채널이에요. 봇이 먼저 입장해야 해요(TWITCH_CHANNEL 환경 변수 또는 joinChannel 도구)."
+      }
+    }
+  }
+}

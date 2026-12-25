@@ -1,0 +1,43 @@
+{
+  "title": "아바타",
+  "tabs": {
+    "added": "추가됨",
+    "explore": "카탈로그"
+  },
+  "added": {
+    "upload": "아바타 업로드",
+    "empty": "아직 아바타가 없어요. .vrm 모델을 업로드하거나 카탈로그에서 받아 보세요.",
+    "generatingPreview": "미리보기 생성 중…",
+    "inUse": "사용 중",
+    "default": "기본",
+    "use": "이 아바타 사용",
+    "deleteAria": "아바타 삭제",
+    "importError": "아바타를 가져오지 못했어요. 파일이 올바른 .vrm 모델인지 확인해 주세요.",
+    "rejectError": "파일이 거부되었어요. 200MB 이하의 .vrm 모델만 지원해요.",
+    "dropTitle": ".vrm 파일을 여기에 끌어다 놓거나 클릭해서 선택하세요",
+    "dropHint": "VRoid Studio / VRoid Hub / Booth Pm의 VRM 아바타를 지원해요. 미리보기는 자동으로 생성돼요.",
+    "deleteTitle": "아바타 삭제",
+    "deleteConfirm": "<b>{{name}}</b>을(를) 삭제할까요? 라이브러리에서 모델이 제거되며 되돌릴 수 없어요.",
+    "deleteInUse": "<b>{{name}}</b> 아바타는 다른 프로필에서 선택되어 있어요: {{profiles}}. 삭제하려면 먼저 그 프로필에서 다른 아바타를 골라 주세요."
+  },
+  "explore": {
+    "empty": "지금은 카탈로그에 받을 수 있는 아바타가 없어요.",
+    "noPreview": "미리보기 없음",
+    "download": "다운로드",
+    "downloaded": "다운로드됨"
+  },
+  "details": {
+    "openAria": "{{name}} 상세 보기",
+    "author": "제작자",
+    "license": "라이선스",
+    "redistribution": "재배포",
+    "modification": "수정",
+    "credit": "출처 표기",
+    "commercial": "상업적 이용",
+    "allowed": "허용",
+    "notAllowed": "금지",
+    "required": "필수",
+    "notRequired": "불필요",
+    "personalOnly": "개인 용도만"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "title": "Planer",
+  "addTask": "Aufgabe hinzufügen",
+  "empty": "Noch keine geplanten Aufgaben.",
+  "errors": {
+    "load": "Aufgaben konnten nicht geladen werden: {{error}}",
+    "run": "Aufgabe konnte nicht gestartet werden: {{error}}",
+    "delete": "Aufgabe konnte nicht gelöscht werden: {{error}}",
+    "save": "Aufgabe konnte nicht gespeichert werden: {{error}}",
+    "create": "Aufgabe konnte nicht erstellt werden: {{error}}",
+    "titleRequired": "Gib einen Titel an.",
+    "pickDateTime": "Wähle Datum und Uhrzeit.",
+    "invalidDateTime": "Datum und Uhrzeit sind ungültig.",
+    "futureTime": "Wähle einen Zeitpunkt in der Zukunft.",
+    "intervalMin": "Das Intervall muss mindestens 1 betragen.",
+    "pickTime": "Wähle eine Uhrzeit.",
+    "dayOfMonthRange": "Der Tag des Monats muss zwischen 1 und 31 liegen."
+  },
+  "notice": {
+    "running": "„{{title}}“ wird jetzt ausgeführt.",
+    "busy": "Dein Companion ist gerade beschäftigt oder hat keinen LLM-Anbieter; versuch es gleich noch einmal."
+  },
+  "editor": {
+    "addTitle": "Aufgabe hinzufügen",
+    "addHint": "Füge hier eine Aufgabe hinzu, oder bitte einfach deinen Companion, eine einzuplanen.",
+    "editTitle": "Aufgabe bearbeiten",
+    "titleLabel": "Titel",
+    "titlePlaceholder": "z. B. Nachrichtenüberblick",
+    "instructionsLabel": "Anweisungen",
+    "instructionsHint": "Was soll beim Ausführen der Aufgabe passieren? Leer lassen für eine einfache Erinnerung.",
+    "instructionsPlaceholder": "z. B. Such im Web die Top-News von heute, fasse sie zusammen und speichere sie in einer Notiz.",
+    "oneTime": "Einmalig",
+    "recurring": "Wiederkehrend",
+    "when": "Wann",
+    "whenPlaceholder": "Datum und Uhrzeit wählen",
+    "repeatEvery": "Wiederholen alle",
+    "unit": "Einheit",
+    "onWeekday": "Am Wochentag",
+    "onDayOfMonth": "Am Tag des Monats",
+    "startingAt": "Beginnend ab",
+    "atTime": "Um",
+    "startingAtHint": "Verankert den Zyklus; der erste Lauf ist der nächste Slot ab jetzt.",
+    "create": "Erstellen"
+  },
+  "units": {
+    "minute_one": "Minute",
+    "minute_other": "Minuten",
+    "hour_one": "Stunde",
+    "hour_other": "Stunden",
+    "day_one": "Tag",
+    "day_other": "Tage",
+    "week_one": "Woche",
+    "week_other": "Wochen",
+    "month_one": "Monat",
+    "month_other": "Monate"
+  },
+  "card": {
+    "recurring": "Wiederkehrend",
+    "done": "Erledigt",
+    "scheduled": "Geplant",
+    "runNow": "Jetzt ausführen",
+    "runAria": "Aufgabe jetzt ausführen",
+    "deleteTask": "Aufgabe löschen",
+    "next": "nächster Lauf {{rel}}",
+    "every": {
+      "minute_one": "Jede Minute",
+      "minute_other": "Alle {{count}} Minuten",
+      "hour_one": "Jede Stunde",
+      "hour_other": "Alle {{count}} Stunden",
+      "day_one": "Jeden Tag",
+      "day_other": "Alle {{count}} Tage",
+      "week_one": "Jede Woche",
+      "week_other": "Alle {{count}} Wochen",
+      "month_one": "Jeden Monat",
+      "month_other": "Alle {{count}} Monate"
+    },
+    "fromTime": "{{every}} ab {{time}}",
+    "everyHourAt": "Jede Stunde um :{{minutes}}",
+    "atTime": "{{every}} um {{time}}",
+    "onWeekdayAt": "{{every}} am {{weekday}} um {{time}}",
+    "onDayAt": "{{every}} am {{day}}. um {{time}}",
+    "relative": {
+      "dueNow": "jetzt fällig",
+      "lessMin": "in <1 Min.",
+      "min": "in {{count}} Min.",
+      "hours": "in {{count}} Std.",
+      "days": "in {{count}} Tagen"
+    }
+  },
+  "deleteModal": {
+    "title": "Aufgabe löschen",
+    "body": "Aufgabe <b>{{title}}</b> löschen? Sie wird dann nicht mehr ausgeführt."
+  }
+}

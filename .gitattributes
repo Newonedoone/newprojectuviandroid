@@ -1,0 +1,9 @@
+# Байты манифеста и данных OpenANI проверяются по SHA-256, в том числе на Windows.
+resources/openani/*.json text eol=lf
+resources/openani/*.f32 binary
+resources/openani/LICENSE text eol=lf
+resources/openani/NOTICE text eol=lf
+
+# Скрипт и шаблон Linux попадают в пакет и при сборке на другой ОС.
+build/linux-launcher.sh text eol=lf
+build/linux-apparmor.tpl text eol=lf

@@ -1,0 +1,19 @@
+// Классический чат сессии: шапка фиксирована сверху, инпут — снизу, между ними
+// растягивается скролл-область сообщений. Стили самой ленты и инпута — общие
+// (components/Chat/Chat.module.scss), здесь — только раскладка
+// страницы.
+
+.chatRoot {
+  display: flex;
+  flex-direction: column;
+  // Высота окна минус хедер (50) и вертикальные паддинги HistoryLayout (md×2).
+  height: calc(100vh - 82px);
+  gap: var(--mantine-spacing-md);
+}
+
+// Заголовок не выпихивает кнопку TTS — обрезаем длинный title многоточием.
+.title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

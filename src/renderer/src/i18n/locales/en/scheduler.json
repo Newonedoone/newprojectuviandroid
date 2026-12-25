@@ -1,0 +1,94 @@
+{
+  "title": "Scheduler",
+  "addTask": "Add task",
+  "empty": "No scheduled tasks yet.",
+  "errors": {
+    "load": "Failed to load tasks: {{error}}",
+    "run": "Failed to run task: {{error}}",
+    "delete": "Failed to delete task: {{error}}",
+    "save": "Failed to save task: {{error}}",
+    "create": "Failed to create task: {{error}}",
+    "titleRequired": "Title is required.",
+    "pickDateTime": "Pick a date and time.",
+    "invalidDateTime": "Invalid date and time.",
+    "futureTime": "Pick a time in the future.",
+    "intervalMin": "Interval must be 1 or more.",
+    "pickTime": "Pick a time.",
+    "dayOfMonthRange": "Day of month must be between 1 and 31."
+  },
+  "notice": {
+    "running": "Running “{{title}}” now.",
+    "busy": "Your companion is busy or has no LLM provider right now, so try again in a moment."
+  },
+  "editor": {
+    "addTitle": "Add task",
+    "addHint": "Add a task here, or just ask your companion to schedule one for you.",
+    "editTitle": "Edit task",
+    "titleLabel": "Title",
+    "titlePlaceholder": "e.g. News digest",
+    "instructionsLabel": "Instructions",
+    "instructionsHint": "What should happen when the task runs? Leave empty for a plain reminder.",
+    "instructionsPlaceholder": "e.g. Search the web for today's top news, summarize it, and save it to a note.",
+    "oneTime": "One-time",
+    "recurring": "Recurring",
+    "when": "When",
+    "whenPlaceholder": "Pick date and time",
+    "repeatEvery": "Repeat every",
+    "unit": "Unit",
+    "onWeekday": "On day of week",
+    "onDayOfMonth": "On day of month",
+    "startingAt": "Starting at",
+    "atTime": "At time",
+    "startingAtHint": "Aligns the cycle; the first run is the next slot at or after now.",
+    "create": "Create"
+  },
+  "units": {
+    "minute_one": "minute",
+    "minute_other": "minutes",
+    "hour_one": "hour",
+    "hour_other": "hours",
+    "day_one": "day",
+    "day_other": "days",
+    "week_one": "week",
+    "week_other": "weeks",
+    "month_one": "month",
+    "month_other": "months"
+  },
+  "card": {
+    "recurring": "Recurring",
+    "done": "Done",
+    "scheduled": "Scheduled",
+    "runNow": "Run now",
+    "runAria": "Run task now",
+    "deleteTask": "Delete task",
+    "next": "next {{rel}}",
+    "every": {
+      "minute_one": "Every minute",
+      "minute_other": "Every {{count}} minutes",
+      "hour_one": "Every hour",
+      "hour_other": "Every {{count}} hours",
+      "day_one": "Every day",
+      "day_other": "Every {{count}} days",
+      "week_one": "Every week",
+      "week_other": "Every {{count}} weeks",
+      "month_one": "Every month",
+      "month_other": "Every {{count}} months"
+    },
+    "fromTime": "{{every}} from {{time}}",
+    "everyHourAt": "Every hour at :{{minutes}}",
+    "atTime": "{{every}} at {{time}}",
+    "onWeekdayAt": "{{every}} on {{weekday}} at {{time}}",
+    "onDayAt": "{{every}} on day {{day}} at {{time}}",
+    "relative": {
+      "dueNow": "due now",
+      "lessMin": "in <1 min",
+      "min": "in {{count}} min",
+      "hours": "in {{count}} h",
+      "days": "in {{count}} d"
+    }
+  },
+  "deleteModal": {
+    "title": "Delete task",
+    "body": "Delete the task <b>{{title}}</b>? It will no longer run."
+  }
+}

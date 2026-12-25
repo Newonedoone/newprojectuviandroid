@@ -1,0 +1,184 @@
+{
+  "title": "コネクター",
+  "refreshTooltip": "接続を再チェック",
+  "refreshAria": "コネクターを更新",
+  "filter": {
+    "all": "すべて",
+    "connected": "接続済み",
+    "preset": "プリセット",
+    "custom": "追加済み"
+  },
+  "addCustom": "コネクターを追加",
+  "empty": "ここにはまだコネクターがありません。",
+  "card": {
+    "connected": "接続済み",
+    "connecting": "接続中…",
+    "error": "エラー",
+    "signIn": "サインイン",
+    "unsupported": "非対応",
+    "disabled": "無効",
+    "custom": "追加済み",
+    "auth": "認証: {{auth}}",
+    "toolsCount_other": "ツール {{count}} 件",
+    "enable": "有効にする",
+    "disable": "無効にする",
+    "toggleAria": "コネクターを切り替え",
+    "delete": "コネクターを削除"
+  },
+  "errors": {
+    "load": "コネクターの読み込みに失敗しました: {{error}}",
+    "refresh": "更新に失敗しました: {{error}}",
+    "update": "コネクターの更新に失敗しました: {{error}}",
+    "delete": "コネクターの削除に失敗しました: {{error}}",
+    "nameRequired": "名前を入力してください。",
+    "urlRequired": "http/sse には URL が必要です。",
+    "credsRequired": "クライアント ID とシークレットが必要です。",
+    "tarballRequired": "ローカルパッケージの .tgz ファイルを選択してください。",
+    "pkgRequired": "stdio には npm パッケージが必要です。",
+    "connectionFailed": "接続に失敗しました: {{error}}",
+    "signInFailed": "サインインに失敗しました: {{error}}",
+    "signInTimeout": "サインインがタイムアウトしました。もう一度お試しください。"
+  },
+  "form": {
+    "name": "名前",
+    "namePlaceholder": "例: マイ MCP サーバー",
+    "description": "説明",
+    "descriptionPlaceholder": "任意",
+    "transport": "トランスポート",
+    "transportHttp": "HTTP（Streamable）",
+    "transportSse": "SSE",
+    "transportStdio": "stdio（npm パッケージ）",
+    "authentication": "認証",
+    "authNone": "なし",
+    "authApiKey": "API キー",
+    "authOauth": "OAuth",
+    "packageSource": "パッケージの入手元",
+    "pkgNpm": "npm レジストリ",
+    "pkgLocal": "ローカルの tarball（.tgz）",
+    "npmPackage": "npm パッケージ",
+    "npmPackagePlaceholder": "例: @scope/mcp-server",
+    "npmPackageHint": "必要になった時点でインストールされ、アプリ内蔵の Node で実行されます。",
+    "localTarball": "ローカル tarball",
+    "localTarballHint": "npm pack で作成したパッケージの tarball：レジストリに公開されるものと同じファイルです。ファイルが変わると、次回の接続時にパッケージが再インストールされます（コネクターを一度オフにしてからオンに戻してください）。",
+    "chooseTgz": ".tgz ファイルを選択…",
+    "noFile": "ファイル未選択",
+    "packageInfo": "パッケージ: {{pkg}}",
+    "serverUrl": "サーバー URL",
+    "presetMeta": "トランスポート: {{transport}} · 認証: {{auth}}",
+    "arguments": "引数",
+    "argumentsHint": "スペースまたは改行で区切ります。スペースを含む値は引用符で囲んでください。",
+    "argumentsHintPreset": "スペースまたは改行で区切ります。スペースを含む値は引用符で囲んでください。空にするとデフォルトに戻ります。",
+    "envTitle": "環境変数",
+    "envHint": "サーバーに渡す設定やシークレット（API トークンなど）。",
+    "envValuePlaceholder": "値",
+    "removeVarAria": "変数を削除",
+    "addVariable": "変数を追加",
+    "apiKey": "API キー",
+    "apiKeySaved": "••••••••（保存済み — 変更しない場合は空のまま）",
+    "apiKeyPlaceholder": "API キーを貼り付け",
+    "oauthClientId": "OAuth クライアント ID",
+    "oauthClientIdHintRequired": "Google Cloud プロジェクトで OAuth クライアント（Desktop app）を作成し、ここに貼り付けてください。",
+    "oauthClientIdHintOptional": "任意 — 動的登録に対応していないサーバーの場合のみ。",
+    "oauthClientSecret": "OAuth クライアントシークレット",
+    "oauthCredsSaved": "••••（保存済み — 変更しない場合は空のまま）"
+  },
+  "watch": {
+    "ownerId": "オーナー ID",
+    "ownerHint": "あなたの数値ユーザー ID：ダイレクトチャットでは、コンパニオンはこの ID にだけ返信します。",
+    "ownerEmpty": "空欄の場合、コンパニオンは誰にも返信しません。",
+    "ownerPlaceholder": "例: 123456789",
+    "voice": "返信を声に出して読み上げる",
+    "voiceHint": "メッセンジャーへの返信を、デスクトップでも音声で読み上げます。オフの場合はテキストのみの返信になります。",
+    "trustedTitle": "信頼できるチャット",
+    "trustedHint": "コンパニオンが返信するグループチャットです。参加者全員が同じコンパニオンと会話し、その会話コンテキストを共有します。",
+    "chatIdPlaceholder": "チャット ID",
+    "labelPlaceholder": "ラベル（任意）",
+    "mentionsOnly": "メンション",
+    "allMessages": "すべて",
+    "removeChatAria": "信頼できるチャットを削除",
+    "addChat": "チャットを追加",
+    "saved": "保存しました",
+    "save": "設定を保存"
+  },
+  "oauth": {
+    "inFlight": "ブラウザでサインインを完了して、ここに戻ってください。",
+    "signedIn": "サインインしました。「接続」をクリックしてこのコネクターを有効にしてください。",
+    "explain": "サインインするとブラウザが開き、認可を行います。アクセス権はこのデバイス内にとどまります。",
+    "page": {
+      "successTitle": "サインインしました",
+      "successText": "このタブを閉じて、{{app}} に戻ってください。",
+      "errorTitle": "サインインに失敗しました",
+      "errorText": "{{app}} に戻って、もう一度お試しください。"
+    }
+  },
+  "postSignIn": {
+    "connectFirst": "先に接続してから、サインインしてください。",
+    "browser": "ブラウザでサインインを完了してください…",
+    "checking": "サインイン状態を確認中…",
+    "signedIn": "サインインしました。コンパニオンがこのコネクターを使えます。",
+    "required": "コンパニオンがこのコネクターを使うには、サインインが必要です。",
+    "reauth": "再認証"
+  },
+  "test": {
+    "ok_other": "接続 OK、ツール {{count}} 件: {{list}}"
+  },
+  "actions": {
+    "test": "テスト",
+    "disconnect": "切断",
+    "signIn": "サインイン",
+    "connect": "接続"
+  },
+  "deleteModal": {
+    "title": "コネクターを削除",
+    "body": "コネクター <b>{{name}}</b> を削除しますか？そのツールはコンパニオンから使えなくなります。",
+    "inUse": "コネクター <b>{{name}}</b> はほかのプロフィールで有効になっています: {{profiles}}。削除するには、そちらで無効にしてください。"
+  },
+  "presets": {
+    "playwright": {
+      "description": "Web ブラウザの操作：ページを開く、クリックする、入力する、内容を読み取ります。"
+    },
+    "uvi-motions": {
+      "description": "内蔵のアバターモーションパック：手振り、ポーズ、ジャンプ、投げキッスなどを、リクエストに応じて 3D アバターで再生します。キャラクターアニメーション: ピクシブ株式会社 VRoidプロジェクト"
+    },
+    "uvi-dances": {
+      "description": "内蔵のアバターダンスパック：さまざまな雰囲気やスタイルのダンスを、リクエストに応じて 3D アバターで再生します。"
+    },
+    "telegram-bot": {
+      "description": "Telegram から会話できます。あなたのボットに送ったメッセージはここに届き、返信はそのまま Telegram のチャットに返ります。",
+      "watch": {
+        "ownerHint": "Telegram: ボットに /setup を送ると自分の ID が表示されます。",
+        "chatPlaceholder": "チャット ID（例: -1001234567890）"
+      }
+    },
+    "discord-bot": {
+      "description": "Discord から会話できます。ボットに DM を送ると、返信がそのままチャットに返ります。信頼できるチャンネルにボットを追加すれば、友だちと一緒に会話できます。",
+      "watch": {
+        "ownerHint": "Discord: 開発者モードを有効にし（設定 → 詳細設定）、自分の名前を右クリック →「ユーザーIDをコピー」。",
+        "chatPlaceholder": "チャンネル ID（チャンネルを右クリック →「チャンネルIDをコピー」）"
+      }
+    },
+    "gmail": {
+      "description": "Gmail の閲覧・検索・送信・整理：メール、下書き、スレッド、ラベルを扱えます。Gmail API を有効にした Google Cloud OAuth（Desktop app タイプ）のクライアント ID とクライアントシークレットが必要です。"
+    },
+    "google-calendar": {
+      "description": "Google Calendar の閲覧と管理：予定の一覧・検索・作成・更新、空き状況の確認ができます。Google Calendar API を有効にした Google Cloud OAuth（Desktop app タイプ）のクライアント ID とクライアントシークレットが必要です。"
+    },
+    "notion": {
+      "description": "Notion のページ・データベース・コメントの検索と管理。"
+    },
+    "todoist": {
+      "description": "Todoist のタスクとプロジェクトを管理：タスクの追加・完了・日程変更・検索に加え、コメントやラベルも扱えます。"
+    },
+    "spotify": {
+      "description": "Spotify のプレイヤーを操作します：再生、一時停止、スキップ、キュー、デバイス、検索、プレイリスト、ライブラリ。Spotify のクライアント ID が必要です（developer.spotify.com）。Redirect URI http://127.0.0.1:8888/callback を追加してください。再生操作には Spotify Premium が必要です。"
+    },
+    "twitch": {
+      "description": "Twitch 配信チャットへのアクセス：直近のメッセージを読み、返信を送り、その場の流れに反応できます。chat:read + chat:edit スコープ付きの Twitch ユーザーアクセストークン（例: twitchtokengenerator.com で取得）と、参加するチャンネルが必要です。",
+      "watch": {
+        "ownerHint": "Twitch: あなたのチャンネルのログイン名を小文字で（twitch.tv/<login> の名前）。",
+        "chatPlaceholder": "チャンネルのログイン名（小文字、# なし）",
+        "trustedNote": "信頼できるチャットとは、ほかの Twitch チャンネルのことです。先にボットが参加している必要があります（env の TWITCH_CHANNEL または joinChannel ツール）。"
+      }
+    }
+  }
+}

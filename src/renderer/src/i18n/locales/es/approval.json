@@ -1,0 +1,11 @@
+{
+  "risk": {
+    "safe": "segura",
+    "sensitive": "sensible",
+    "dangerous": "peligrosa"
+  },
+  "toolLabel": "Herramienta:",
+  "deny": "Denegar",
+  "allowAlways": "Permitir siempre",
+  "allow": "Permitir"
+}

@@ -1,0 +1,72 @@
+{
+  "loadingAvatar": "Loading avatar…",
+  "loadingAvatarAria": "Loading avatar",
+  "loadError": "Failed to load model",
+  "companion": {
+    "starting": "Starting companion…",
+    "running": "Companion mode running",
+    "runningHint": "The avatar lives in a separate window above the desktop. Press “Stop Companion” to bring it back."
+  },
+  "session": {
+    "new": "New session",
+    "waitReply": "Wait for the current reply to finish"
+  },
+  "edit": {
+    "start": "Edit position and scale (drag to rotate, RMB/Shift+drag to move up/down, wheel to scale)",
+    "startAria": "Rotate3D",
+    "save": "Save position and scale",
+    "saveAria": "Save position",
+    "exit": "Exit without saving",
+    "reset": "Reset to default position",
+    "resetAria": "Reset position",
+    "help": "How editing works",
+    "helpAria": "How editing works",
+    "helpModal": {
+      "title": "Editing avatar position",
+      "intro": "Adjust how the avatar sits in the frame: turn it, move it up or down, and zoom in or out. The conversation is paused while you edit.",
+      "rotateLabel": "Rotate",
+      "rotateBody": "Hold the left mouse button and drag: sideways turns the avatar, up and down tilts it.",
+      "moveLabel": "Move up or down",
+      "moveBody": "Drag with the right mouse button, or hold Shift and drag with the left one. The avatar follows the cursor.",
+      "zoomLabel": "Zoom",
+      "zoomBody": "Scroll the mouse wheel (or the trackpad) to bring the avatar closer or push it away.",
+      "saveLabel": "Save",
+      "saveBody": "The floppy-disk button in the top-right corner stores the current position and exits edit mode.",
+      "resetLabel": "Reset",
+      "resetBody": "Returns the avatar to the default framing. You stay in edit mode and can keep adjusting.",
+      "exitLabel": "Exit without saving",
+      "exitBody": "The arrow in the top-left corner leaves edit mode and reverts any unsaved changes."
+    }
+  },
+  "controlBar": {
+    "status": {
+      "standby": "STANDBY",
+      "ready": "READY",
+      "noProvider": "NOT CONFIGURED",
+      "llmDisabled": "TURNED OFF",
+      "transcribing": "TRANSCRIBING…",
+      "thinking": "THINKING…",
+      "speaking": "SPEAKING…",
+      "micError": "MIC ERROR",
+      "editing": "EDITING…"
+    },
+    "setupHint": "Click to open the Setup assistant",
+    "disabledHint": "Click to turn it back on",
+    "stop": "Stop",
+    "micOff": "Turn off microphone",
+    "micOn": "Turn on microphone",
+    "micAria": "Microphone",
+    "pttTooltip": "Push-to-talk mode — tap for Always mode",
+    "alwaysTooltip": "Always mode — tap for push-to-talk",
+    "ptt": "PTT",
+    "always": "ALWAYS",
+    "hold": "Hold (Space)",
+    "send": "Send"
+  },
+  "mute": {
+    "voiceOffTooltip": "Voice off — tap to enable",
+    "voiceOnTooltip": "Voice on — tap to mute",
+    "enableVoice": "Enable voice",
+    "muteVoice": "Mute voice"
+  }
+}

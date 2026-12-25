@@ -1,0 +1,96 @@
+{
+  "wizardTitle": "Setup assistant",
+  "invite": {
+    "text": "Hi! I’m Uvi 👋 I can’t hear or speak yet, but a quick setup will fix that."
+  },
+  "welcome": {
+    "intro": "Connecting AI providers for hearing (speech recognition), the language model and voice (speech synthesis). {{providers}} to choose from, including local ones (Ollama / LM Studio or your own server).",
+    "providers_one": "{{count}} provider",
+    "providers_other": "{{count}} providers",
+    "recommended": "Recommended",
+    "recommendedHint": "Proven providers for the best quality and lowest latency: ElevenLabs for hearing and voice, plus a language model of your choice. You can start for free and switch providers at any time.",
+    "minimal": "Minimal",
+    "minimalHint": "The quickest way to start chatting. One provider from the supported list for the language model. Start chatting in text right away. Hearing and voice can be connected later.",
+    "manual": "Manual setup",
+    "manualHint": "Pick any provider from the supported list for each module — hearing, the language model and voice.",
+    "skip": "Skip"
+  },
+  "manual": {
+    "intro": "Set up each module at your own pace — the checklist shows what’s live right now. You can come back any time via “Setup assistant” in the Modules section.",
+    "guidance": {
+      "stt": "Turns your voice into text. Faster recognition means the answer starts sooner.",
+      "llm": "Prefer fast multimodal models with tool support — skills, connectors and other agent features rely on tools.",
+      "tts": "The voice the answers are spoken in. Providers with streaming synthesis give the shortest delay before you hear it."
+    },
+    "notConfigured": "Not configured",
+    "configure": "Configure",
+    "back": "Back",
+    "done": "Done"
+  },
+  "rec": {
+    "errors": {
+      "unauthorized": "The provider rejected this API key. Double-check it and try again.",
+      "unreachable": "Couldn’t reach the provider. Check your internet connection and try again.",
+      "restricted": "This key is restricted and has no access to the features the assistant needs. In ElevenLabs, create a key with “Restrict Key” turned off."
+    },
+    "steps": {
+      "voice": "Voice",
+      "finish": "Finish"
+    },
+    "success": {
+      "title": "All set!",
+      "body": "Hearing, mind and voice are all set. Say hi.",
+      "sayHi": "Say hi on Home"
+    },
+    "variant": {
+      "separate": "Separate keys",
+      "openrouter": "One OpenRouter key"
+    },
+    "el": {
+      "intro": "ElevenLabs powers both hearing (speech recognition, {{sttModel}}) and voice ({{ttsModel}}). The language model is connected separately, in the next step. You can start for free: ElevenLabs and some language model providers offer free usage.",
+      "noAccount": "No account yet?",
+      "createKey": "Create a key at elevenlabs.io",
+      "restrictHint": "When creating the key, turn off the “Restrict Key” toggle: otherwise the key won't have access to speech recognition and synthesis.",
+      "keyLabel": "ElevenLabs API key"
+    },
+    "or": {
+      "intro": "OpenRouter covers hearing ({{sttModel}}), the language model ({{llmModel}}) and voice ({{ttsModel}}), all three modules on one shared key. It needs a topped-up balance."
+    },
+    "voice": {
+      "intro": "Pick the voice the answers will be spoken in. Voices come from your ElevenLabs library. You can change it any time in Modules.",
+      "introOpenRouter": "Pick the voice the answers will be spoken in, or paste the voice_id of an ElevenLabs voice. You can change it any time in Modules.",
+      "loading": "Loading your voice library…",
+      "voiceLabel": "Voice",
+      "voicePlaceholder": "Choose a voice",
+      "voiceIdLabel": "Voice ID",
+      "voiceIdHint": "Couldn’t load the voice library — paste an ElevenLabs voice_id manually."
+    },
+    "llm": {
+      "intro": "Choose a language model provider from the recommended low-latency list. You can switch any time in Modules.",
+      "providerPlaceholder": "Choose a provider",
+      "why": {
+        "openrouter": "OpenRouter opens up hundreds of models with one key. Here it runs {{model}} and needs a topped-up balance.",
+        "gemini": "{{model}} straight from Google: one of the fastest models with vision and tool calling. The free tier is enough to get started.",
+        "alibaba": "{{model}} on Alibaba Cloud: fast and stable, with vision and tool calling. Qwen models have a free quota for the first 90 days."
+      },
+      "createKey": "Create a key at {{site}}",
+      "keyLabel": "{{provider}} API key"
+    },
+    "finish": {
+      "intro": "Ready to apply. The assistant adds its own provider entries and makes them active. Your existing providers stay untouched.",
+      "switchWarning": "Active providers for {{modules}} will be switched to the setup entries. You can switch back any time in Modules.",
+      "outro": "This setup is a proven starting point: once you’re comfortable with how providers work, pick any of the {{count}} supported ones in Modules.",
+      "apply": "Apply setup"
+    },
+    "continue": "Continue",
+    "back": "Back"
+  },
+  "to": {
+    "intro": "Pick the AI provider for the LLM.",
+    "modelIntro": "Pick a suitable model from the list below.",
+    "subtitlesHint": "Replies will also appear over the avatar (on the Home screen and in the companion window). Size and color are in Settings → Appearance.",
+    "success": {
+      "body": "Everything is set for text chat. Say hi. Hearing and voice can be added any time in Modules or with the Setup assistant."
+    }
+  }
+}

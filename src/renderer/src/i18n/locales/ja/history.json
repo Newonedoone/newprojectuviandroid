@@ -1,0 +1,36 @@
+{
+  "title": "履歴",
+  "newChat": "新しいチャット",
+  "empty": "まだ会話がありません。新しいチャットを始めるか、ホームでアバターに話しかけてみてください。",
+  "menu": {
+    "rename": "名前を変更",
+    "runCompanion": "コンパニオンを起動"
+  },
+  "renameModal": {
+    "title": "チャット名を変更",
+    "placeholder": "チャットのタイトル"
+  },
+  "interaction": {
+    "carry": "アバターを移動しています",
+    "leftHand": "アバターの左手を引っ張っています",
+    "rightHand": "アバターの右手を引っ張っています",
+    "leftFoot": "アバターの左足を引っ張っています",
+    "rightFoot": "アバターの右足を引っ張っています"
+  },
+  "chat": {
+    "back": "戻る",
+    "voiceOffTooltip": "音声オフ — タップでオン",
+    "voiceOnTooltip": "音声オン — タップでミュート",
+    "enableVoice": "音声を有効にする",
+    "muteVoice": "音声をミュート",
+    "empty": "まだメッセージがありません。下から話しかけてみてください。",
+    "summarized": "以前のメッセージは要約されました",
+    "summarizedCount_other": "以前のメッセージ {{count}} 件を要約しました",
+    "placeholder": "メッセージを入力…"
+  },
+  "chatWindow": {
+    "windowTitle": "UVI — チャット",
+    "newSession": "新しいセッション",
+    "waitReply": "現在の返答が終わるまでお待ちください"
+  }
+}

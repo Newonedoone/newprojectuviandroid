@@ -1,0 +1,9 @@
+{
+  "name": "uvi-mcp-stdio-bundle",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Public MCP stdio servers bundled with Uvi. Installed by the root postinstall with package scripts disabled.",
+  "dependencies": {
+    "@playwright/mcp": "0.0.77"
+  }
+}

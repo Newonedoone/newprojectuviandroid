@@ -1,0 +1,72 @@
+{
+  "loadingAvatar": "Cargando avatar…",
+  "loadingAvatarAria": "Cargando avatar",
+  "loadError": "No se pudo cargar el modelo",
+  "companion": {
+    "starting": "Iniciando compañero…",
+    "running": "Modo compañero en marcha",
+    "runningHint": "El avatar vive en una ventana aparte sobre el escritorio. Pulsa «Detener compañero» para traerlo de vuelta."
+  },
+  "session": {
+    "new": "Nueva sesión",
+    "waitReply": "Espera a que termine la respuesta actual"
+  },
+  "edit": {
+    "start": "Editar posición y escala (arrastra para girar, botón derecho o Shift+arrastrar para subir o bajar, rueda para escalar)",
+    "startAria": "Editar posición",
+    "save": "Guardar posición y escala",
+    "saveAria": "Guardar posición",
+    "exit": "Salir sin guardar",
+    "reset": "Restablecer la posición por defecto",
+    "resetAria": "Restablecer posición",
+    "help": "Cómo funciona la edición",
+    "helpAria": "Cómo funciona la edición",
+    "helpModal": {
+      "title": "Edición de la posición del avatar",
+      "intro": "Ajusta cómo queda el avatar en el encuadre: gíralo, súbelo o bájalo, acércalo o aléjalo. La conversación queda en pausa mientras editas.",
+      "rotateLabel": "Girar",
+      "rotateBody": "Mantén pulsado el botón izquierdo del ratón y arrastra: hacia los lados gira el avatar; hacia arriba y abajo, lo inclina.",
+      "moveLabel": "Subir o bajar",
+      "moveBody": "Arrastra con el botón derecho del ratón, o mantén Shift y arrastra con el izquierdo. El avatar sigue al cursor.",
+      "zoomLabel": "Zoom",
+      "zoomBody": "Gira la rueda del ratón (o desplázate con el trackpad) para acercar o alejar el avatar.",
+      "saveLabel": "Guardar",
+      "saveBody": "El botón del disquete, en la esquina superior derecha, guarda la posición actual y sale del modo de edición.",
+      "resetLabel": "Restablecer",
+      "resetBody": "Devuelve el avatar al encuadre por defecto. Sigues en modo de edición y puedes continuar ajustando.",
+      "exitLabel": "Salir sin guardar",
+      "exitBody": "La flecha de la esquina superior izquierda sale del modo de edición y revierte los cambios sin guardar."
+    }
+  },
+  "controlBar": {
+    "status": {
+      "standby": "EN ESPERA",
+      "ready": "LISTA",
+      "noProvider": "SIN CONFIGURAR",
+      "llmDisabled": "DESACTIVADO",
+      "transcribing": "TRANSCRIBIENDO…",
+      "thinking": "PENSANDO…",
+      "speaking": "HABLANDO…",
+      "micError": "ERROR DE MICRÓFONO",
+      "editing": "EDITANDO…"
+    },
+    "setupHint": "Pulsa para abrir el Asistente de configuración",
+    "disabledHint": "Pulsa para activarlo de nuevo",
+    "stop": "Detener",
+    "micOff": "Apagar el micrófono",
+    "micOn": "Encender el micrófono",
+    "micAria": "Micrófono",
+    "pttTooltip": "Modo «Pulsa para hablar» (PTT) — toca para pasar al modo continuo",
+    "alwaysTooltip": "Modo continuo — toca para pasar a «Pulsa para hablar»",
+    "ptt": "PTT",
+    "always": "SIEMPRE",
+    "hold": "Mantén (Espacio)",
+    "send": "Enviar"
+  },
+  "mute": {
+    "voiceOffTooltip": "Voz desactivada — pulsa para activarla",
+    "voiceOnTooltip": "Voz activada — pulsa para silenciarla",
+    "enableVoice": "Activar voz",
+    "muteVoice": "Silenciar voz"
+  }
+}

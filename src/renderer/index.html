@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Uvi</title>
+    <!-- https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP -->
+    <!-- connect-src: 'self' и blob: нужны для KTX2 и VAD.
+         Запросы к провайдерам STT, LLM и TTS выполняет main.
+         media-src: blob: — музыка VRMA-клипов (mp3-байты приходят из main по IPC и
+         играются через Blob URL); без директивы default-src молча блокирует
+         <audio>, ошибки только в DevTools. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' blob:; worker-src 'self' blob:; media-src 'self' blob:"
+    />
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,43 @@
+{
+  "title": "Avatares",
+  "tabs": {
+    "added": "Adicionados",
+    "explore": "Catálogo"
+  },
+  "added": {
+    "upload": "Enviar avatar",
+    "empty": "Nenhum avatar por enquanto. Envie um modelo .vrm ou baixe um do Catálogo.",
+    "generatingPreview": "Gerando prévia…",
+    "inUse": "Em uso",
+    "default": "Padrão",
+    "use": "Escolher avatar",
+    "deleteAria": "Excluir avatar",
+    "importError": "Não foi possível importar o avatar. Verifique se o arquivo é um modelo .vrm válido.",
+    "rejectError": "Arquivo rejeitado. Só são aceitos modelos .vrm de até 200 MB.",
+    "dropTitle": "Arraste um arquivo .vrm para cá ou clique para escolher",
+    "dropHint": "Avatares VRM do VRoid Studio / VRoid Hub / Booth Pm. A prévia é gerada automaticamente.",
+    "deleteTitle": "Excluir avatar",
+    "deleteConfirm": "Excluir <b>{{name}}</b>? O modelo some da sua biblioteca e não dá para desfazer.",
+    "deleteInUse": "O avatar <b>{{name}}</b> está selecionado em outros perfis: {{profiles}}. Para excluí-lo, escolha antes outro avatar nesses perfis."
+  },
+  "explore": {
+    "empty": "Nenhum avatar disponível no catálogo no momento.",
+    "noPreview": "Sem prévia",
+    "download": "Baixar",
+    "downloaded": "Baixado"
+  },
+  "details": {
+    "openAria": "Ver detalhes de {{name}}",
+    "author": "Criado por",
+    "license": "Licença",
+    "redistribution": "Redistribuição",
+    "modification": "Modificação",
+    "credit": "Atribuição",
+    "commercial": "Uso comercial",
+    "allowed": "Permitido",
+    "notAllowed": "Não permitido",
+    "required": "Obrigatória",
+    "notRequired": "Não obrigatória",
+    "personalOnly": "Somente uso pessoal"
+  }
+}

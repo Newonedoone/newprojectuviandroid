@@ -1,0 +1,95 @@
+{
+  "wizardTitle": "设置向导",
+  "invite": {
+    "text": "嗨！我是 Uvi 👋 我现在还听不见也不会说话，快速设置一下就好啦。"
+  },
+  "welcome": {
+    "intro": "连接 AI 提供商，分别负责听觉（语音识别）、语言模型和声音（语音合成）。可选 {{providers}}，包括本地部署（Ollama / LM Studio 或自建服务器）。",
+    "providers_other": "{{count}} 个提供商",
+    "recommended": "推荐",
+    "recommendedHint": "经过验证的提供商，质量最佳、延迟最低：听觉和声音由 ElevenLabs 负责，语言模型任你挑选。可以免费开始，之后随时更换提供商。",
+    "minimal": "最简",
+    "minimalHint": "最快开始对话的方式。从支持列表中为语言模型选一个提供商即可。马上就能用文字对话，听觉和声音之后再接入。",
+    "manual": "自行设置",
+    "manualHint": "为每个模块——听觉、语言模型和声音——从支持列表中任选一个提供商。",
+    "skip": "跳过"
+  },
+  "manual": {
+    "intro": "按自己的节奏逐个设置模块，清单会实时显示哪些已经就绪。之后随时可以在“模块”里通过“设置向导”回到这里。",
+    "guidance": {
+      "stt": "把你的声音转成文字。识别越快，回答开始得越早。",
+      "llm": "优先选支持工具的快速多模态模型：技能、连接器等智能体功能都依赖工具。",
+      "tts": "回答开口时用的声音。支持流式合成的提供商能让你最快听到它。"
+    },
+    "notConfigured": "未配置",
+    "configure": "去设置",
+    "back": "返回",
+    "done": "完成"
+  },
+  "rec": {
+    "errors": {
+      "unauthorized": "提供商拒绝了这个 API 密钥。请检查后重试。",
+      "unreachable": "无法连接到提供商。请检查网络连接后重试。",
+      "restricted": "此密钥受到限制，无法使用所需的功能。请在 ElevenLabs 中创建一个关闭了“Restrict Key”的密钥。"
+    },
+    "steps": {
+      "voice": "声音",
+      "finish": "完成"
+    },
+    "success": {
+      "title": "大功告成！",
+      "body": "听觉、思维和声音都就位了。去打个招呼吧。",
+      "sayHi": "去主页打招呼"
+    },
+    "variant": {
+      "separate": "分别使用密钥",
+      "openrouter": "一把 OpenRouter 密钥"
+    },
+    "el": {
+      "intro": "ElevenLabs 同时负责听觉（语音识别，{{sttModel}}）和声音（{{ttsModel}}）。语言模型在下一步单独接入。可以免费开始：ElevenLabs 和部分语言模型提供商有免费额度。",
+      "noAccount": "还没有账号？",
+      "createKey": "到 elevenlabs.io 创建密钥",
+      "restrictHint": "创建密钥时请关闭“Restrict Key”开关，否则该密钥无法使用语音识别和语音合成。",
+      "keyLabel": "ElevenLabs API 密钥"
+    },
+    "or": {
+      "intro": "OpenRouter 负责听觉（{{sttModel}}）、语言模型（{{llmModel}}）和声音（{{ttsModel}}），三个模块共用一把密钥。需要先充值余额。"
+    },
+    "voice": {
+      "intro": "挑一个回答开口时用的声音。声音来自你的 ElevenLabs 库，之后可以随时在“模块”里更换。",
+      "introOpenRouter": "挑一个回答开口时用的声音，或粘贴 ElevenLabs 声音的 voice_id。之后可以随时在“模块”里更换。",
+      "loading": "正在加载你的声音库…",
+      "voiceLabel": "声音",
+      "voicePlaceholder": "选择一个声音",
+      "voiceIdLabel": "声音 ID",
+      "voiceIdHint": "无法加载声音库，请手动粘贴 ElevenLabs 的 voice_id。"
+    },
+    "llm": {
+      "intro": "从低延迟的推荐列表中为语言模型选择提供商。之后随时可以在“模块”里更换。",
+      "providerPlaceholder": "选择一个提供商",
+      "why": {
+        "openrouter": "OpenRouter 一把密钥就能用上数百个模型。这里运行的是 {{model}}，需要先充值余额。",
+        "gemini": "直接来自 Google 的 {{model}}，在支持视觉和工具调用的模型里速度数一数二。起步用免费额度就够了。",
+        "alibaba": "Alibaba Cloud 上的 {{model}}，快速稳定，支持视觉和工具调用。Qwen 系列模型在前 90 天有免费额度。"
+      },
+      "createKey": "到 {{site}} 创建密钥",
+      "keyLabel": "{{provider}} API 密钥"
+    },
+    "finish": {
+      "intro": "准备就绪。向导会添加自己的提供商条目并设为启用，你已有的提供商不会被改动。",
+      "switchWarning": "{{modules}} 当前启用的提供商将切换为向导创建的条目。之后随时可以在“模块”里换回来。",
+      "outro": "这套配置是经过验证的起点：等你熟悉了提供商的玩法，就可以在“模块”里从 {{count}} 家受支持的提供商中任意挑选。",
+      "apply": "应用设置"
+    },
+    "continue": "继续",
+    "back": "返回"
+  },
+  "to": {
+    "intro": "为 LLM 选择 AI 提供商。",
+    "modelIntro": "从下方列表中选择合适的模型。",
+    "subtitlesHint": "回复也会显示在形象上方——主页和伙伴窗口中都会显示。大小和颜色可在“设置 → 外观”中调整。",
+    "success": {
+      "body": "文字聊天已经准备就绪。去打个招呼吧。听觉和声音随时可以在“模块”或通过设置向导添加。"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+@use './fonts';
+@use './base';
+@use './theme';
+
+body {
+  overflow: hidden;
+  background-size: cover;
+  user-select: none;
+}
+
+input, textarea {
+  -webkit-user-select: text;
+  user-select: text;
+}

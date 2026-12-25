@@ -1,0 +1,135 @@
+{
+  "appName": "UVI",
+  "appTagline": "AI 音声パートナー",
+  "nav": {
+    "home": "ホーム",
+    "modules": "モジュール",
+    "avatars": "アバター",
+    "character": "キャラクター",
+    "scheduler": "スケジューラー",
+    "connectors": "コネクター",
+    "skills": "スキル",
+    "settings": "設定",
+    "history": "履歴"
+  },
+  "profiles": {
+    "switch": "プロフィールを切り替え",
+    "newProfile": "新しいプロフィール",
+    "renameAria": "プロフィール名を変更",
+    "deleteAria": "プロフィールを削除",
+    "switchFailed": "プロフィールの切り替えに失敗しました: {{error}}",
+    "nameLabel": "名前",
+    "nameRequired": "名前を入力してください",
+    "nameTaken": "この名前のプロフィールはすでにあります",
+    "create": {
+      "title": "新しいプロフィール",
+      "source": "作成元",
+      "sourceDefault": "デフォルトのテンプレート",
+      "sourceDefaultHint": "初回インストール時のウヴィです。元の性格と設定で始まり、AI プロバイダーは最初から設定します。",
+      "sourceCopy": "プロフィールのコピー",
+      "sourceCopyHint": "設定、性格、私について、メモリをコピーします。チャット履歴は空の状態から始まります。",
+      "copyFrom": "コピーするプロフィール",
+      "submit": "作成",
+      "failed": "プロフィールの作成に失敗しました: {{error}}"
+    },
+    "rename": {
+      "title": "プロフィール名を変更",
+      "failed": "プロフィール名の変更に失敗しました: {{error}}"
+    },
+    "delete": {
+      "title": "プロフィールを削除",
+      "body": "プロフィール <b>{{name}}</b> を削除しますか？プロフィールは性格、メモリ、チャット履歴とともにゴミ箱に移動します。",
+      "failed": "プロフィールの削除に失敗しました: {{error}}"
+    }
+  },
+  "companion": {
+    "settingsButton": "コンパニオン設定",
+    "run": "コンパニオンを起動",
+    "stop": "コンパニオンを停止"
+  },
+  "companionSettings": {
+    "title": "コンパニオン設定",
+    "animation": "アバターのアニメーション",
+    "animationHint": "ホームとコンパニオンウィンドウに適用されます。",
+    "speechGestures": "発話中のジェスチャー",
+    "gestureError": {
+      "load": "ジェスチャーモデルを読み込めませんでした。",
+      "compute": "ジェスチャーを計算できませんでした。",
+      "stopped": "ジェスチャーの処理が停止しました。"
+    },
+    "retryGestures": "ジェスチャーを再試行",
+    "idleAnimations": "待機中のアニメーション",
+    "idleFolderHint": "共有フォルダーに .vrma ファイルを追加すると、待機中にアバターがランダムに再生します。",
+    "openIdleFolder": "待機アニメーションのフォルダーを開く",
+    "idleFolderError": "待機アニメーションのフォルダーを開けませんでした。",
+    "animationError": "アニメーション設定の読み込みまたは保存に失敗しました。",
+    "resizable": "ウィンドウのサイズ変更",
+    "resizableHint": "端や角をドラッグしてサイズを変更できます。サイズは保存され、「サイズをリセット」でホームと同じサイズに戻ります。",
+    "resetSize": "サイズをリセット",
+    "showCorners": "ウィンドウの角を表示",
+    "clickThrough": "クリック透過",
+    "clickThroughHint": "クリックがアバターを通り抜けます。ウィンドウの移動やサイズ変更はできません。",
+    "interactionReplies": "アバターへの操作に応答する",
+    "interactionRepliesHint": "コンパニオンの手や足を引っ張ったり、デスクトップ上でドラッグしたりすると、返事をすることがあります。",
+    "shortcut": "ショートカット",
+    "shortcutHint": "どのアプリでも押すと、コンパニオンがひと言を聞いて返事をします。コンパニオンの実行中に機能します。",
+    "recording": "ショートカットを押してください…（Esc でキャンセル）",
+    "notSet": "未設定",
+    "saveShortcut": "ショートカットを保存",
+    "changeShortcut": "ショートカットを変更",
+    "recordingHint": "反応しない場合は、システムか別のアプリがそのショートカットを使っています。別の組み合わせを試してください。",
+    "savedAlert": "ショートカットを保存しました",
+    "failedAlert": "このショートカットはシステムか別のアプリが使用中です。別の組み合わせを選んでください。"
+  },
+  "chatWindow": {
+    "open": "チャットウィンドウを開く"
+  },
+  "tray": {
+    "show": "{{app}} を表示",
+    "openChat": "チャットを開く",
+    "closeCompanion": "コンパニオンを閉じる",
+    "standUp": "立ち上がる",
+    "resizable": "ウィンドウのサイズ変更",
+    "resetSize": "サイズをリセット",
+    "showCorners": "ウィンドウの角を表示",
+    "clickThrough": "コンパニオンのクリック透過",
+    "restartUpdate": "再起動して更新を適用",
+    "mic": "マイク",
+    "mute": "音声をミュート",
+    "ptt": "押して話す",
+    "always": "常時モード",
+    "about": "{{app}} について",
+    "aboutVersion": "バージョン",
+    "aboutWebsite": "ウェブサイト",
+    "aboutClose": "閉じる",
+    "quit": "終了"
+  },
+  "appMenu": {
+    "about": "{{app}} について",
+    "services": "サービス",
+    "hide": "{{app}} を隠す",
+    "hideOthers": "ほかを隠す",
+    "unhide": "すべてを表示",
+    "quit": "{{app}} を終了",
+    "edit": "編集",
+    "undo": "取り消す",
+    "redo": "やり直す",
+    "cut": "カット",
+    "copy": "コピー",
+    "paste": "ペースト",
+    "selectAll": "すべてを選択",
+    "window": "ウインドウ",
+    "minimize": "しまう",
+    "zoom": "拡大／縮小",
+    "close": "閉じる",
+    "front": "すべてを手前に移動",
+    "help": "ヘルプ",
+    "documentation": "ドキュメント"
+  },
+  "updates": {
+    "title": "アップデート準備完了",
+    "restartNow": "再起動",
+    "download": "ダウンロード",
+    "quitInstall": "インストール"
+  }
+}

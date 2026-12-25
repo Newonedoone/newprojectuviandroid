@@ -1,0 +1,16 @@
+{
+  "add": "追加",
+  "actions": "操作",
+  "attachFiles": "ファイルを添付",
+  "cancel": "キャンセル",
+  "clearAll": "すべてクリア",
+  "close": "閉じる",
+  "copied": "コピーしました",
+  "delete": "削除",
+  "disableInProfiles": "これらのプロフィールで無効にする",
+  "dismiss": "非表示にする",
+  "removeAttachment": "添付ファイルを削除",
+  "save": "保存",
+  "send": "送信",
+  "stop": "停止"
+}

@@ -1,0 +1,26 @@
+{
+  "pipeline": {
+    "module": {
+      "stt": "Spracherkennung (STT)",
+      "llm": "LLM",
+      "tts": "Sprachsynthese (TTS)"
+    },
+    "notConfiguredTitle": "Modul „{{module}}“ ist nicht konfiguriert",
+    "disabledTitle": "Modul „{{module}}“ ist ausgeschaltet",
+    "errorTitle": "Fehler im Modul „{{module}}“",
+    "notConfigured": {
+      "stt": "Um per Stimme zu sprechen, brauchst du einen Anbieter für Spracherkennung, der dich hört.",
+      "llm": "Für Antworten braucht es einen LLM-Anbieter.",
+      "tts": "Damit Antworten laut ausgesprochen werden, braucht es einen Anbieter für Sprachsynthese."
+    },
+    "disabled": {
+      "stt": "Das Spracherkennungs-Modul ist ausgeschaltet, deshalb wird deine Stimme gerade nicht gehört.",
+      "llm": "Das LLM-Modul ist ausgeschaltet. Antworten gibt es gerade keine.",
+      "tts": "Das Sprachsynthese-Modul ist ausgeschaltet, daher werden Antworten gerade nicht laut ausgesprochen."
+    },
+    "pickProvider": "Wähle im Bereich „Module“ einen Anbieter, um fortzufahren.",
+    "turnOnQuestion": "Wieder einschalten?",
+    "turnOn": "Einschalten",
+    "openModules": "Module öffnen"
+  }
+}

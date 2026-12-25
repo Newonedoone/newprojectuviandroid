@@ -1,0 +1,16 @@
+{
+  "add": "추가",
+  "actions": "작업",
+  "attachFiles": "파일 첨부",
+  "cancel": "취소",
+  "clearAll": "모두 지우기",
+  "close": "닫기",
+  "copied": "복사됨",
+  "delete": "삭제",
+  "disableInProfiles": "이 프로필들에서 끄기",
+  "dismiss": "숨기기",
+  "removeAttachment": "첨부 파일 제거",
+  "save": "저장",
+  "send": "보내기",
+  "stop": "중지"
+}

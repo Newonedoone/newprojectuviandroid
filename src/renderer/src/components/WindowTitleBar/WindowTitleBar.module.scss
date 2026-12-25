@@ -1,0 +1,37 @@
+// Кастомный тайтлбар вторичных окон: цвета — как у хэдера AppShell
+// главного окна (заливка light: body / dark: dark-8; нижний шов — как
+// --app-shell-border-color в theme.ts, в тёмной схеме его нет).
+// Высота 28px синхронизирована с
+// TITLE_BAR_HEIGHT в index.tsx и высотой titleBarOverlay в main.
+
+.bar {
+  flex: 0 0 auto;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  -webkit-app-region: drag;
+  app-region: drag;
+  background: light-dark(var(--mantine-color-body), var(--mantine-color-dark-8));
+  border-bottom: 1px solid light-dark(var(--mantine-color-gray-3), transparent);
+}
+
+.title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--mantine-color-dimmed);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  // Длинный заголовок не должен заезжать под системные кнопки (macOS — светофор
+  // слева ~80px; Windows и Linux — WCO, его фактическая ширина из
+  // env(titlebar-area-*), заданных только при включённом WCO). Отступ симметричный,
+  // чтобы центрирование сохранялось.
+  margin: 0
+    max(
+      80px,
+      calc(env(titlebar-area-x, 0px) + 12px),
+      calc(100vw - env(titlebar-area-x, 0px) - env(titlebar-area-width, 100vw) + 12px)
+    );
+}

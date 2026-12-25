@@ -1,0 +1,95 @@
+// Хост рендер-движка аватара: занимает всю рабочую область (высота окна минус
+// хедер AppShell), канвас Three.js растягивается на контейнер через ResizeObserver.
+.canvasContainer {
+  position: relative;
+  width: 100%;
+  height: calc(100dvh - var(--app-shell-header-height, 50px));
+  overflow: hidden;
+  // Подложка per-схема — синхронизирована с CANVAS_BG в index.tsx (clearColor
+  // движка) и companionMask ниже.
+  background-color: light-dark(#efeff1, #070609);
+}
+
+.errorAlert {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 28rem;
+}
+
+// Пока аватар в отдельном окне, показываем заглушку под ControlBar
+// по z-index — панель управления остаётся доступной (настройки сквозные).
+.companionMask {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--mantine-spacing-xl);
+  background-color: light-dark(#efeff1, #070609); // = подложка канваса (CANVAS_BG)
+}
+
+// Панель System 2 поверх канваса (статус, микрофон, PTT, чат).
+.controlBar {
+  position: absolute;
+  left: var(--mantine-spacing-md);
+  right: var(--mantine-spacing-md);
+  bottom: var(--mantine-spacing-md);
+  z-index: 3;
+}
+
+// Чипы вложений — строка над баром; фон дают сами Pill.
+.attachmentRow {
+  margin-bottom: var(--mantine-spacing-xs);
+}
+
+.statusBadge {
+  flex-shrink: 0;
+  // В линию с остальными контролами бара: высота = Button sm / TextInput sm
+  // (36px), радиус — общий дефолтный (как у кнопок/инпута). Штатный Badge —
+  // «пилюля» 20px с радиусом 1000rem — выбивался из ряда.
+  height: calc(2.25rem * var(--mantine-scale));
+  border-radius: var(--mantine-radius-default);
+  padding-inline: var(--mantine-spacing-sm);
+  font-size: var(--mantine-font-size-xs);
+}
+
+// Режим эквалайзера (STATUS_INDICATOR = 'equalizer'): общий «слот» статуса —
+// одинаковая минимальная ширина ~ под текст STANDBY и для баджа текстовых
+// статусов, и для голого эквалайзера, чтобы переходы (READY ↔ STANDBY по тоглу
+// микрофона) не дёргали бар по ширине; содержимое центруется в слоте.
+.statusEqSlot {
+  min-width: calc(4rem * var(--mantine-scale));
+  justify-content: center;
+}
+
+.chatInput {
+  flex: 1;
+  min-width: 0;
+}
+
+// Стек кнопок режима редактирования положения (правый верхний угол):
+// редактировать/сохранить, под ней — сброс к дефолту (виден только в режиме).
+.editActions {
+  position: absolute;
+  right: var(--mantine-spacing-md);
+  top: var(--mantine-spacing-md);
+}
+
+// «Назад» из режима редактирования без сохранения (левый верхний угол,
+// напротив дискеты; видна только в режиме).
+.backAction {
+  position: absolute;
+  left: var(--mantine-spacing-md);
+  top: var(--mantine-spacing-md);
+}
+
+// «New session» — явный старт новой сессии (левый верхний угол; виден, когда не
+// в режиме редактирования и не в режиме компаньона, не конфликтует с backAction).
+.sessionAction {
+  position: absolute;
+  left: var(--mantine-spacing-md);
+  top: var(--mantine-spacing-md);
+}

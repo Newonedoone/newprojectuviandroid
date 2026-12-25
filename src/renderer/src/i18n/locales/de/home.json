@@ -1,0 +1,72 @@
+{
+  "loadingAvatar": "Avatar wird geladen…",
+  "loadingAvatarAria": "Avatar wird geladen",
+  "loadError": "Modell konnte nicht geladen werden",
+  "companion": {
+    "starting": "Companion wird gestartet…",
+    "running": "Companion-Modus läuft",
+    "runningHint": "Der Avatar lebt in einem eigenen Fenster über dem Desktop. Drücke „Companion stoppen“, um ihn zurückzuholen."
+  },
+  "session": {
+    "new": "Neue Sitzung",
+    "waitReply": "Warte, bis die aktuelle Antwort fertig ist"
+  },
+  "edit": {
+    "start": "Position und Größe bearbeiten (Ziehen dreht, rechte Maustaste oder Shift+Ziehen verschiebt hoch/runter, Mausrad zoomt)",
+    "startAria": "Position bearbeiten",
+    "save": "Position und Größe speichern",
+    "saveAria": "Position speichern",
+    "exit": "Ohne Speichern verlassen",
+    "reset": "Auf Standardposition zurücksetzen",
+    "resetAria": "Position zurücksetzen",
+    "help": "So funktioniert das Bearbeiten",
+    "helpAria": "So funktioniert das Bearbeiten",
+    "helpModal": {
+      "title": "Avatar-Position bearbeiten",
+      "intro": "Richte ein, wie der Avatar im Bild sitzt: dreh ihn, verschieb ihn nach oben oder unten, zoome heran oder heraus. Während du bearbeitest, ist das Gespräch pausiert.",
+      "rotateLabel": "Drehen",
+      "rotateBody": "Halte die linke Maustaste gedrückt und zieh: seitwärts dreht den Avatar, hoch und runter kippt ihn.",
+      "moveLabel": "Nach oben oder unten verschieben",
+      "moveBody": "Zieh mit gedrückter rechter Maustaste, oder halte Shift und zieh mit der linken. Der Avatar folgt dem Cursor.",
+      "zoomLabel": "Zoomen",
+      "zoomBody": "Dreh am Mausrad (oder scrolle auf dem Trackpad), um den Avatar heranzuholen oder wegzuschieben.",
+      "saveLabel": "Speichern",
+      "saveBody": "Die Disketten-Schaltfläche oben rechts speichert die aktuelle Position und beendet den Bearbeitungsmodus.",
+      "resetLabel": "Zurücksetzen",
+      "resetBody": "Bringt den Avatar zurück in die Standardansicht. Du bleibst im Bearbeitungsmodus und kannst weiter anpassen.",
+      "exitLabel": "Ohne Speichern verlassen",
+      "exitBody": "Der Pfeil oben links beendet den Bearbeitungsmodus und verwirft ungespeicherte Änderungen."
+    }
+  },
+  "controlBar": {
+    "status": {
+      "standby": "STANDBY",
+      "ready": "BEREIT",
+      "noProvider": "NICHT KONFIGURIERT",
+      "llmDisabled": "AUSGESCHALTET",
+      "transcribing": "TRANSKRIBIERE…",
+      "thinking": "DENKE…",
+      "speaking": "SPRECHE…",
+      "micError": "MIKROFONFEHLER",
+      "editing": "BEARBEITUNG…"
+    },
+    "setupHint": "Klicke, um den Einrichtungsassistenten zu öffnen",
+    "disabledHint": "Klicke, um das Modul wieder einzuschalten",
+    "stop": "Stopp",
+    "micOff": "Mikrofon ausschalten",
+    "micOn": "Mikrofon einschalten",
+    "micAria": "Mikrofon",
+    "pttTooltip": "Modus „Drücken zum Sprechen“ (PTT) — tippe für den Dauermodus",
+    "alwaysTooltip": "Dauermodus — tippe für „Drücken zum Sprechen“",
+    "ptt": "PTT",
+    "always": "IMMER",
+    "hold": "Halten (Leertaste)",
+    "send": "Senden"
+  },
+  "mute": {
+    "voiceOffTooltip": "Stimme ist aus — tippe zum Einschalten",
+    "voiceOnTooltip": "Stimme ist an — tippe zum Stummschalten",
+    "enableVoice": "Stimme einschalten",
+    "muteVoice": "Stimme stummschalten"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "title": "History",
+  "newChat": "New chat",
+  "empty": "No conversations yet. Start a new chat or talk to the avatar on Home.",
+  "menu": {
+    "rename": "Rename",
+    "runCompanion": "Run Companion"
+  },
+  "renameModal": {
+    "title": "Rename chat",
+    "placeholder": "Chat title"
+  },
+  "interaction": {
+    "carry": "You’re carrying the avatar",
+    "leftHand": "You’re pulling the avatar’s left hand",
+    "rightHand": "You’re pulling the avatar’s right hand",
+    "leftFoot": "You’re pulling the avatar’s left foot",
+    "rightFoot": "You’re pulling the avatar’s right foot"
+  },
+  "chat": {
+    "back": "Back",
+    "voiceOffTooltip": "Voice off — tap to enable",
+    "voiceOnTooltip": "Voice on — tap to mute",
+    "enableVoice": "Enable voice",
+    "muteVoice": "Mute voice",
+    "empty": "No messages yet. Say something below.",
+    "summarized": "Earlier messages summarized",
+    "summarizedCount_one": "{{count}} earlier message summarized",
+    "summarizedCount_other": "{{count}} earlier messages summarized",
+    "placeholder": "Write a message…"
+  },
+  "chatWindow": {
+    "windowTitle": "UVI — Chat",
+    "newSession": "New session",
+    "waitReply": "Wait for the current reply to finish"
+  }
+}

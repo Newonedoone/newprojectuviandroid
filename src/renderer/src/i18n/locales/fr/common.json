@@ -1,0 +1,16 @@
+{
+  "add": "Ajouter",
+  "actions": "Actions",
+  "attachFiles": "Joindre des fichiers",
+  "cancel": "Annuler",
+  "clearAll": "Tout effacer",
+  "close": "Fermer",
+  "copied": "Copié",
+  "delete": "Supprimer",
+  "disableInProfiles": "Désactiver dans ces profils",
+  "dismiss": "Ignorer",
+  "removeAttachment": "Retirer la pièce jointe",
+  "save": "Enregistrer",
+  "send": "Envoyer",
+  "stop": "Stop"
+}

@@ -1,0 +1,73 @@
+// Системный перенос остаётся на платформах без глобальных координат мыши.
+.root {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: transparent;
+  -webkit-app-region: drag;
+  cursor: grab;
+
+  &[data-pointer='true'] {
+    -webkit-app-region: no-drag;
+    touch-action: none;
+    user-select: none;
+  }
+
+  &:active {
+    cursor: grabbing;
+  }
+}
+
+.captionFrame {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+// Уголки-метки по углам окна (настройка Show window corners): видно, где кончается
+// прозрачное окно — за что тянуть при ресайзе и где границы при перетаскивании.
+// Мышь не ловят, поэтому перетаскивание, ресайз и контекстное меню работают как без
+// них. Белые с тёмным ореолом — читаются и на светлых, и на тёмных обоях. Размеры в
+// px: в окне компаньона нет MantineProvider, а значит и переменных темы.
+$corner-size: 18px;
+$corner-thickness: 3px;
+
+.corner {
+  position: absolute;
+  z-index: 3; // над канвасом и субтитрами (у тех 2)
+  width: $corner-size;
+  height: $corner-size;
+  border: 0 solid rgb(255 255 255 / 85%);
+  filter: drop-shadow(0 0 1px rgb(0 0 0 / 80%));
+  pointer-events: none;
+}
+
+.topLeft {
+  top: 0;
+  left: 0;
+  border-top-width: $corner-thickness;
+  border-left-width: $corner-thickness;
+}
+
+.topRight {
+  top: 0;
+  right: 0;
+  border-top-width: $corner-thickness;
+  border-right-width: $corner-thickness;
+}
+
+.bottomLeft {
+  bottom: 0;
+  left: 0;
+  border-bottom-width: $corner-thickness;
+  border-left-width: $corner-thickness;
+}
+
+.bottomRight {
+  right: 0;
+  bottom: 0;
+  border-right-width: $corner-thickness;
+  border-bottom-width: $corner-thickness;
+}

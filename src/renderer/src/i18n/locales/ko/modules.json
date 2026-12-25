@@ -1,0 +1,201 @@
+{
+  "title": "모듈",
+  "subtitle": "청각, 두뇌, 목소리, 웹 접근을 담당하는 AI 제공업체를 설정해요.",
+  "setupAssistant": "설정 도우미",
+  "notConfigured": "설정 안 됨",
+  "moduleSwitchAria": "{{module}} 모듈 켜기/끄기",
+  "meta": {
+    "stt": {
+      "title": "음성 인식",
+      "tech": "음성-텍스트 변환 (STT)",
+      "description": "목소리를 텍스트로 바꿔요: 소리 내어 한 말이 대화 속 메시지가 돼요."
+    },
+    "llm": {
+      "title": "언어 모델",
+      "tech": "언어 모델 (LLM)",
+      "description": "생각하고 어떻게 답할지 결정해요: 필수 모듈이에요."
+    },
+    "tts": {
+      "title": "음성 합성",
+      "tech": "텍스트-음성 변환 (TTS)",
+      "description": "답을 소리 내어 말해요: 아바타가 이 목소리로 말해요."
+    }
+  },
+  "searchMeta": {
+    "title": "웹 검색",
+    "tech": "검색 엔진",
+    "description": "웹을 검색하고 페이지를 읽어요 — 답을 신선하고 최신 내용으로 유지해요."
+  },
+  "detail": {
+    "back": "뒤로",
+    "backToModules": "모듈로 돌아가기",
+    "unknown": "알 수 없는 모듈이에요.",
+    "providerType": "제공업체",
+    "freeTier": "{{name}} (무료 제공량)",
+    "noActive": "활성 제공업체가 없어요. ‘사용하기’로 하나를 선택할 때까지 이 모듈은 동작하지 않아요.",
+    "empty": "아직 제공업체가 없어요. 위에서 제공업체를 고르고 ‘추가’를 눌러 주세요.",
+    "addTitle": "{{kind}} 제공업체 추가",
+    "editTitle": "{{kind}} 제공업체 편집",
+    "deleteTitle": "제공업체 삭제",
+    "deleteConfirm": "‘{{name}}’ 제공업체를 삭제할까요? 되돌릴 수 없어요."
+  },
+  "card": {
+    "inUse": "사용 중",
+    "useThis": "사용하기",
+    "delete": "삭제",
+    "deleteAria": "제공업체 삭제",
+    "toolsBadge": "도구",
+    "toolsTooltip": "도구 지원 (function calling)",
+    "visionBadge": "비전",
+    "visionTooltip": "비전 지원 (멀티모달)",
+    "detailVoice": "음성: {{voice}}",
+    "detailLang": "언어: {{lang}}"
+  },
+  "search": {
+    "subtitle": "웹을 검색하고 페이지를 읽어요",
+    "noActive": "선택된 제공업체가 없어요. ‘사용하기’로 하나를 선택할 때까지 웹 검색은 동작하지 않아요.",
+    "empty": "아직 제공업체가 없어요. 위에서 제공업체를 고르고 ‘추가’를 누른 뒤 ‘사용하기’로 웹 검색을 켜 주세요."
+  },
+  "form": {
+    "name": "이름",
+    "apiKey": "API 키",
+    "model": "모델",
+    "voiceModel": "음성 모델",
+    "baseUrl": "Base URL",
+    "instanceUrl": "인스턴스 URL",
+    "plan": "요금제",
+    "namePlaceholder": "내 {{brand}}",
+    "namePlaceholderGeneric": "내 제공업체",
+    "namePlaceholderLocal": "내 로컬 서버",
+    "namePlaceholderLocalOllama": "내 로컬 Ollama",
+    "suggested": "추천",
+    "allModels": "전체 모델",
+    "allVoices": "전체 음성",
+    "formats": {
+      "pcm": "PCM (원시 스트림, 낮은 지연)",
+      "mp3": "MP3 (압축)",
+      "wav": "WAV",
+      "wavGroq": "WAV (Groq가 반환하는 유일한 형식)"
+    },
+    "extras": {
+      "languageLabel": "언어",
+      "languageHint": "선택 사항. 비워 두면 자동 감지돼요 (예: en, fr).",
+      "languagePlaceholder": "자동 감지",
+      "voiceLabel": "음성",
+      "voicePlaceholder": "음성 ID / 이름",
+      "formatLabel": "형식",
+      "formatHint": "재생할 때 디코딩되는 오디오 형식이에요.",
+      "toolsLabel": "도구 지원 (function calling)",
+      "toolsHint": "이 모델에서 에이전트 루프(도구 / 액션)를 켜요. function calling이 없는 모델에서는 꺼 주세요. 답변은 일반 텍스트로만 나와요.",
+      "visionLabel": "비전 지원 (멀티모달)",
+      "visionHint": "이 모델에서 화면 보기와 이미지 인식을 켜요. 이미지를 받을 수 없는 모델에서는 꺼 주세요."
+    },
+    "hints": {
+      "local": {
+        "baseUrl": {
+          "stt": "/audio/transcriptions를 제공하는 OpenAI 호환 서버. 예: speaches (faster-whisper), whisper.cpp server, LocalAI.",
+          "llm": "/chat/completions를 제공하는 OpenAI 호환 서버. 예: llama.cpp server, vLLM, LocalAI.",
+          "tts": "/audio/speech를 제공하는 OpenAI 호환 서버. 예: Kokoro-FastAPI, openedai-speech, LocalAI."
+        },
+        "apiKey": "선택 사항 — 로컬 서버가 요구하는 경우에만 입력하세요."
+      },
+      "elevenlabs": {
+        "modelStt": "받아쓰기용 ElevenLabs model_id (scribe 계열).",
+        "modelTts": "음성 합성용 ElevenLabs model_id (eleven 계열).",
+        "voice": "내 ElevenLabs 라이브러리의 음성 (API 키 필요)."
+      },
+      "groq": {
+        "apiKey": "console.groq.com/keys에서 발급받으세요 (무료 요금제 있음)."
+      },
+      "ollamaCloud": {
+        "apiKey": "ollama.com/settings/keys에서 발급받으세요. 로컬 설치는 필요 없어요.",
+        "model": "클라우드 카탈로그의 모델 ID (-cloud 접미사 없이)."
+      },
+      "opencode": {
+        "apiKey": "opencode.ai/auth에서 로그인한 뒤 콘솔에서 키를 가져오세요."
+      },
+      "ollamaLmstudio": {
+        "baseUrl": "Ollama: {{ollama}} · LM Studio: {{lmstudio}}",
+        "model": "로컬 서버에 설치된 모델이에요."
+      },
+      "mistral": {
+        "apiKey": "console.mistral.ai/api-keys — 먼저 Billing에서 요금제를 활성화하세요 (무료 Experiment 요금제도 돼요).",
+        "modelStt": "Voxtral 받아쓰기 모델 (voxtral 계열).",
+        "modelLlm": "채팅 모델 (mistral-*-latest 별칭은 항상 최신을 가리켜요)."
+      },
+      "deepseek": {
+        "apiKey": "platform.deepseek.com/api_keys — 먼저 잔액을 충전하세요 (무료 요금제 없음)."
+      },
+      "zai": {
+        "apiKey": "z.ai/manage-apikey/apikey-list (국제 z.ai 계정, bigmodel.cn 아님). Flash 모델은 무료예요."
+      },
+      "cerebras": {
+        "apiKey": "cloud.cerebras.ai에서 발급받으세요.",
+        "model": "카탈로그가 작고 자주 바뀌어요 — 기억보다 실시간 목록을 믿으세요."
+      },
+      "nvidia": {
+        "apiKey": "build.nvidia.com: 가입 시 무료 추론 크레딧, 카드 불필요. 무료 요금제는 느릴 수 있어요 (대기열).",
+        "model": "벤더 접두사가 붙은 ID (meta/…, nvidia/…)."
+      },
+      "together": {
+        "apiKey": "together.ai 콘솔 → API keys.",
+        "modelStt": "받아쓰기 모델 (whisper / parakeet 계열).",
+        "modelLlm": "HF 스타일 ID, 대소문자 구분."
+      },
+      "fireworks": {
+        "apiKey": "fireworks.ai 콘솔 → API keys.",
+        "model": "accounts/fireworks/models/ 접두사가 붙은 전체 ID."
+      },
+      "moonshot": {
+        "apiKey": "platform.moonshot.ai (국제 계정, .cn 플랫폼 아님)."
+      },
+      "minimax": {
+        "apiKey": "minimax.io 콘솔 (국제 플랫폼).",
+        "model": "대소문자를 구분하는 ID (MiniMax-M3)."
+      },
+      "deepgram": {
+        "apiKey": "console.deepgram.com → API Keys.",
+        "modelStt": "Deepgram 모델 (nova 계열; nova-3 추천).",
+        "modelTts": "Aura 음성 모델 — 모델이 곧 음성이에요 (aura-2-*).",
+        "language": "선택 사항. 비우면 모델 기본값(en)이고 자동 감지가 아니에요; multi = 언어 혼용 (nova-3)."
+      },
+      "xai": {
+        "apiKey": "console.x.ai → API Keys.",
+        "model": "카탈로그의 모든 모델이 멀티모달(비전)이고 도구를 지원해요.",
+        "voice": "xAI voice_id (모든 음성이 다국어예요)."
+      },
+      "openai": {
+        "apiKey": "platform.openai.com → API keys.",
+        "modelStt": "받아쓰기 모델 (gpt-4o-*-transcribe, whisper-1).",
+        "modelTts": "음성 합성 모델 (gpt-4o-mini-tts, tts-1).",
+        "modelLlm": "채팅 모델."
+      },
+      "gemini": {
+        "apiKey": "aistudio.google.com → Get API key.",
+        "model": "Flash 모델은 빠르고 멀티모달이며 도구를 지원해요.",
+        "voice": "Gemini 음성 이름 (모든 음성이 다국어예요)."
+      },
+      "alibaba": {
+        "apiKey": "Alibaba Cloud Model Studio 또는 qwencloud.com: 어느 콘솔의 키든 사용할 수 있어요.",
+        "modelLlm": "qwen-flash가 가장 빠르고, qwen3.7-plus와 qwen3.7-max가 더 똑똑해요.",
+        "modelStt": "qwen3-asr-flash — 언어를 자동 감지하는 다국어 모델이에요.",
+        "modelTts": "qwen3-tts-flash — 다국어 스트리밍 합성이에요."
+      },
+      "fishaudio": {
+        "apiKey": "fish.audio/app/api-keys — s2.1-pro-free 모델은 무료예요.",
+        "modelTts": "s2.1-pro-free는 무료(s2.1-pro와 같은 모델)이고, s2-pro와 s1은 이전 세대예요.",
+        "voice": "fish.audio 마켓플레이스의 음성: ‘추천’ = 내 음성, ‘전체 음성’ = 인기 공개 음성 (API 키 필요)."
+      }
+    },
+    "searchHints": {
+      "brave": "api-dashboard.search.brave.com에서 API 키를 발급받으세요",
+      "tavily": "app.tavily.com에서 API 키를 발급받으세요",
+      "firecrawl": "firecrawl.dev에서 API 키를 발급받으세요",
+      "searxng": "내 SearXNG 인스턴스의 URL — 설정에서 JSON 출력이 켜져 있어야 해요",
+      "ollama": "ollama.com/settings/keys — Ollama Cloud (LLM)와 같은 키",
+      "minimax": "minimax.io 플랫폼 API 키 — MiniMax (LLM)와 같은 키",
+      "xai": "console.x.ai — xAI (LLM / STT / TTS)와 같은 키"
+    },
+    "xaiSearchModel": "검색 루프를 도는 Grok 모델이에요. 토큰당 과금 + 검색 호출당 $0.005."
+  }
+}

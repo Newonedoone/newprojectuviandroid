@@ -1,0 +1,96 @@
+{
+  "wizardTitle": "Assistant de configuration",
+  "invite": {
+    "text": "Salut ! Moi c'est Uvi 👋 Pour l'instant je ne peux ni entendre ni parler, mais une configuration rapide va arranger ça."
+  },
+  "welcome": {
+    "intro": "Connexion des fournisseurs d'IA pour l'ouïe (reconnaissance vocale), le modèle de langage et la voix (synthèse vocale). {{providers}} au choix, y compris en local (Ollama / LM Studio ou ton propre serveur).",
+    "providers_one": "{{count}} fournisseur",
+    "providers_other": "{{count}} fournisseurs",
+    "recommended": "Recommandé",
+    "recommendedHint": "Des fournisseurs éprouvés pour la meilleure qualité et une latence minimale : ElevenLabs pour l'ouïe et la voix, et un modèle de langage au choix. Tu peux commencer gratuitement et changer de fournisseur à tout moment.",
+    "minimal": "Minimal",
+    "minimalHint": "Le moyen le plus rapide de commencer à discuter. Un seul fournisseur de la liste pris en charge, pour le modèle de langage. Discute par écrit tout de suite. L'ouïe et la voix pourront être ajoutées plus tard.",
+    "manual": "Configuration manuelle",
+    "manualHint": "Choisis n'importe quel fournisseur de la liste pris en charge pour chaque module : l'ouïe, le modèle de langage et la voix.",
+    "skip": "Passer"
+  },
+  "manual": {
+    "intro": "Configure chaque module à ton rythme — la liste montre ce qui fonctionne déjà. Tu peux revenir à tout moment via « Assistant de configuration » dans la section Modules.",
+    "guidance": {
+      "stt": "Transforme ta voix en texte. Plus la reconnaissance est rapide, plus vite la réponse commence.",
+      "llm": "Privilégie des modèles rapides, multimodaux et compatibles avec les outils — les compétences, les connecteurs et les autres fonctions d'agent reposent sur les outils.",
+      "tts": "La voix dans laquelle les réponses sont dites. Les fournisseurs avec synthèse en streaming donnent le délai le plus court avant de l'entendre."
+    },
+    "notConfigured": "Non configuré",
+    "configure": "Configurer",
+    "back": "Retour",
+    "done": "Terminé"
+  },
+  "rec": {
+    "errors": {
+      "unauthorized": "Le fournisseur a refusé cette clé API. Vérifie-la et réessaie.",
+      "unreachable": "Impossible de joindre le fournisseur. Vérifie ta connexion internet et réessaie.",
+      "restricted": "Cette clé est restreinte et n'a pas accès aux fonctions nécessaires. Dans ElevenLabs, crée une clé avec « Restrict Key » désactivé."
+    },
+    "steps": {
+      "voice": "Voix",
+      "finish": "Finalisation"
+    },
+    "success": {
+      "title": "Tout est prêt !",
+      "body": "L'ouïe, l'esprit et la voix sont en place. Dis bonjour.",
+      "sayHi": "Dire bonjour sur l'Accueil"
+    },
+    "variant": {
+      "separate": "Clés séparées",
+      "openrouter": "Une clé OpenRouter"
+    },
+    "el": {
+      "intro": "ElevenLabs assure à la fois l'ouïe (reconnaissance vocale, {{sttModel}}) et la voix ({{ttsModel}}). Le modèle de langage se connecte séparément, à l'étape suivante. Tu peux commencer gratuitement : ElevenLabs et certains fournisseurs de modèles de langage proposent un usage gratuit.",
+      "noAccount": "Pas encore de compte ?",
+      "createKey": "Crée une clé sur elevenlabs.io",
+      "restrictHint": "En créant la clé, désactive l'interrupteur « Restrict Key » : sinon la clé n'aura pas accès à la reconnaissance ni à la synthèse vocale.",
+      "keyLabel": "Clé API ElevenLabs"
+    },
+    "or": {
+      "intro": "OpenRouter couvre l'ouïe ({{sttModel}}), le modèle de langage ({{llmModel}}) et la voix ({{ttsModel}}), les trois modules avec une seule clé commune. Il nécessite un solde approvisionné."
+    },
+    "voice": {
+      "intro": "Choisis la voix dans laquelle les réponses seront dites. Les voix viennent de ta bibliothèque ElevenLabs. Tu pourras en changer à tout moment dans Modules.",
+      "introOpenRouter": "Choisis la voix dans laquelle les réponses seront dites, ou colle le voice_id d'une voix ElevenLabs. Tu pourras en changer à tout moment dans Modules.",
+      "loading": "Chargement de ta bibliothèque de voix…",
+      "voiceLabel": "Voix",
+      "voicePlaceholder": "Choisis une voix",
+      "voiceIdLabel": "ID de la voix",
+      "voiceIdHint": "Impossible de charger la bibliothèque de voix — colle un voice_id ElevenLabs manuellement."
+    },
+    "llm": {
+      "intro": "Choisis un fournisseur pour le modèle de langage parmi ceux recommandés pour leur latence minimale. Tu pourras en changer à tout moment dans Modules.",
+      "providerPlaceholder": "Choisis un fournisseur",
+      "why": {
+        "openrouter": "OpenRouter donne accès à des centaines de modèles avec une seule clé. Ici, il fait tourner {{model}} et nécessite un solde approvisionné.",
+        "gemini": "{{model}} directement chez Google : l'un des modèles les plus rapides avec vision et appel d'outils. L'offre gratuite suffit pour démarrer.",
+        "alibaba": "{{model}} sur Alibaba Cloud : rapide et stable, avec vision et appel d'outils. Les modèles Qwen ont un quota gratuit pendant les 90 premiers jours."
+      },
+      "createKey": "Crée une clé sur {{site}}",
+      "keyLabel": "Clé API {{provider}}"
+    },
+    "finish": {
+      "intro": "Prêt à appliquer. L'assistant ajoute ses propres entrées de fournisseurs et les rend actives. Tes fournisseurs existants restent intacts.",
+      "switchWarning": "Les fournisseurs actifs de {{modules}} basculeront vers les entrées de l'assistant. Tu peux revenir en arrière à tout moment dans Modules.",
+      "outro": "Cette configuration est un point de départ éprouvé : une fois à l'aise avec le fonctionnement des fournisseurs, choisis n'importe lequel des {{count}} pris en charge dans Modules.",
+      "apply": "Appliquer la configuration"
+    },
+    "continue": "Continuer",
+    "back": "Retour"
+  },
+  "to": {
+    "intro": "Choisis le fournisseur d'IA pour le LLM.",
+    "modelIntro": "Choisis un modèle qui te convient dans la liste ci-dessous.",
+    "subtitlesHint": "Les réponses s'afficheront aussi sur l'avatar (sur l'écran d'accueil et dans la fenêtre du compagnon). Taille et couleur : Paramètres → Apparence.",
+    "success": {
+      "body": "Tout est prêt pour discuter par écrit. Dis bonjour. L'ouïe et la voix peuvent s'ajouter à tout moment dans Modules ou via l'Assistant de configuration."
+    }
+  }
+}

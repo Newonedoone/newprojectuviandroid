@@ -1,0 +1,135 @@
+{
+  "appName": "UVI",
+  "appTagline": "Compagnon vocal IA",
+  "nav": {
+    "home": "Accueil",
+    "modules": "Modules",
+    "avatars": "Avatars",
+    "character": "Personnage",
+    "scheduler": "Planificateur",
+    "connectors": "Connecteurs",
+    "skills": "Compétences",
+    "settings": "Paramètres",
+    "history": "Historique"
+  },
+  "profiles": {
+    "switch": "Changer de profil",
+    "newProfile": "Nouveau profil",
+    "renameAria": "Renommer le profil",
+    "deleteAria": "Supprimer le profil",
+    "switchFailed": "Impossible de changer de profil : {{error}}",
+    "nameLabel": "Nom",
+    "nameRequired": "Saisis un nom",
+    "nameTaken": "Un profil porte déjà ce nom",
+    "create": {
+      "title": "Nouveau profil",
+      "source": "Partir de",
+      "sourceDefault": "Modèle par défaut",
+      "sourceDefaultHint": "Uvi comme à la première installation : personnalité et paramètres d'origine. Les fournisseurs d'IA se configurent de zéro.",
+      "sourceCopy": "Copie d'un profil",
+      "sourceCopyHint": "Paramètres, Personnalité, À propos de moi et Mémoire. L'historique des discussions repart de zéro.",
+      "copyFrom": "Profil à copier",
+      "submit": "Créer",
+      "failed": "Impossible de créer le profil : {{error}}"
+    },
+    "rename": {
+      "title": "Renommer le profil",
+      "failed": "Impossible de renommer le profil : {{error}}"
+    },
+    "delete": {
+      "title": "Supprimer le profil",
+      "body": "Supprimer le profil <b>{{name}}</b> ? Le profil, avec sa personnalité, sa mémoire et l'historique des discussions, sera placé dans la corbeille.",
+      "failed": "Impossible de supprimer le profil : {{error}}"
+    }
+  },
+  "companion": {
+    "settingsButton": "Paramètres du compagnon",
+    "run": "Lancer le compagnon",
+    "stop": "Arrêter le compagnon"
+  },
+  "companionSettings": {
+    "title": "Paramètres du compagnon",
+    "animation": "Animation de l’avatar",
+    "animationHint": "Ces réglages s’appliquent à l’accueil et à la fenêtre du compagnon.",
+    "speechGestures": "Gestes pendant la parole",
+    "gestureError": {
+      "load": "Impossible de charger le modèle de gestes.",
+      "compute": "Impossible de calculer les gestes.",
+      "stopped": "Le processus de calcul des gestes s’est arrêté."
+    },
+    "retryGestures": "Relancer les gestes",
+    "idleAnimations": "Animations au repos",
+    "idleFolderHint": "Ajoutez des fichiers .vrma à ce dossier partagé. L’avatar les jouera au hasard au repos.",
+    "openIdleFolder": "Ouvrir le dossier des animations",
+    "idleFolderError": "Impossible d’ouvrir le dossier des animations.",
+    "animationError": "Impossible de charger ou d’enregistrer les réglages d’animation.",
+    "resizable": "Fenêtre redimensionnable",
+    "resizableHint": "Tire un bord ou un coin. La taille est mémorisée ; « Réinitialiser la taille » revient à celle de l'Accueil.",
+    "resetSize": "Réinitialiser la taille",
+    "showCorners": "Afficher les coins de la fenêtre",
+    "clickThrough": "Clics traversants",
+    "clickThroughHint": "Les clics traversent l’avatar. Tu ne peux ni déplacer ni redimensionner la fenêtre.",
+    "interactionReplies": "Réagir aux interactions avec l’avatar",
+    "interactionRepliesHint": "Ton compagnon peut répondre si tu lui tires la main ou le pied ou si tu le déplaces sur le bureau.",
+    "shortcut": "Raccourci",
+    "shortcutHint": "Appuie dessus dans n'importe quelle application : le compagnon écoute une phrase et répond. Fonctionne tant que le compagnon est lancé.",
+    "recording": "Appuie sur un raccourci… (Échap pour annuler)",
+    "notSet": "non défini",
+    "saveShortcut": "Enregistrer le raccourci",
+    "changeShortcut": "Changer le raccourci",
+    "recordingHint": "Aucune réaction ? Le raccourci est pris par le système ou une autre application. Essaies-en un autre.",
+    "savedAlert": "Raccourci enregistré",
+    "failedAlert": "Ce raccourci est pris par le système ou une autre application. Choisis-en un autre."
+  },
+  "chatWindow": {
+    "open": "Ouvrir la fenêtre de chat"
+  },
+  "tray": {
+    "show": "Afficher {{app}}",
+    "openChat": "Ouvrir le chat",
+    "closeCompanion": "Fermer le compagnon",
+    "standUp": "Se lever",
+    "resizable": "Fenêtre redimensionnable",
+    "resetSize": "Réinitialiser la taille",
+    "showCorners": "Afficher les coins de la fenêtre",
+    "clickThrough": "Clics à travers le compagnon",
+    "restartUpdate": "Redémarrer pour appliquer la mise à jour",
+    "mic": "Micro",
+    "mute": "Couper la voix",
+    "ptt": "Appuyer pour parler",
+    "always": "Écoute continue",
+    "about": "À propos de {{app}}",
+    "aboutVersion": "Version",
+    "aboutWebsite": "Site web",
+    "aboutClose": "Fermer",
+    "quit": "Quitter"
+  },
+  "appMenu": {
+    "about": "À propos de {{app}}",
+    "services": "Services",
+    "hide": "Masquer {{app}}",
+    "hideOthers": "Masquer les autres",
+    "unhide": "Tout afficher",
+    "quit": "Quitter {{app}}",
+    "edit": "Édition",
+    "undo": "Annuler",
+    "redo": "Rétablir",
+    "cut": "Couper",
+    "copy": "Copier",
+    "paste": "Coller",
+    "selectAll": "Tout sélectionner",
+    "window": "Fenêtre",
+    "minimize": "Réduire",
+    "zoom": "Zoom",
+    "close": "Fermer",
+    "front": "Tout ramener au premier plan",
+    "help": "Aide",
+    "documentation": "Documentation"
+  },
+  "updates": {
+    "title": "Mise à jour prête",
+    "restartNow": "Redémarrer",
+    "download": "Télécharger",
+    "quitInstall": "Installer"
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "title": "Settings",
+  "tabs": {
+    "security": "Security",
+    "voice": "Voice",
+    "appearance": "Appearance",
+    "privacy": "Privacy",
+    "tools": "Tools",
+    "api": "API"
+  },
+  "language": {
+    "ariaLabel": "Interface language"
+  },
+  "security": {
+    "permissionsTitle": "Permissions",
+    "approvalPolicyLabel": "Approval policy",
+    "policy": {
+      "ask": "Ask every time",
+      "balanced": "Balanced",
+      "autonomous": "Autonomous"
+    },
+    "policyHint": "Controls when the companion asks before running an action (tool). <b>Ask every time</b> confirms every action. <b>Balanced</b> runs safe actions automatically and asks for sensitive or dangerous ones. <b>Autonomous</b> runs everything without asking for confirmation.",
+    "allowlistTitle": "Always-allowed tools",
+    "allowlistEmpty": "No tools are always allowed yet. When the companion asks to run an action, choosing <b>Allow always</b> in the confirmation dialog adds that tool here. It will then run without asking, regardless of the approval policy above.",
+    "toolColumn": "Tool",
+    "removeToolTooltip": "Remove from always-allowed",
+    "removeToolAria": "Remove {{name}} from always-allowed",
+    "fileAccessTitle": "File access",
+    "fileAccessHint": "Folders the companion is allowed to read from. File actions (reading a file, listing a folder, searching by name) only work inside these folders. Anything outside is off-limits. Reading still asks for confirmation under the Balanced policy unless you allow it always.",
+    "folderPlaceholder": "Path to a folder",
+    "chooseFolder": "Choose a folder",
+    "addFolderError": "Could not add the folder.",
+    "rootsEmpty": "No folders are allowed yet, so the companion can't read any files. Add a folder above to let it read from there.",
+    "pathColumn": "Path",
+    "removeFolderTooltip": "Remove folder",
+    "removeFolderAria": "Remove {{path}}"
+  },
+  "voice": {
+    "voiceTitle": "Voice",
+    "bargeIn": {
+      "label": "Voice interruption (continuous mode)",
+      "description": "Let the companion be interrupted when you start speaking while it's talking — only in continuous (ALWAYS) listening mode. Uses conservative detection to avoid the companion cutting itself off on its own voice, so you may need to speak clearly. Doesn't affect the Stop button or push-to-talk.",
+      "sensitivityLabel": "Interruption sensitivity",
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High",
+      "sensitivityHint": "Higher sensitivity interrupts more easily but may misfire on background noise or the companion's own voice. Lower is more robust but needs clearer, longer speech to interrupt."
+    },
+    "wakeWord": {
+      "label": "Wake word (continuous mode)",
+      "description": "In continuous (ALWAYS) listening mode, the companion only reacts to phrases that start with a wake word (e.g. “Uvi, what's the weather?”) and silently ignores everything else. Type a wake word below first to enable. Push-to-talk and the companion hotkey are not affected.",
+      "namesLabel": "Wake word(s)",
+      "namesPlaceholder": "e.g. Uvi, Dear",
+      "namesHint": "You can list several wake words separated by commas — the companion reacts to any of them. Any language works, and matching is forgiving to small speech-to-text mistakes, so inflected forms are recognized too. Everyday words (like “Dear”) also work, but ordinary speech starting with them will trigger the companion.",
+      "nameRequired": "Add at least one wake word. Without one, there's nothing to listen for."
+    },
+    "speakers": {
+      "title": "Speaker recognition",
+      "label": "Recognize speakers by voice",
+      "description": "Lets the companion tell who is talking by their voice: each voice message is matched against locally saved voices, and the recognized name is attached to the message. To teach it a new voice, just ask (e.g. “remember my friend Alex's voice”) and then have Alex say a few words.",
+      "modelMissing": "The voice recognition model file is missing from this installation, so speaker recognition can't run.",
+      "savedTitle": "Saved voices",
+      "savedEmpty": "No voices saved yet. Voices are added by talking to the companion: ask it to remember a voice, let the person say a few words, and they will appear here.",
+      "nameColumn": "Name",
+      "samplesColumn": "Samples",
+      "forgetTooltip": "Forget this voice",
+      "forgetAria": "Forget {{name}}'s voice"
+    }
+  },
+  "appearance": {
+    "themeTitle": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "subtitles": {
+      "title": "Subtitles",
+      "enable": {
+        "label": "Show subtitles over the avatar",
+        "description": "Replies appear as subtitles at the bottom of the avatar view (on the Home screen and in the companion window). Only the latest reply is shown; long text fades away at the top."
+      },
+      "fontSize": "Font size",
+      "fontColor": "Font color",
+      "autoHide": {
+        "label": "Hide subtitles after the reply",
+        "description": "When enabled, subtitles fade out after the delay below once a reply finishes. When off, the last reply stays on screen until the next one."
+      },
+      "hideDelay": "Hide delay (seconds)"
+    }
+  },
+  "privacy": {
+    "title": "Usage statistics",
+    "analytics": {
+      "label": "Send anonymous usage statistics",
+      "description": "Helps us see how many people use the app and how often it is launched. Only the app version, operating system and interface language are sent, tied to a random identifier."
+    }
+  },
+  "tools": {
+    "title": "Built-in tools",
+    "hint": "Choose which built-in tools the companion can use. Works with models that support tools (function calling).",
+    "all": {
+      "label": "Use built-in tools",
+      "description": "When off, the companion uses only tools from connectors. Your choices below stay as they are."
+    },
+    "columns": {
+      "tool": "Tool",
+      "risk": "Risk",
+      "description": "What it does",
+      "enabled": "On"
+    },
+    "groups": {
+      "screen": "Screen",
+      "web": "Web",
+      "files-read": "Reading files",
+      "files-write": "Changing files",
+      "apps": "Apps and links",
+      "memory": "Memory",
+      "time": "Time and scheduling",
+      "system": "Clipboard and system",
+      "messengers": "Files in messengers and API",
+      "other": "Other"
+    },
+    "items": {
+      "take_screenshot": "Takes a screenshot to see what's on the screen.",
+      "web_search": "Searches the web for current information.",
+      "web_fetch": "Opens a web page and reads its text.",
+      "download_file": "Downloads a file from a link into an allowed folder.",
+      "read_file": "Reads text files and documents: PDF, Word, Excel and more.",
+      "list_dir": "Lists what's in a folder.",
+      "search_files": "Finds files by name.",
+      "search_in_files": "Finds text inside files and documents.",
+      "read_image": "Looks at image files.",
+      "write_file": "Creates text files, rewrites them or adds to the end.",
+      "edit_file": "Changes part of a text file.",
+      "delete_file": "Moves files to the trash.",
+      "move_file": "Moves and renames files and folders.",
+      "copy_file": "Copies files and folders.",
+      "create_folder": "Creates folders.",
+      "open_url": "Opens links in the browser.",
+      "open_path": "Opens files and folders in their default app.",
+      "open_app": "Launches apps by name.",
+      "show_in_folder": "Shows a file or folder in the file manager.",
+      "remember": "Saves facts to long-term memory.",
+      "recall": "Looks things up in long-term memory.",
+      "update_user": "Updates facts about you (USER.md).",
+      "get_time": "Checks the current date and time.",
+      "set_reminder": "Sets one-time reminders.",
+      "schedule_task": "Schedules tasks for later or on repeat.",
+      "list_scheduled": "Shows scheduled reminders and tasks.",
+      "wait": "Pauses for up to 30 seconds before the next step.",
+      "clipboard_read": "Reads the clipboard.",
+      "clipboard_write": "Copies text to the clipboard.",
+      "system_info": "Checks the OS, memory and free disk space.",
+      "save_attachment": "Saves files received in messengers or through the API.",
+      "send_file": "Sends files to messenger chats or back through the API.",
+      "compact_conversation": "Summarizes a long conversation to free up context.",
+      "load_skill": "Opens a skill's instructions when a request matches it."
+    }
+  },
+  "api": {
+    "title": "API access",
+    "status": {
+      "running": "Running",
+      "error": "Error",
+      "stopped": "Stopped"
+    },
+    "enable": {
+      "label": "Enable API server",
+      "description": "Lets external tools and scripts talk to the companion over HTTP: POST a message (with optional files) to the endpoint below, and it is handled as a regular turn."
+    },
+    "startError": "The server could not start: {{error}}",
+    "portLabel": "Port",
+    "endpointHint": "The endpoint is <code>POST http://127.0.0.1:{{port}}/v1/message</code>. Send JSON {message, voice?} or multipart/form-data with file attachments.",
+    "lan": {
+      "label": "Allow LAN access",
+      "description": "Accept requests from other devices on your local network (phones, automation hubs, other machines), not just this computer."
+    },
+    "lanWarning": "Requests use plain HTTP without encryption. Keep this off unless you trust the network.",
+    "tokenLabel": "Access token",
+    "tokenPlaceholder": "Generated when you first enable the server",
+    "copyToken": "Copy token",
+    "regenerate": "Regenerate",
+    "exampleLabel": "Example request",
+    "copyExample": "Copy request"
+  }
+}

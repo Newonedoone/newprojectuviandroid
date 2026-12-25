@@ -1,0 +1,12 @@
+out
+dist
+pnpm-lock.yaml
+LICENSE.md
+tsconfig.json
+tsconfig.*.json
+
+# Статика renderer (VRM, basis, VAD/onnxruntime) — вендоренные/бинарные файлы
+src/renderer/public
+
+# Проверяются побайтово по SHA-256 экспорта.
+resources/openani

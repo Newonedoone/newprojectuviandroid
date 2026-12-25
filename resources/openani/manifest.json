@@ -1,0 +1,262 @@
+{
+  "source": "howdeploy/OpenANI-1",
+  "commit": "8031dcdc93bfff389590788c3aef94c7d76e7b1e",
+  "weights": {
+    "body": "9a330733a98e15427b430688c38ff455b664f8596bc8fffde66400d9f8a0cb9d",
+    "face": "39acb93f580b53bbc3a4aee5ab0da9f5581f546c28b16de183697d751866b43c"
+  },
+  "python": "3.11.15",
+  "platform": "macOS-14.4.1-x86_64-i386-64bit",
+  "packages": {
+    "torch": "2.2.2",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "onnx": "1.16.2",
+    "protobuf": "4.25.8"
+  },
+  "source_files": {
+    "openani_producer.py": "6d1849958dfb3e5dfeca2df1f45bb66005defbcaf4c2394632162dd5b5c5a11d",
+    "rig.py": "8925dbd339e5c69e394011a310a1368c6aaddb54834c1950ee684f7100aa9e09",
+    "openani/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "openani/checkpoint.py": "694c1843702d6fe068c4292c6e0cd51ae84f02a28c1708921325be886f41726e",
+    "openani/data.py": "6024fce3421e4f66463d7f85e02d348d1b71d8bc085c8b64116302a6d12b8f7f",
+    "openani/features.py": "fdacf5376587b2c8610d43464b88a4c86dd21809bfa261a26e6892558249bcd3",
+    "openani/garment.py": "7f2e55fc95102fa3853973c0ceee12d7d1a68318ea152ad2330dea8ecc50c6f2",
+    "openani/generate.py": "cc6ffdd10324a79bf24d38e21b033a81b7cc49dbe74e601dcfc69a529f90ec56",
+    "openani/gestures.py": "bfaafab4136ced4945f05b56d727dd471705a4caf63b788d4dacbfd618db8685",
+    "openani/live.py": "7e35cc4dbe71848ebba07349f15768a56b8622b176965db2f3d6166888c05f51",
+    "openani/model.py": "a417745d083cafce60eeec8cc952905440ebf53bf5e9a9c4224a0d08a96a1cfe"
+  },
+  "graphs": {
+    "body": {
+      "sha256": "2f0cbea6423f09b3435429bee0795d8984dd022984013bbf36cff28759995ef2",
+      "bytes": 75383644,
+      "ir": 8,
+      "opset": 17,
+      "nodes": 1323,
+      "inputs": {
+        "x": {
+          "type": "FLOAT",
+          "shape": [
+            1,
+            6,
+            32
+          ]
+        },
+        "t": {
+          "type": "FLOAT",
+          "shape": [
+            1
+          ]
+        },
+        "history": {
+          "type": "FLOAT",
+          "shape": [
+            1,
+            4,
+            370
+          ]
+        },
+        "mel": {
+          "type": "FLOAT",
+          "shape": [
+            1,
+            80,
+            72
+          ]
+        },
+        "turn": {
+          "type": "INT64",
+          "shape": [
+            1
+          ]
+        },
+        "remaining": {
+          "type": "FLOAT",
+          "shape": [
+            1,
+            2
+          ]
+        },
+        "style": {
+          "type": "INT64",
+          "shape": [
+            1
+          ]
+        },
+        "gesture": {
+          "type": "INT64",
+          "shape": [
+            1
+          ]
+        },
+        "cue": {
+          "type": "FLOAT",
+          "shape": [
+            1,
+            2
+          ]
+        },
+        "anchor": {
+          "type": "FLOAT",
+          "shape": [
+            1,
+            4
+          ]
+        },
+        "garment": {
+          "type": "FLOAT",
+          "shape": [
+            1,
+            162
+          ]
+        },
+        "command": {
+          "type": "FLOAT",
+          "shape": [
+            1,
+            5
+          ]
+        }
+      },
+      "outputs": {
+        "velocity": {
+          "type": "FLOAT",
+          "shape": [
+            1,
+            6,
+            32
+          ]
+        }
+      }
+    },
+    "decoder": {
+      "sha256": "95d6495b21ef605bcb7730ae8613305a91c70172f996f43f33d62b02a67f0c8f",
+      "bytes": 24935236,
+      "ir": 8,
+      "opset": 17,
+      "nodes": 363,
+      "inputs": {
+        "history": {
+          "type": "FLOAT",
+          "shape": [
+            1,
+            4,
+            370
+          ]
+        },
+        "latent": {
+          "type": "FLOAT",
+          "shape": [
+            1,
+            6,
+            32
+          ]
+        }
+      },
+      "outputs": {
+        "features": {
+          "type": "FLOAT",
+          "shape": [
+            1,
+            12,
+            370
+          ]
+        }
+      }
+    },
+    "face": {
+      "sha256": "9e4df31525a58ed0f116cf47ab6a840ccbdcd306fbbf56ce467fea756f6d1541",
+      "bytes": 22503986,
+      "ir": 8,
+      "opset": 17,
+      "nodes": 854,
+      "inputs": {
+        "x": {
+          "type": "FLOAT",
+          "shape": [
+            1,
+            12,
+            52
+          ]
+        },
+        "t": {
+          "type": "FLOAT",
+          "shape": [
+            1
+          ]
+        },
+        "history": {
+          "type": "FLOAT",
+          "shape": [
+            1,
+            4,
+            52
+          ]
+        },
+        "mel": {
+          "type": "FLOAT",
+          "shape": [
+            1,
+            80,
+            72
+          ]
+        },
+        "turn": {
+          "type": "INT64",
+          "shape": [
+            1
+          ]
+        },
+        "remaining": {
+          "type": "FLOAT",
+          "shape": [
+            1,
+            2
+          ]
+        },
+        "style": {
+          "type": "INT64",
+          "shape": [
+            1
+          ]
+        },
+        "gesture": {
+          "type": "INT64",
+          "shape": [
+            1
+          ]
+        },
+        "cue": {
+          "type": "FLOAT",
+          "shape": [
+            1,
+            2
+          ]
+        },
+        "anchor": {
+          "type": "FLOAT",
+          "shape": [
+            1,
+            4
+          ]
+        }
+      },
+      "outputs": {
+        "velocity": {
+          "type": "FLOAT",
+          "shape": [
+            1,
+            12,
+            52
+          ]
+        }
+      }
+    }
+  },
+  "data": {
+    "body.json": "a52a321e072ca7dc8fd1eec93f5d21291ab827f6cc06558599534c58b88a9031",
+    "face.json": "15e88d387defdd6fa51fa465b6d8345bc5df524f5de9049d84f3fd2788102501",
+    "mel.f32": "309a757ff916705eb6ad90cafeefd46e3a375afd381daa41ab9f9a06cf463506"
+  }
+}

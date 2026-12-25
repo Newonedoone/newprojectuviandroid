@@ -1,0 +1,44 @@
+// Переменные NavLink не задают цвет текста неактивного пункта.
+[data-mantine-color-scheme='dark'] .mantine-NavLink-root:not([data-active]) {
+  color: var(--mantine-color-dark-3);
+}
+
+// При наведении фон должен оставаться темнее, чем у выбранного пункта.
+[data-mantine-color-scheme='dark'] .mantine-NavLink-root:not([data-active]):hover {
+  color: var(--mantine-color-text);
+  background-color: var(--mantine-color-dark-6);
+}
+
+// Отрицательный отступ совмещает outline с краем карточки без изменения её размера.
+// Внутренняя тень сдвинула бы линию на ширину прозрачной рамки.
+[data-mantine-color-scheme='dark'] .mantine-Card-root {
+  outline: 1px solid var(--app-card-outline);
+  outline-offset: -1px;
+}
+
+// Стандартная подсветка кнопки закрытия совпадает с фоном модального окна.
+[data-mantine-color-scheme='dark'] .mantine-CloseButton-root:hover {
+  background-color: var(--app-hover-overlay);
+}
+
+// На macOS нативная полоса прокрутки слишком яркая на тёмном фоне.
+// У ScrollArea собственные стили.
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--mantine-color-gray-5);
+  border-radius: 8px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+[data-mantine-color-scheme='dark'] ::-webkit-scrollbar-thumb {
+  background: #757481;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}

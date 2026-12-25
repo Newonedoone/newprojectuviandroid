@@ -1,0 +1,184 @@
+{
+  "title": "连接器",
+  "refreshTooltip": "重新检查连接",
+  "refreshAria": "刷新连接器",
+  "filter": {
+    "all": "全部",
+    "connected": "已连接",
+    "preset": "预设",
+    "custom": "已添加"
+  },
+  "addCustom": "添加连接器",
+  "empty": "这里还没有连接器。",
+  "card": {
+    "connected": "已连接",
+    "connecting": "连接中…",
+    "error": "出错",
+    "signIn": "登录",
+    "unsupported": "不支持",
+    "disabled": "已停用",
+    "custom": "已添加",
+    "auth": "认证：{{auth}}",
+    "toolsCount_other": "{{count}} 个工具",
+    "enable": "启用",
+    "disable": "停用",
+    "toggleAria": "切换连接器",
+    "delete": "删除连接器"
+  },
+  "errors": {
+    "load": "加载连接器失败：{{error}}",
+    "refresh": "刷新失败：{{error}}",
+    "update": "更新连接器失败：{{error}}",
+    "delete": "删除连接器失败：{{error}}",
+    "nameRequired": "请填写名称。",
+    "urlRequired": "http/sse 需要填写 URL。",
+    "credsRequired": "需要 Client ID 和 Client Secret。",
+    "tarballRequired": "请为本地包选择一个 .tgz 文件。",
+    "pkgRequired": "stdio 需要填写 npm 包。",
+    "connectionFailed": "连接失败：{{error}}",
+    "signInFailed": "登录失败：{{error}}",
+    "signInTimeout": "登录超时，请重试。"
+  },
+  "form": {
+    "name": "名称",
+    "namePlaceholder": "如：我的 MCP 服务器",
+    "description": "描述",
+    "descriptionPlaceholder": "可选",
+    "transport": "传输",
+    "transportHttp": "HTTP（Streamable）",
+    "transportSse": "SSE",
+    "transportStdio": "stdio（npm 包）",
+    "authentication": "认证",
+    "authNone": "无",
+    "authApiKey": "API 密钥",
+    "authOauth": "OAuth",
+    "packageSource": "包来源",
+    "pkgNpm": "npm 仓库",
+    "pkgLocal": "本地 tarball（.tgz）",
+    "npmPackage": "npm 包",
+    "npmPackagePlaceholder": "如 @scope/mcp-server",
+    "npmPackageHint": "按需安装，并用应用内置的 Node 运行。",
+    "localTarball": "本地 tarball",
+    "localTarballHint": "用 npm pack 打包出的 tarball，与发布到仓库的是同一个文件。文件变化后，下次连接时会重新安装该包（把连接器关掉再打开）。",
+    "chooseTgz": "选择 .tgz 文件…",
+    "noFile": "未选择文件",
+    "packageInfo": "包：{{pkg}}",
+    "serverUrl": "服务器 URL",
+    "presetMeta": "传输：{{transport}} · 认证：{{auth}}",
+    "arguments": "参数",
+    "argumentsHint": "用空格或换行分隔；含空格的值请加引号。",
+    "argumentsHintPreset": "用空格或换行分隔；含空格的值请加引号。清空即可恢复默认值。",
+    "envTitle": "环境变量",
+    "envHint": "传给服务器的配置和密钥（例如 API 令牌）。",
+    "envValuePlaceholder": "值",
+    "removeVarAria": "删除变量",
+    "addVariable": "添加变量",
+    "apiKey": "API 密钥",
+    "apiKeySaved": "••••••••（已保存，留空表示不变）",
+    "apiKeyPlaceholder": "粘贴你的 API 密钥",
+    "oauthClientId": "OAuth Client ID",
+    "oauthClientIdHintRequired": "在你的 Google Cloud 项目里创建一个 OAuth 客户端（Desktop app 类型），并粘贴到这里。",
+    "oauthClientIdHintOptional": "可选，仅用于不支持动态注册的服务器。",
+    "oauthClientSecret": "OAuth Client Secret",
+    "oauthCredsSaved": "••••（已保存，留空表示不变）"
+  },
+  "watch": {
+    "ownerId": "所有者 ID",
+    "ownerHint": "你的数字用户 ID，在私聊里伙伴只回复这个 ID。",
+    "ownerEmpty": "留空 = 伙伴不回复任何人。",
+    "ownerPlaceholder": "如 123456789",
+    "voice": "大声朗读回复",
+    "voiceHint": "发往通讯软件的回复也会在桌面端朗读出来。关闭后只回复文字。",
+    "trustedTitle": "受信任的聊天",
+    "trustedHint": "伙伴也会在这些群聊里回复。群里的所有人都在和同一个伙伴交流，并共享它的对话上下文。",
+    "chatIdPlaceholder": "聊天 ID",
+    "labelPlaceholder": "备注（可选）",
+    "mentionsOnly": "提及时",
+    "allMessages": "全部",
+    "removeChatAria": "移除受信任的聊天",
+    "addChat": "添加聊天",
+    "saved": "已保存",
+    "save": "保存设置"
+  },
+  "oauth": {
+    "inFlight": "请在浏览器中完成登录，然后回到这里。",
+    "signedIn": "已登录。点击“连接”以启用此连接器。",
+    "explain": "登录会打开浏览器进行授权。访问权限只保存在这台设备上。",
+    "page": {
+      "successTitle": "已登录",
+      "successText": "现在可以关闭此标签页，返回 {{app}}。",
+      "errorTitle": "登录失败",
+      "errorText": "请返回 {{app}} 重试。"
+    }
+  },
+  "postSignIn": {
+    "connectFirst": "请先连接，再登录。",
+    "browser": "请在浏览器中完成登录…",
+    "checking": "正在检查登录状态…",
+    "signedIn": "已登录。伙伴可以使用此连接器了。",
+    "required": "需要登录，伙伴才能使用此连接器。",
+    "reauth": "重新认证"
+  },
+  "test": {
+    "ok_other": "连接正常，{{count}} 个工具：{{list}}"
+  },
+  "actions": {
+    "test": "测试",
+    "disconnect": "断开",
+    "signIn": "登录",
+    "connect": "连接"
+  },
+  "deleteModal": {
+    "title": "删除连接器",
+    "body": "确定删除连接器 <b>{{name}}</b>？你的伙伴将无法再使用它提供的工具。",
+    "inUse": "连接器 <b>{{name}}</b> 在其他档案中已启用：{{profiles}}。要删除它，请先在这些档案中停用。"
+  },
+  "presets": {
+    "playwright": {
+      "description": "网页浏览器操控：打开页面、点击、输入和阅读内容。"
+    },
+    "uvi-motions": {
+      "description": "内置形象动作包：挥手、姿势、跳跃、飞吻等，按需在 3D 形象上播放。Animation credits to pixiv Inc.'s VRoid Project."
+    },
+    "uvi-dances": {
+      "description": "内置形象舞蹈包：多种氛围与风格的舞蹈，按需在 3D 形象上播放。"
+    },
+    "telegram-bot": {
+      "description": "在 Telegram 里对话：发给你的机器人的消息会送到这里，回复会直接回到 Telegram 聊天里。",
+      "watch": {
+        "ownerHint": "Telegram：给你的机器人发送 /setup 即可看到它。",
+        "chatPlaceholder": "聊天 ID（如 -1001234567890）"
+      }
+    },
+    "discord-bot": {
+      "description": "在 Discord 里对话：私信你的机器人，回复会直接回到聊天里；把机器人加进受信任的频道，就能和朋友一起聊。",
+      "watch": {
+        "ownerHint": "Discord：开启开发者模式（设置 → 高级设置），然后右键点击自己的名字 → 复制用户 ID。",
+        "chatPlaceholder": "频道 ID（右键点击频道 → 复制频道 ID）"
+      }
+    },
+    "gmail": {
+      "description": "阅读、搜索、发送和整理你的 Gmail：邮件、草稿、会话和标签。需要 Google Cloud OAuth（Desktop app 类型）的 Client ID 和 Client Secret，并已启用 Gmail API。"
+    },
+    "google-calendar": {
+      "description": "查看和管理你的 Google Calendar：列出、搜索、创建和更新日程，查询空闲/忙碌状态。需要 Google Cloud OAuth（Desktop app 类型）的 Client ID 和 Client Secret，并已启用 Google Calendar API。"
+    },
+    "notion": {
+      "description": "搜索和管理你的 Notion 页面、数据库和评论。"
+    },
+    "todoist": {
+      "description": "管理你的 Todoist 任务和项目：添加、完成、改期和搜索任务，以及评论和标签。"
+    },
+    "spotify": {
+      "description": "控制你的 Spotify 播放器：播放、暂停、切歌、队列、设备、搜索、歌单和曲库。需要 Spotify 的 Client ID（developer.spotify.com）。添加 Redirect URI http://127.0.0.1:8888/callback。控制播放需要 Spotify Premium。"
+    },
+    "twitch": {
+      "description": "访问 Twitch 直播聊天：读取最近的聊天消息、发送回复，并对聊天里的动静作出反应。需要带 chat:read + chat:edit 权限的 Twitch 用户访问令牌（例如从 twitchtokengenerator.com 获取），以及要加入的频道。",
+      "watch": {
+        "ownerHint": "Twitch：你的频道登录名，全小写（就是 twitch.tv/<login> 里的那个名字）。",
+        "chatPlaceholder": "频道登录名（小写，不带 #）",
+        "trustedNote": "受信任的聊天是其他 Twitch 频道；机器人需要先加入它们（通过 TWITCH_CHANNEL 环境变量或 joinChannel 工具）。"
+      }
+    }
+  }
+}

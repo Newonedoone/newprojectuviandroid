@@ -1,0 +1,37 @@
+{
+  "title": "Histórico",
+  "newChat": "Novo chat",
+  "empty": "Nenhuma conversa ainda. Comece um novo chat ou fale com o avatar em Início.",
+  "menu": {
+    "rename": "Renomear",
+    "runCompanion": "Iniciar companheiro"
+  },
+  "renameModal": {
+    "title": "Renomear chat",
+    "placeholder": "Título do chat"
+  },
+  "interaction": {
+    "carry": "Você está carregando o avatar",
+    "leftHand": "Você está puxando a mão esquerda do avatar",
+    "rightHand": "Você está puxando a mão direita do avatar",
+    "leftFoot": "Você está puxando o pé esquerdo do avatar",
+    "rightFoot": "Você está puxando o pé direito do avatar"
+  },
+  "chat": {
+    "back": "Voltar",
+    "voiceOffTooltip": "Voz desligada — toque para ativar",
+    "voiceOnTooltip": "Voz ligada — toque para silenciar",
+    "enableVoice": "Ativar voz",
+    "muteVoice": "Silenciar voz",
+    "empty": "Nenhuma mensagem ainda. Diga alguma coisa aí embaixo.",
+    "summarized": "Mensagens anteriores resumidas",
+    "summarizedCount_one": "{{count}} mensagem anterior resumida",
+    "summarizedCount_other": "{{count}} mensagens anteriores resumidas",
+    "placeholder": "Escreva uma mensagem…"
+  },
+  "chatWindow": {
+    "windowTitle": "UVI — Chat",
+    "newSession": "Nova sessão",
+    "waitReply": "Espere a resposta atual terminar"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "loadingAvatar": "正在加载形象…",
+  "loadingAvatarAria": "正在加载形象",
+  "loadError": "模型加载失败",
+  "companion": {
+    "starting": "正在启动伙伴模式…",
+    "running": "伙伴模式运行中",
+    "runningHint": "形象现在住在桌面上方的独立窗口里。按“停止伙伴模式”可以把它带回来。"
+  },
+  "session": {
+    "new": "新对话",
+    "waitReply": "请等当前回复结束"
+  },
+  "edit": {
+    "start": "编辑位置与缩放（拖动旋转，右键或 Shift+拖动上下移动，滚轮缩放）",
+    "startAria": "编辑位置",
+    "save": "保存位置与缩放",
+    "saveAria": "保存位置",
+    "exit": "退出且不保存",
+    "reset": "恢复默认位置",
+    "resetAria": "重置位置",
+    "help": "编辑操作说明",
+    "helpAria": "编辑操作说明",
+    "helpModal": {
+      "title": "编辑形象位置",
+      "intro": "调整形象在画面中的样子：旋转它、上下移动、拉近或推远。编辑期间对话会暂停。",
+      "rotateLabel": "旋转",
+      "rotateBody": "按住鼠标左键拖动：左右移动转动形象，上下移动则让它倾斜。",
+      "moveLabel": "上下移动",
+      "moveBody": "用鼠标右键拖动，或按住 Shift 用左键拖动，形象会跟着光标走。",
+      "zoomLabel": "缩放",
+      "zoomBody": "滚动鼠标滚轮（或触控板），把形象拉近或推远。",
+      "saveLabel": "保存",
+      "saveBody": "右上角的软盘按钮会保存当前位置并退出编辑模式。",
+      "resetLabel": "重置",
+      "resetBody": "把形象恢复到默认取景。你仍留在编辑模式，可以继续调整。",
+      "exitLabel": "退出且不保存",
+      "exitBody": "左上角的箭头会退出编辑模式，并撤销所有未保存的更改。"
+    }
+  },
+  "controlBar": {
+    "status": {
+      "standby": "待机",
+      "ready": "就绪",
+      "noProvider": "未配置",
+      "llmDisabled": "已关闭",
+      "transcribing": "转写中…",
+      "thinking": "思考中…",
+      "speaking": "说话中…",
+      "micError": "麦克风错误",
+      "editing": "编辑中…"
+    },
+    "setupHint": "点按打开设置向导",
+    "disabledHint": "点按重新打开",
+    "stop": "停止",
+    "micOff": "关闭麦克风",
+    "micOn": "开启麦克风",
+    "micAria": "麦克风",
+    "pttTooltip": "按住说话模式（PTT），点按切换到常开模式",
+    "alwaysTooltip": "常开模式，点按切换到按住说话（PTT）",
+    "ptt": "PTT",
+    "always": "常开",
+    "hold": "按住（空格）",
+    "send": "发送"
+  },
+  "mute": {
+    "voiceOffTooltip": "语音已关闭，点按开启",
+    "voiceOnTooltip": "语音已开启，点按静音",
+    "enableVoice": "开启语音",
+    "muteVoice": "静音"
+  }
+}

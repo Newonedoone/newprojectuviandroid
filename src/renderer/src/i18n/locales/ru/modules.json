@@ -1,0 +1,201 @@
+{
+  "title": "Модули",
+  "subtitle": "Настрой ИИ-провайдеров, отвечающих за слух, разум, голос и доступ к интернету.",
+  "setupAssistant": "Мастер настройки",
+  "notConfigured": "Не настроено",
+  "moduleSwitchAria": "Переключить модуль «{{module}}»",
+  "meta": {
+    "stt": {
+      "title": "Распознавание речи",
+      "tech": "Речь в текст (STT)",
+      "description": "Превращает твой голос в текст. Так сказанное вслух становится репликой в разговоре."
+    },
+    "llm": {
+      "title": "Языковая модель",
+      "tech": "Языковая модель (LLM)",
+      "description": "Думает и решает, как ответить — обязательный модуль."
+    },
+    "tts": {
+      "title": "Синтез речи",
+      "tech": "Текст в речь (TTS)",
+      "description": "Проговаривает ответ вслух — этим голосом говорит аватар."
+    }
+  },
+  "searchMeta": {
+    "title": "Веб-поиск",
+    "tech": "Поисковый движок",
+    "description": "Ищет в интернете и читает страницы, чтобы ответы были свежими и актуальными."
+  },
+  "detail": {
+    "back": "Назад",
+    "backToModules": "К модулям",
+    "unknown": "Неизвестный модуль.",
+    "providerType": "Провайдер",
+    "freeTier": "{{name}} (бесплатные лимиты)",
+    "noActive": "Нет активного провайдера — модуль не работает, пока не выберешь провайдера кнопкой «Использовать».",
+    "empty": "Провайдеров пока нет. Выбери провайдера выше и нажми «Добавить».",
+    "addTitle": "Добавить провайдера {{kind}}",
+    "editTitle": "Изменить провайдера {{kind}}",
+    "deleteTitle": "Удалить провайдера",
+    "deleteConfirm": "Удалить провайдера «{{name}}»? Это нельзя отменить."
+  },
+  "card": {
+    "inUse": "Используется",
+    "useThis": "Использовать",
+    "delete": "Удалить",
+    "deleteAria": "Удалить провайдера",
+    "toolsBadge": "Инструменты",
+    "toolsTooltip": "Поддерживает инструменты (function calling)",
+    "visionBadge": "Зрение",
+    "visionTooltip": "Поддерживает зрение (мультимодальность)",
+    "detailVoice": "голос: {{voice}}",
+    "detailLang": "язык: {{lang}}"
+  },
+  "search": {
+    "subtitle": "Ищет в интернете и читает страницы",
+    "noActive": "Провайдер не выбран — веб-поиск не работает, пока не выберешь провайдера кнопкой «Использовать».",
+    "empty": "Провайдеров пока нет. Выбери провайдера выше, нажми «Добавить», затем «Использовать», чтобы включить веб-поиск."
+  },
+  "form": {
+    "name": "Название",
+    "apiKey": "API-ключ",
+    "model": "Модель",
+    "voiceModel": "Голосовая модель",
+    "baseUrl": "Base URL",
+    "instanceUrl": "URL инстанса",
+    "plan": "Тариф",
+    "namePlaceholder": "Мой {{brand}}",
+    "namePlaceholderGeneric": "Мой провайдер",
+    "namePlaceholderLocal": "Мой локальный сервер",
+    "namePlaceholderLocalOllama": "Моя локальная Ollama",
+    "suggested": "Рекомендуемые",
+    "allModels": "Все модели",
+    "allVoices": "Все голоса",
+    "formats": {
+      "pcm": "PCM (сырой поток, ниже задержка)",
+      "mp3": "MP3 (сжатый)",
+      "wav": "WAV",
+      "wavGroq": "WAV (единственный формат, который отдаёт Groq)"
+    },
+    "extras": {
+      "languageLabel": "Язык",
+      "languageHint": "Необязательно. Оставь пустым для автоопределения (напр. en, fr).",
+      "languagePlaceholder": "автоопределение",
+      "voiceLabel": "Голос",
+      "voicePlaceholder": "ID или имя голоса",
+      "formatLabel": "Формат",
+      "formatHint": "Аудиоформат, который декодируется при воспроизведении.",
+      "toolsLabel": "Поддерживает инструменты (function calling)",
+      "toolsHint": "Включает агентный цикл (инструменты / действия) для этой модели. Выключи для моделей без function calling. Ответы будут простым текстом.",
+      "visionLabel": "Поддерживает зрение (мультимодальность)",
+      "visionHint": "Включает зрение экрана и распознавание картинок для этой модели. Выключи для моделей, которые не принимают изображения."
+    },
+    "hints": {
+      "local": {
+        "baseUrl": {
+          "stt": "OpenAI-совместимый сервер с /audio/transcriptions — напр. speaches (faster-whisper), whisper.cpp server, LocalAI.",
+          "llm": "OpenAI-совместимый сервер с /chat/completions — напр. llama.cpp server, vLLM, LocalAI.",
+          "tts": "OpenAI-совместимый сервер с /audio/speech — напр. Kokoro-FastAPI, openedai-speech, LocalAI."
+        },
+        "apiKey": "Необязательно — только если твой локальный сервер его требует."
+      },
+      "elevenlabs": {
+        "modelStt": "model_id ElevenLabs для распознавания (семейство scribe).",
+        "modelTts": "model_id ElevenLabs для синтеза речи (семейство eleven).",
+        "voice": "Голоса из твоей библиотеки ElevenLabs (нужен API-ключ)."
+      },
+      "groq": {
+        "apiKey": "Получи на console.groq.com/keys (есть бесплатный план)."
+      },
+      "ollamaCloud": {
+        "apiKey": "Получи на ollama.com/settings/keys. Локальная установка не нужна.",
+        "model": "ID модели из облачного каталога (без суффикса -cloud)."
+      },
+      "opencode": {
+        "apiKey": "Войди на opencode.ai/auth и возьми ключ из консоли."
+      },
+      "ollamaLmstudio": {
+        "baseUrl": "Ollama: {{ollama}} · LM Studio: {{lmstudio}}",
+        "model": "Модели, установленные на локальном сервере."
+      },
+      "mistral": {
+        "apiKey": "console.mistral.ai/api-keys — сначала активируй тариф в Billing (подойдёт бесплатный Experiment).",
+        "modelStt": "Модель распознавания Voxtral (семейство voxtral).",
+        "modelLlm": "Чат-модель (алиасы mistral-*-latest всегда актуальны)."
+      },
+      "deepseek": {
+        "apiKey": "platform.deepseek.com/api_keys — сначала пополни баланс (бесплатного тарифа нет)."
+      },
+      "zai": {
+        "apiKey": "z.ai/manage-apikey/apikey-list (международный аккаунт z.ai, не bigmodel.cn). Flash-модели бесплатны."
+      },
+      "cerebras": {
+        "apiKey": "Получи на cloud.cerebras.ai.",
+        "model": "Каталог маленький и часто меняется, поэтому верь живому списку, а не памяти."
+      },
+      "nvidia": {
+        "apiKey": "build.nvidia.com — бесплатные кредиты на инференс при регистрации, без карты. Бесплатный тариф может быть медленным (очередь).",
+        "model": "ID с префиксом вендора (meta/…, nvidia/…)."
+      },
+      "together": {
+        "apiKey": "Консоль together.ai → API keys.",
+        "modelStt": "Модель распознавания (семейства whisper / parakeet).",
+        "modelLlm": "ID в стиле HF, регистр важен."
+      },
+      "fireworks": {
+        "apiKey": "Консоль fireworks.ai → API keys.",
+        "model": "Полные ID с префиксом accounts/fireworks/models/."
+      },
+      "moonshot": {
+        "apiKey": "platform.moonshot.ai (международный аккаунт, не платформа .cn)."
+      },
+      "minimax": {
+        "apiKey": "Консоль minimax.io (международная платформа).",
+        "model": "ID с учётом регистра (MiniMax-M3)."
+      },
+      "deepgram": {
+        "apiKey": "console.deepgram.com → API Keys.",
+        "modelStt": "Модель Deepgram (семейство nova; рекомендуем nova-3).",
+        "modelTts": "Голосовая модель Aura — модель и есть голос (aura-2-*).",
+        "language": "Необязательно. Пусто = дефолт модели (en), НЕ автоопределение; multi = смешение языков (nova-3)."
+      },
+      "xai": {
+        "apiKey": "console.x.ai → API Keys.",
+        "model": "Все модели каталога мультимодальные (зрение) и с инструментами.",
+        "voice": "voice_id xAI (все голоса мультиязычные)."
+      },
+      "openai": {
+        "apiKey": "platform.openai.com → API keys.",
+        "modelStt": "Модель распознавания (gpt-4o-*-transcribe, whisper-1).",
+        "modelTts": "Модель синтеза (gpt-4o-mini-tts, tts-1).",
+        "modelLlm": "Чат-модель."
+      },
+      "gemini": {
+        "apiKey": "aistudio.google.com → Get API key.",
+        "model": "Flash-модели быстрые, мультимодальные и поддерживают инструменты.",
+        "voice": "Имя голоса Gemini (все голоса мультиязычные)."
+      },
+      "alibaba": {
+        "apiKey": "Alibaba Cloud Model Studio или qwencloud.com — подходят ключи из обоих кабинетов.",
+        "modelLlm": "qwen-flash — самая быстрая; qwen3.7-plus и qwen3.7-max — умнее.",
+        "modelStt": "qwen3-asr-flash — мультиязычная, язык определяет сама.",
+        "modelTts": "qwen3-tts-flash — мультиязычный стриминговый синтез."
+      },
+      "fishaudio": {
+        "apiKey": "fish.audio/app/api-keys — модель s2.1-pro-free бесплатна.",
+        "modelTts": "s2.1-pro-free — бесплатная (та же модель, что s2.1-pro); s2-pro и s1 — прошлые поколения.",
+        "voice": "Голос из маркетплейса fish.audio: «Рекомендуемые» — твои голоса, «Все голоса» — популярные публичные (нужен API-ключ)."
+      }
+    },
+    "searchHints": {
+      "brave": "Получи API-ключ на api-dashboard.search.brave.com",
+      "tavily": "Получи API-ключ на app.tavily.com",
+      "firecrawl": "Получи API-ключ на firecrawl.dev",
+      "searxng": "URL твоего инстанса SearXNG — в его настройках должен быть включён JSON-вывод",
+      "ollama": "ollama.com/settings/keys — тот же ключ, что у Ollama Cloud (LLM)",
+      "minimax": "API-ключ платформы minimax.io — тот же, что у MiniMax (LLM)",
+      "xai": "console.x.ai — тот же ключ, что у xAI (LLM / STT / TTS)"
+    },
+    "xaiSearchModel": "Модель Grok, которая ведёт поисковый цикл. Оплата за токены + $0.005 за поисковый вызов."
+  }
+}

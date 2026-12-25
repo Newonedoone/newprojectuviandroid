@@ -1,0 +1,185 @@
+{
+  "title": "设置",
+  "tabs": {
+    "security": "安全",
+    "voice": "语音",
+    "appearance": "外观",
+    "privacy": "隐私",
+    "tools": "工具",
+    "api": "API"
+  },
+  "language": {
+    "ariaLabel": "界面语言"
+  },
+  "security": {
+    "permissionsTitle": "权限",
+    "approvalPolicyLabel": "审批策略",
+    "policy": {
+      "ask": "每次询问",
+      "balanced": "均衡",
+      "autonomous": "自主"
+    },
+    "policyHint": "决定伙伴在执行操作（工具）前何时需要确认。<b>每次询问</b>：每个操作都要确认。<b>均衡</b>：安全的操作自动执行，敏感或危险的操作需要确认。<b>自主</b>：一切直接执行，不再请求确认。",
+    "allowlistTitle": "始终允许的工具",
+    "allowlistEmpty": "还没有始终允许的工具。当伙伴请求执行某个操作时，在确认对话框里选择<b>始终允许</b>，该工具就会出现在这里，之后无论上面的审批策略如何，都会直接执行。",
+    "toolColumn": "工具",
+    "removeToolTooltip": "从始终允许中移除",
+    "removeToolAria": "把 {{name}} 从始终允许中移除",
+    "fileAccessTitle": "文件访问",
+    "fileAccessHint": "允许伙伴读取的文件夹。文件操作（读取文件、列出文件夹、按名称搜索）只能在这些文件夹内进行，之外的一律禁止。在“均衡”策略下读取仍需确认，除非你选择始终允许。",
+    "folderPlaceholder": "文件夹路径",
+    "chooseFolder": "选择文件夹",
+    "addFolderError": "无法添加该文件夹。",
+    "rootsEmpty": "还没有允许的文件夹，伙伴无法读取任何文件。在上方添加一个文件夹，允许它从那里读取。",
+    "pathColumn": "路径",
+    "removeFolderTooltip": "移除文件夹",
+    "removeFolderAria": "移除 {{path}}"
+  },
+  "voice": {
+    "voiceTitle": "语音",
+    "bargeIn": {
+      "label": "语音打断（常开模式）",
+      "description": "让你在伙伴说话时直接开口打断它，仅在常开监听模式下有效。检测策略偏保守，以免伙伴被自己的声音误打断，所以你可能需要说得清晰一些。不影响“停止”按钮和按住说话（PTT）。",
+      "sensitivityLabel": "打断灵敏度",
+      "low": "低",
+      "medium": "中",
+      "high": "高",
+      "sensitivityHint": "灵敏度越高越容易打断，但可能被背景噪音或伙伴自己的声音误触发。灵敏度低更稳，但需要更清晰、更长的语音才能打断。"
+    },
+    "wakeWord": {
+      "label": "唤醒词（常开模式）",
+      "description": "在常开监听模式下，伙伴只响应以唤醒词开头的话，比如“Uvi，今天天气怎么样？”，其余内容都会静默忽略。先在下方填写唤醒词才能启用。按住说话和桌面伙伴的快捷键不受影响。",
+      "namesLabel": "唤醒词（可多个）",
+      "namesPlaceholder": "如：Uvi、亲爱的",
+      "namesHint": "可以用逗号分隔多个唤醒词，伙伴对其中任何一个都会响应。任何语言都行，匹配也能容忍语音识别的小误差，所以词形变化也能认出来。日常词（比如“亲爱的”）同样可用，但以它们开头的普通对话也会触发伙伴。",
+      "nameRequired": "至少填写一个唤醒词，否则伙伴无从响应。"
+    },
+    "speakers": {
+      "title": "说话人识别",
+      "label": "通过声音识别说话人",
+      "description": "让伙伴通过声音分清是谁在说话：每条语音都会与本地保存的声音比对，并把识别出的名字附在消息上。想让它记住一个新声音，直接开口就行，比如“记住我朋友 Alex 的声音”，然后让 Alex 说几句话。",
+      "modelMissing": "此安装缺少声音识别模型文件，说话人识别无法运行。",
+      "savedTitle": "已保存的声音",
+      "savedEmpty": "还没有保存的声音。声音是在和伙伴对话时添加的：让它记住某个声音，请那个人说几句话，就会出现在这里。",
+      "nameColumn": "名字",
+      "samplesColumn": "样本",
+      "forgetTooltip": "忘记这个声音",
+      "forgetAria": "忘记 {{name}} 的声音"
+    }
+  },
+  "appearance": {
+    "themeTitle": "主题",
+    "light": "浅色",
+    "dark": "深色",
+    "system": "跟随系统",
+    "subtitles": {
+      "title": "字幕",
+      "enable": {
+        "label": "在形象上显示字幕",
+        "description": "回复会以字幕形式显示在形象下方——主页和伙伴窗口中都会显示。只显示最新一条回复，过长的文字会在顶部逐渐消散。"
+      },
+      "fontSize": "字体大小",
+      "fontColor": "字体颜色",
+      "autoHide": {
+        "label": "回复结束后隐藏字幕",
+        "description": "开启后，回复结束时，字幕会在下方设定的延迟后淡出。关闭时，最后一条回复会一直显示到下一条出现。"
+      },
+      "hideDelay": "隐藏延迟（秒）"
+    }
+  },
+  "privacy": {
+    "title": "使用统计",
+    "analytics": {
+      "label": "发送匿名使用统计",
+      "description": "帮助我们了解有多少人在使用应用以及启动的频率。只会发送应用版本、操作系统和界面语言，并关联一个随机标识符。"
+    }
+  },
+  "tools": {
+    "title": "内置工具",
+    "hint": "选择伙伴可以使用哪些内置工具。适用于支持工具（function calling）的模型。",
+    "all": {
+      "label": "使用内置工具",
+      "description": "关闭后，伙伴只使用连接器的工具。下方的选择会保留。"
+    },
+    "columns": {
+      "tool": "工具",
+      "risk": "风险",
+      "description": "作用",
+      "enabled": "启用"
+    },
+    "groups": {
+      "screen": "屏幕",
+      "web": "网络",
+      "files-read": "读取文件",
+      "files-write": "修改文件",
+      "apps": "应用和链接",
+      "memory": "记忆",
+      "time": "时间和计划",
+      "system": "剪贴板和系统",
+      "messengers": "消息应用和 API 中的文件",
+      "other": "其他"
+    },
+    "items": {
+      "take_screenshot": "截取屏幕，查看屏幕上的内容。",
+      "web_search": "在网上搜索最新信息。",
+      "web_fetch": "打开网页并读取其中的文本。",
+      "download_file": "通过链接把文件下载到允许的文件夹。",
+      "read_file": "读取文本文件和文档：PDF、Word、Excel 等。",
+      "list_dir": "列出文件夹中的内容。",
+      "search_files": "按名称查找文件。",
+      "search_in_files": "在文件和文档中查找文本。",
+      "read_image": "查看图片文件。",
+      "write_file": "创建文本文件、覆盖内容或在末尾追加。",
+      "edit_file": "修改文本文件的一部分。",
+      "delete_file": "把文件移到回收站。",
+      "move_file": "移动和重命名文件及文件夹。",
+      "copy_file": "复制文件和文件夹。",
+      "create_folder": "创建文件夹。",
+      "open_url": "在浏览器中打开链接。",
+      "open_path": "用默认应用打开文件和文件夹。",
+      "open_app": "按名称启动应用。",
+      "show_in_folder": "在文件管理器中显示文件或文件夹。",
+      "remember": "把事实保存到长期记忆。",
+      "recall": "在长期记忆中查找。",
+      "update_user": "更新关于你的信息（USER.md）。",
+      "get_time": "查看当前日期和时间。",
+      "set_reminder": "设置一次性提醒。",
+      "schedule_task": "安排稍后执行或定期重复的任务。",
+      "list_scheduled": "查看已安排的提醒和任务。",
+      "wait": "在下一步之前暂停最多 30 秒。",
+      "clipboard_read": "读取剪贴板。",
+      "clipboard_write": "把文本复制到剪贴板。",
+      "system_info": "查看操作系统、内存和可用磁盘空间。",
+      "save_attachment": "保存在消息应用中或通过 API 收到的文件。",
+      "send_file": "把文件发送到消息应用的聊天中，或通过 API 发回。",
+      "compact_conversation": "把长对话压缩成摘要，释放上下文。",
+      "load_skill": "当请求与某个技能匹配时，打开该技能的说明。"
+    }
+  },
+  "api": {
+    "title": "API 访问",
+    "status": {
+      "running": "运行中",
+      "error": "出错",
+      "stopped": "已停止"
+    },
+    "enable": {
+      "label": "启用 API 服务器",
+      "description": "让外部工具和脚本通过 HTTP 与伙伴对话：向下面的端点 POST 一条消息（可附带文件），它会作为普通的一轮对话来处理。"
+    },
+    "startError": "服务器无法启动：{{error}}",
+    "portLabel": "端口",
+    "endpointHint": "端点为 <code>POST http://127.0.0.1:{{port}}/v1/message</code>，发送 JSON {message, voice?} 或带文件附件的 multipart/form-data。",
+    "lan": {
+      "label": "允许局域网访问",
+      "description": "接受局域网内其他设备（手机、自动化中枢、其他电脑）的请求，而不只是这台电脑。"
+    },
+    "lanWarning": "请求使用未加密的明文 HTTP。除非你信任所在网络，否则请保持关闭。",
+    "tokenLabel": "访问令牌",
+    "tokenPlaceholder": "首次启用服务器时自动生成",
+    "copyToken": "复制令牌",
+    "regenerate": "重新生成",
+    "exampleLabel": "请求示例",
+    "copyExample": "复制请求"
+  }
+}

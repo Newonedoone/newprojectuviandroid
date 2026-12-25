@@ -1,0 +1,72 @@
+// Общие стили ChatPage и отдельного окна чата.
+
+// Область сообщений забирает всё свободное место; min-height:0 нужен, чтобы во
+// flex-колонке ScrollArea мог сжиматься и реально скроллиться.
+.messages {
+  flex: 1;
+  min-height: 0;
+}
+
+// Ряд сообщения — прижимаем пузырь к нужному краю.
+.rowUser {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.rowAssistant {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.bubble {
+  max-width: 80%;
+  padding: var(--mantine-spacing-xs) var(--mantine-spacing-sm);
+  border-radius: var(--mantine-radius-md);
+  word-break: break-word;
+  white-space: pre-wrap;
+  // Точечное исключение из глобального user-select: none (main.scss): реплики
+  // чата можно выделять и копировать (Cmd/Ctrl+C — штатные Edit-роли Electron).
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+// Колонка реплики пользователя (бейдж канала + пузырь). Лимит 80% — здесь, а не на
+// пузыре: у колонки нет своей ширины (подстраивается под содержимое), и 80% на пузыре
+// считались бы от неё самой — пузырь выходил на 20% уже текста, и короткое слово
+// рвалось посередине («Hell / o!»). Здесь проценты считаются от ряда, как у агента.
+.userColumn {
+  max-width: 80%;
+}
+
+// Реплика пользователя — акцентный пузырь. Ширину ограничивает .userColumn.
+.bubbleUser {
+  max-width: 100%;
+  background: var(--mantine-color-violet-filled);
+  color: var(--mantine-color-white);
+}
+
+// Ответ агента — нейтральная поверхность (light/dark). pre-wrap не нужен —
+// внутри markdown со своей разметкой. Тёмная ветка — --app-surface-card: пузырь
+// относится к «контентным» поверхностям (как карточки), а блоки кода внутри
+// ответа Mantine красит dark-6 — он ступенью ниже и потому читается.
+.bubbleAssistant {
+  background: light-dark(var(--mantine-color-gray-1), var(--app-surface-card));
+  white-space: normal;
+}
+
+// Анимированные точки во время ожидания ответа.
+.pending {
+  display: flex;
+  align-items: center;
+  gap: var(--mantine-spacing-xs);
+}
+
+// Инпут не растёт за пределы своей строки (autosize ограничен maxRows).
+.input {
+  flex: 0 0 auto;
+}
+
+// Чипы вложений — ряд над полем ввода.
+.attachments {
+  margin-bottom: var(--mantine-spacing-xs);
+}

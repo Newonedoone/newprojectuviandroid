@@ -1,0 +1,185 @@
+{
+  "title": "Einstellungen",
+  "tabs": {
+    "security": "Sicherheit",
+    "voice": "Stimme",
+    "appearance": "Erscheinungsbild",
+    "privacy": "Datenschutz",
+    "tools": "Tools",
+    "api": "API"
+  },
+  "language": {
+    "ariaLabel": "Sprache der Benutzeroberfläche"
+  },
+  "security": {
+    "permissionsTitle": "Berechtigungen",
+    "approvalPolicyLabel": "Bestätigungsrichtlinie",
+    "policy": {
+      "ask": "Immer fragen",
+      "balanced": "Ausgewogen",
+      "autonomous": "Autonom"
+    },
+    "policyHint": "Legt fest, wann der Companion nachfragt, bevor er eine Aktion (ein Tool) ausführt. <b>Immer fragen</b> bestätigt jede Aktion. <b>Ausgewogen</b> führt sichere Aktionen automatisch aus und fragt bei sensiblen oder gefährlichen nach. <b>Autonom</b> führt alles ohne Bestätigungsabfrage aus.",
+    "allowlistTitle": "Immer erlaubte Tools",
+    "allowlistEmpty": "Noch keine Tools sind immer erlaubt. Wenn der Companion um Erlaubnis für eine Aktion bittet, fügt <b>Immer erlauben</b> im Bestätigungsdialog das Tool hier hinzu; es läuft dann ohne Nachfrage, unabhängig von der Richtlinie oben.",
+    "toolColumn": "Tool",
+    "removeToolTooltip": "Aus „Immer erlaubt“ entfernen",
+    "removeToolAria": "{{name}} aus „Immer erlaubt“ entfernen",
+    "fileAccessTitle": "Dateizugriff",
+    "fileAccessHint": "Ordner, aus denen der Companion lesen darf. Dateiaktionen (Datei lesen, Ordner auflisten, Suche nach Namen) funktionieren nur innerhalb dieser Ordner. Alles außerhalb ist tabu. Bei der Richtlinie „Ausgewogen“ fragt das Lesen weiterhin nach Bestätigung, sofern du es nicht dauerhaft erlaubst.",
+    "folderPlaceholder": "Pfad zu einem Ordner",
+    "chooseFolder": "Ordner wählen",
+    "addFolderError": "Der Ordner konnte nicht hinzugefügt werden.",
+    "rootsEmpty": "Noch keine Ordner erlaubt, somit kann der Companion keine Dateien lesen. Füge oben einen Ordner hinzu, um das Lesen daraus zu erlauben.",
+    "pathColumn": "Pfad",
+    "removeFolderTooltip": "Ordner entfernen",
+    "removeFolderAria": "{{path}} entfernen"
+  },
+  "voice": {
+    "voiceTitle": "Stimme",
+    "bargeIn": {
+      "label": "Unterbrechen per Stimme (Dauermodus)",
+      "description": "Erlaubt, den Companion zu unterbrechen, wenn du zu sprechen beginnst, während er redet — nur im dauerhaften Zuhörmodus (IMMER). Die Erkennung ist bewusst konservativ, damit sich der Companion nicht an der eigenen Stimme selbst unterbricht; sprich also deutlich. Die Stopp-Taste und „Drücken zum Sprechen“ sind nicht betroffen.",
+      "sensitivityLabel": "Empfindlichkeit der Unterbrechung",
+      "low": "Niedrig",
+      "medium": "Mittel",
+      "high": "Hoch",
+      "sensitivityHint": "Höhere Empfindlichkeit unterbricht leichter, kann aber bei Hintergrundgeräuschen oder der Stimme des Companions selbst fehlauslösen. Niedrigere ist robuster, braucht zum Unterbrechen aber deutlichere, längere Sprache."
+    },
+    "wakeWord": {
+      "label": "Aktivierungswort (Dauermodus)",
+      "description": "Im dauerhaften Zuhörmodus (IMMER) reagiert der Companion nur auf Sätze, die mit einem Aktivierungswort beginnen (z. B. „Uvi, wie wird das Wetter?“) und ignoriert alles andere stumm. Trage zuerst unten ein Aktivierungswort ein, um das zu aktivieren. „Drücken zum Sprechen“ und das Companion-Tastenkürzel sind nicht betroffen.",
+      "namesLabel": "Aktivierungswort (mehrere möglich)",
+      "namesPlaceholder": "z. B. Uvi, Liebes",
+      "namesHint": "Du kannst mehrere Aktivierungswörter durch Kommas getrennt angeben — der Companion reagiert auf jedes davon. Jede Sprache funktioniert, und der Abgleich verzeiht kleine Fehler der Spracherkennung, sodass auch gebeugte Formen erkannt werden. Alltagswörter (wie „Liebes“) funktionieren auch, aber gewöhnliche Sätze, die damit beginnen, lösen den Companion dann ebenfalls aus.",
+      "nameRequired": "Füge mindestens ein Aktivierungswort hinzu, sonst hat der Companion nichts, worauf er reagieren kann."
+    },
+    "speakers": {
+      "title": "Sprechererkennung",
+      "label": "Sprecher an der Stimme erkennen",
+      "description": "Lässt den Companion an der Stimme erkennen, wer gerade spricht: Jede Sprachnachricht wird mit lokal gespeicherten Stimmen abgeglichen, und der erkannte Name wird der Nachricht angehängt. Um ihm eine neue Stimme beizubringen, bitte ihn einfach darum (z. B. „merk dir die Stimme meines Freundes Alex“) und lass Alex ein paar Worte sagen.",
+      "modelMissing": "In dieser Installation fehlt die Modelldatei für die Stimmerkennung, deshalb kann die Sprechererkennung nicht laufen.",
+      "savedTitle": "Gespeicherte Stimmen",
+      "savedEmpty": "Noch keine Stimmen gespeichert. Stimmen kommen im Gespräch mit dem Companion dazu: Bitte ihn, sich eine Stimme zu merken, lass die Person ein paar Worte sagen, und sie erscheint hier.",
+      "nameColumn": "Name",
+      "samplesColumn": "Proben",
+      "forgetTooltip": "Diese Stimme vergessen",
+      "forgetAria": "Die Stimme von {{name}} vergessen"
+    }
+  },
+  "appearance": {
+    "themeTitle": "Design",
+    "light": "Hell",
+    "dark": "Dunkel",
+    "system": "System",
+    "subtitles": {
+      "title": "Untertitel",
+      "enable": {
+        "label": "Untertitel über dem Avatar anzeigen",
+        "description": "Antworten erscheinen als Untertitel am unteren Rand der Avatar-Ansicht, auf der Startseite und im Companion-Fenster. Angezeigt wird nur die letzte Antwort; langer Text löst sich oben auf."
+      },
+      "fontSize": "Schriftgröße",
+      "fontColor": "Schriftfarbe",
+      "autoHide": {
+        "label": "Untertitel nach der Antwort ausblenden",
+        "description": "Wenn aktiviert, blenden die Untertitel nach der unten eingestellten Verzögerung aus, sobald eine Antwort fertig ist. Wenn deaktiviert, bleibt die letzte Antwort bis zur nächsten stehen."
+      },
+      "hideDelay": "Ausblendeverzögerung (Sekunden)"
+    }
+  },
+  "privacy": {
+    "title": "Nutzungsstatistik",
+    "analytics": {
+      "label": "Anonyme Nutzungsstatistik senden",
+      "description": "Hilft uns zu sehen, wie viele Menschen die App nutzen und wie oft sie gestartet wird. Gesendet werden nur App-Version, Betriebssystem und Oberflächensprache, verknüpft mit einer zufälligen Kennung."
+    }
+  },
+  "tools": {
+    "title": "Integrierte Tools",
+    "hint": "Wähle, welche integrierten Tools der Companion nutzen darf. Funktioniert mit Modellen, die Tools unterstützen (Function Calling).",
+    "all": {
+      "label": "Integrierte Tools verwenden",
+      "description": "Ausgeschaltet nutzt der Companion nur Tools aus Konnektoren. Deine Auswahl unten bleibt erhalten."
+    },
+    "columns": {
+      "tool": "Tool",
+      "risk": "Risiko",
+      "description": "Was es tut",
+      "enabled": "Aktiv"
+    },
+    "groups": {
+      "screen": "Bildschirm",
+      "web": "Web",
+      "files-read": "Dateien lesen",
+      "files-write": "Dateien ändern",
+      "apps": "Apps und Links",
+      "memory": "Gedächtnis",
+      "time": "Zeit und Planung",
+      "system": "Zwischenablage und System",
+      "messengers": "Dateien in Messengern und über die API",
+      "other": "Sonstiges"
+    },
+    "items": {
+      "take_screenshot": "Macht einen Screenshot, um zu sehen, was auf dem Bildschirm ist.",
+      "web_search": "Sucht im Web nach aktuellen Informationen.",
+      "web_fetch": "Öffnet eine Webseite und liest ihren Text.",
+      "download_file": "Lädt eine Datei über einen Link in einen erlaubten Ordner herunter.",
+      "read_file": "Liest Textdateien und Dokumente: PDF, Word, Excel und mehr.",
+      "list_dir": "Zeigt den Inhalt eines Ordners.",
+      "search_files": "Findet Dateien nach Namen.",
+      "search_in_files": "Findet Text in Dateien und Dokumenten.",
+      "read_image": "Sieht sich Bilddateien an.",
+      "write_file": "Erstellt Textdateien, überschreibt sie oder hängt Text an.",
+      "edit_file": "Ändert einen Teil einer Textdatei.",
+      "delete_file": "Verschiebt Dateien in den Papierkorb.",
+      "move_file": "Verschiebt und benennt Dateien und Ordner um.",
+      "copy_file": "Kopiert Dateien und Ordner.",
+      "create_folder": "Erstellt Ordner.",
+      "open_url": "Öffnet Links im Browser.",
+      "open_path": "Öffnet Dateien und Ordner in der Standard-App.",
+      "open_app": "Startet Apps nach Namen.",
+      "show_in_folder": "Zeigt eine Datei oder einen Ordner im Dateimanager.",
+      "remember": "Speichert Fakten im Langzeitgedächtnis.",
+      "recall": "Sucht im Langzeitgedächtnis.",
+      "update_user": "Aktualisiert die Informationen über dich (USER.md).",
+      "get_time": "Ruft das aktuelle Datum und die Uhrzeit ab.",
+      "set_reminder": "Stellt einmalige Erinnerungen.",
+      "schedule_task": "Plant Aufgaben für später oder wiederkehrend.",
+      "list_scheduled": "Zeigt geplante Erinnerungen und Aufgaben an.",
+      "wait": "Pausiert bis zu 30 Sekunden vor dem nächsten Schritt.",
+      "clipboard_read": "Liest die Zwischenablage.",
+      "clipboard_write": "Kopiert Text in die Zwischenablage.",
+      "system_info": "Ruft Betriebssystem, Arbeitsspeicher und freien Speicherplatz ab.",
+      "save_attachment": "Speichert Dateien, die in Messengern oder über die API empfangen wurden.",
+      "send_file": "Sendet Dateien in Messenger-Chats oder über die API zurück.",
+      "compact_conversation": "Fasst ein langes Gespräch zusammen, um Kontext freizugeben.",
+      "load_skill": "Öffnet die Anleitung einer Fähigkeit, wenn eine Anfrage dazu passt."
+    }
+  },
+  "api": {
+    "title": "API-Zugriff",
+    "status": {
+      "running": "Läuft",
+      "error": "Fehler",
+      "stopped": "Gestoppt"
+    },
+    "enable": {
+      "label": "API-Server aktivieren",
+      "description": "Lässt externe Tools und Skripte per HTTP mit dem Companion sprechen: Schick eine Nachricht (optional mit Dateien) per POST an den Endpunkt unten. Sie wird wie ein normaler Gesprächszug behandelt."
+    },
+    "startError": "Der Server konnte nicht starten: {{error}}",
+    "portLabel": "Port",
+    "endpointHint": "Der Endpunkt ist <code>POST http://127.0.0.1:{{port}}/v1/message</code>: Sende JSON {message, voice?} oder multipart/form-data mit Dateianhängen.",
+    "lan": {
+      "label": "Zugriff aus dem LAN erlauben",
+      "description": "Nimmt Anfragen von anderen Geräten in deinem lokalen Netzwerk an (Handys, Automatisierungs-Hubs, andere Rechner), nicht nur von diesem Computer."
+    },
+    "lanWarning": "Anfragen laufen über unverschlüsseltes HTTP. Lass das aus, wenn du dem Netzwerk nicht vertraust.",
+    "tokenLabel": "Zugriffstoken",
+    "tokenPlaceholder": "Wird beim ersten Aktivieren des Servers erzeugt",
+    "copyToken": "Token kopieren",
+    "regenerate": "Neu erzeugen",
+    "exampleLabel": "Beispielanfrage",
+    "copyExample": "Anfrage kopieren"
+  }
+}

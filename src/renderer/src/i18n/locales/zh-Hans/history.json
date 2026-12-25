@@ -1,0 +1,36 @@
+{
+  "title": "历史",
+  "newChat": "新对话",
+  "empty": "还没有对话。开始一个新对话，或到主页和形象聊聊。",
+  "menu": {
+    "rename": "重命名",
+    "runCompanion": "启动伙伴模式"
+  },
+  "renameModal": {
+    "title": "重命名对话",
+    "placeholder": "对话标题"
+  },
+  "interaction": {
+    "carry": "你正在移动虚拟形象",
+    "leftHand": "你正在拉虚拟形象的左手",
+    "rightHand": "你正在拉虚拟形象的右手",
+    "leftFoot": "你正在拉虚拟形象的左脚",
+    "rightFoot": "你正在拉虚拟形象的右脚"
+  },
+  "chat": {
+    "back": "返回",
+    "voiceOffTooltip": "语音已关闭，点按开启",
+    "voiceOnTooltip": "语音已开启，点按静音",
+    "enableVoice": "开启语音",
+    "muteVoice": "静音",
+    "empty": "还没有消息。在下方说点什么吧。",
+    "summarized": "较早的消息已总结",
+    "summarizedCount_other": "{{count}} 条较早的消息已总结",
+    "placeholder": "输入消息…"
+  },
+  "chatWindow": {
+    "windowTitle": "UVI — 聊天",
+    "newSession": "新对话",
+    "waitReply": "请等当前回复结束"
+  }
+}

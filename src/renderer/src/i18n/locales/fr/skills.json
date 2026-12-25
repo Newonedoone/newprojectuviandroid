@@ -1,0 +1,55 @@
+{
+  "title": "Compétences",
+  "tabs": {
+    "added": "Ajoutées",
+    "explore": "Catalogue"
+  },
+  "added": {
+    "create": "Créer une compétence",
+    "upload": "Importer une compétence",
+    "empty": "Pas encore de compétence. Crée la tienne, importes-en une ou télécharge depuis l'onglet « Catalogue ».",
+    "deleteTitle": "Supprimer la compétence",
+    "deleteConfirm": "Supprimer <b>{{name}}</b> ? Le dossier de la compétence et tous ses fichiers seront supprimés, et c'est irréversible.",
+    "deleteInUse": "La compétence <b>{{name}}</b> est activée dans d'autres profils : {{profiles}}. Désactive-la dans ces profils pour la supprimer."
+  },
+  "card": {
+    "scriptsBadge": "Contient des scripts",
+    "scriptsTooltip": "Les scripts fournis sont conservés mais jamais exécutés",
+    "enable": "Activer",
+    "disable": "Désactiver",
+    "toggleAria": "Activer ou désactiver la compétence",
+    "edit": "Modifier la compétence",
+    "delete": "Supprimer la compétence"
+  },
+  "explore": {
+    "empty": "Aucune compétence disponible dans le catalogue pour le moment.",
+    "download": "Télécharger",
+    "downloaded": "Téléchargée"
+  },
+  "upload": {
+    "nameLabel": "Nom",
+    "nameDescription": "Facultatif — remplace le nom affiché de la compétence. Obligatoire si le fichier n'a pas de frontmatter.",
+    "namePlaceholder": "Ma compétence",
+    "descriptionLabel": "Description",
+    "descriptionDescription": "Facultatif — remplace la description du SKILL.md.",
+    "descriptionPlaceholder": "Ce que fait la compétence et quand l'utiliser",
+    "rejectError": "Fichier refusé. Seuls une archive .zip ou un SKILL.md jusqu'à 30 Mo sont acceptés.",
+    "dropTitle": "Glisse une compétence ici ou clique pour la choisir",
+    "dropHint": "Un .zip du dossier de la compétence (format Agent Skills) ou un SKILL.md seul. Les scripts fournis sont conservés mais jamais exécutés."
+  },
+  "editor": {
+    "createTitle": "Créer une compétence",
+    "editTitle": "Modifier la compétence",
+    "back": "Retour",
+    "nameLabel": "Nom",
+    "namePlaceholder": "Ma compétence",
+    "nameHintEdit": "Nom affiché sur la carte ; l'identifiant de la compétence « {{id}} » ne change pas.",
+    "nameHintCreate": "Un identifiant de compétence (nom du dossier) sera généré à partir de ce nom.",
+    "descriptionLabel": "Description",
+    "descriptionPlaceholder": "Ce que fait la compétence et quand l'utiliser. C'est ce texte qui guide son choix.",
+    "bodyLabel": "Instructions (SKILL.md)",
+    "preview": "Aperçu",
+    "edit": "Modifier",
+    "sourceAria": "Source Markdown"
+  }
+}

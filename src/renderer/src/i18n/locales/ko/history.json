@@ -1,0 +1,36 @@
+{
+  "title": "기록",
+  "newChat": "새 채팅",
+  "empty": "아직 대화가 없어요. 새 채팅을 시작하거나 홈에서 아바타에게 말을 걸어 보세요.",
+  "menu": {
+    "rename": "이름 변경",
+    "runCompanion": "컴패니언 실행"
+  },
+  "renameModal": {
+    "title": "채팅 이름 변경",
+    "placeholder": "채팅 제목"
+  },
+  "interaction": {
+    "carry": "아바타를 옮기고 있어요",
+    "leftHand": "아바타의 왼손을 당기고 있어요",
+    "rightHand": "아바타의 오른손을 당기고 있어요",
+    "leftFoot": "아바타의 왼발을 당기고 있어요",
+    "rightFoot": "아바타의 오른발을 당기고 있어요"
+  },
+  "chat": {
+    "back": "뒤로",
+    "voiceOffTooltip": "음성 꺼짐 — 누르면 켜져요",
+    "voiceOnTooltip": "음성 켜짐 — 누르면 꺼져요",
+    "enableVoice": "음성 켜기",
+    "muteVoice": "음성 끄기",
+    "empty": "아직 메시지가 없어요. 아래에 무엇이든 적어 보세요.",
+    "summarized": "이전 메시지가 요약되었어요",
+    "summarizedCount_other": "이전 메시지 {{count}}개가 요약되었어요",
+    "placeholder": "메시지를 입력하세요…"
+  },
+  "chatWindow": {
+    "windowTitle": "UVI — 채팅",
+    "newSession": "새 세션",
+    "waitReply": "현재 답변이 끝날 때까지 기다려 주세요"
+  }
+}

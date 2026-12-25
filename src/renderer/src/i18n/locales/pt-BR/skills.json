@@ -1,0 +1,55 @@
+{
+  "title": "Habilidades",
+  "tabs": {
+    "added": "Adicionadas",
+    "explore": "Catálogo"
+  },
+  "added": {
+    "create": "Criar habilidade",
+    "upload": "Enviar habilidade",
+    "empty": "Nenhuma habilidade por enquanto. Crie a sua, envie uma pronta ou baixe na aba Catálogo.",
+    "deleteTitle": "Excluir habilidade",
+    "deleteConfirm": "Excluir <b>{{name}}</b>? A pasta da habilidade some com todos os arquivos e não dá para desfazer.",
+    "deleteInUse": "A habilidade <b>{{name}}</b> está ativada em outros perfis: {{profiles}}. Desative-a nesses perfis para excluí-la."
+  },
+  "card": {
+    "scriptsBadge": "Contém scripts",
+    "scriptsTooltip": "Os scripts incluídos ficam armazenados, mas nunca são executados",
+    "enable": "Ativar",
+    "disable": "Desativar",
+    "toggleAria": "Alternar habilidade",
+    "edit": "Editar habilidade",
+    "delete": "Excluir habilidade"
+  },
+  "explore": {
+    "empty": "Nenhuma habilidade disponível no catálogo no momento.",
+    "download": "Baixar",
+    "downloaded": "Baixada"
+  },
+  "upload": {
+    "nameLabel": "Nome",
+    "nameDescription": "Opcional: substitui o nome de exibição da habilidade. Obrigatório se o arquivo não tiver frontmatter.",
+    "namePlaceholder": "Minha habilidade",
+    "descriptionLabel": "Descrição",
+    "descriptionDescription": "Opcional — substitui a descrição do SKILL.md.",
+    "descriptionPlaceholder": "O que a habilidade faz e quando usá-la",
+    "rejectError": "Arquivo rejeitado. Só são aceitos arquivos .zip ou SKILL.md de até 30 MB.",
+    "dropTitle": "Arraste uma habilidade para cá ou clique para escolher",
+    "dropHint": "Um .zip da pasta da habilidade (formato Agent Skills) ou um SKILL.md sozinho. Os scripts incluídos ficam armazenados, mas nunca são executados."
+  },
+  "editor": {
+    "createTitle": "Criar habilidade",
+    "editTitle": "Editar habilidade",
+    "back": "Voltar",
+    "nameLabel": "Nome",
+    "namePlaceholder": "Minha habilidade",
+    "nameHintEdit": "Nome de exibição no cartão; o id da habilidade “{{id}}” não muda.",
+    "nameHintCreate": "Um id de habilidade (nome da pasta) será gerado a partir deste nome.",
+    "descriptionLabel": "Descrição",
+    "descriptionPlaceholder": "O que a habilidade faz e quando usá-la. A habilidade é escolhida por este texto.",
+    "bodyLabel": "Instruções (SKILL.md)",
+    "preview": "Visualizar",
+    "edit": "Editar",
+    "sourceAria": "Código-fonte Markdown"
+  }
+}

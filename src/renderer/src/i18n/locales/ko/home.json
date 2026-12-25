@@ -1,0 +1,72 @@
+{
+  "loadingAvatar": "아바타 불러오는 중…",
+  "loadingAvatarAria": "아바타 불러오는 중",
+  "loadError": "모델을 불러오지 못했어요",
+  "companion": {
+    "starting": "컴패니언 시작 중…",
+    "running": "컴패니언 모드 실행 중",
+    "runningHint": "아바타가 바탕화면 위 별도의 창에서 살아 움직여요. ‘컴패니언 중지’를 누르면 다시 돌아와요."
+  },
+  "session": {
+    "new": "새 세션",
+    "waitReply": "현재 답변이 끝날 때까지 기다려 주세요"
+  },
+  "edit": {
+    "start": "위치와 크기 편집 (드래그 — 회전, 우클릭/Shift+드래그 — 위아래 이동, 휠 — 크기 조절)",
+    "startAria": "위치 편집",
+    "save": "위치와 크기 저장",
+    "saveAria": "위치 저장",
+    "exit": "저장하지 않고 나가기",
+    "reset": "기본 위치로 되돌리기",
+    "resetAria": "위치 초기화",
+    "help": "편집 방법 안내",
+    "helpAria": "편집 방법 안내",
+    "helpModal": {
+      "title": "아바타 위치 편집",
+      "intro": "아바타가 화면에 어떻게 자리 잡을지 조정해요: 돌리고, 위아래로 옮기고, 가까이 당기거나 멀리 보내요. 편집하는 동안 대화는 일시정지돼요.",
+      "rotateLabel": "회전",
+      "rotateBody": "마우스 왼쪽 버튼을 누른 채 드래그하세요: 옆으로 움직이면 아바타가 돌아가고, 위아래로 움직이면 기울어져요.",
+      "moveLabel": "위아래 이동",
+      "moveBody": "마우스 오른쪽 버튼으로 드래그하거나, Shift를 누른 채 왼쪽 버튼으로 드래그하세요. 아바타가 커서를 따라와요.",
+      "zoomLabel": "확대/축소",
+      "zoomBody": "마우스 휠(또는 트랙패드)을 스크롤해서 아바타를 가까이 당기거나 멀리 보내세요.",
+      "saveLabel": "저장",
+      "saveBody": "오른쪽 위의 디스켓 버튼이 현재 위치를 저장하고 편집 모드를 종료해요.",
+      "resetLabel": "초기화",
+      "resetBody": "아바타를 기본 구도로 되돌려요. 편집 모드는 유지되니 계속 조정할 수 있어요.",
+      "exitLabel": "저장하지 않고 나가기",
+      "exitBody": "왼쪽 위의 화살표가 편집 모드를 종료하고 저장하지 않은 변경을 되돌려요."
+    }
+  },
+  "controlBar": {
+    "status": {
+      "standby": "대기",
+      "ready": "준비됨",
+      "noProvider": "설정 안 됨",
+      "llmDisabled": "꺼짐",
+      "transcribing": "받아쓰는 중…",
+      "thinking": "생각 중…",
+      "speaking": "말하는 중…",
+      "micError": "마이크 오류",
+      "editing": "편집 중…"
+    },
+    "setupHint": "누르면 설정 도우미가 열려요",
+    "disabledHint": "누르면 다시 켤 수 있어요",
+    "stop": "중지",
+    "micOff": "마이크 끄기",
+    "micOn": "마이크 켜기",
+    "micAria": "마이크",
+    "pttTooltip": "눌러서 말하기 모드 — 탭하면 상시 모드로 전환돼요",
+    "alwaysTooltip": "상시 모드 — 탭하면 눌러서 말하기로 전환돼요",
+    "ptt": "PTT",
+    "always": "상시",
+    "hold": "길게 누르기 (스페이스)",
+    "send": "보내기"
+  },
+  "mute": {
+    "voiceOffTooltip": "음성 꺼짐 — 누르면 켜져요",
+    "voiceOnTooltip": "음성 켜짐 — 누르면 꺼져요",
+    "enableVoice": "음성 켜기",
+    "muteVoice": "음성 끄기"
+  }
+}

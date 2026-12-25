@@ -1,0 +1,37 @@
+{
+  "title": "Verlauf",
+  "newChat": "Neuer Chat",
+  "empty": "Noch keine Gespräche. Starte einen neuen Chat oder sprich mit dem Avatar auf der Startseite.",
+  "menu": {
+    "rename": "Umbenennen",
+    "runCompanion": "Companion starten"
+  },
+  "renameModal": {
+    "title": "Chat umbenennen",
+    "placeholder": "Chat-Titel"
+  },
+  "interaction": {
+    "carry": "Du trägst den Avatar",
+    "leftHand": "Du ziehst den Avatar an der linken Hand",
+    "rightHand": "Du ziehst den Avatar an der rechten Hand",
+    "leftFoot": "Du ziehst den Avatar am linken Fuß",
+    "rightFoot": "Du ziehst den Avatar am rechten Fuß"
+  },
+  "chat": {
+    "back": "Zurück",
+    "voiceOffTooltip": "Stimme ist aus — tippe zum Einschalten",
+    "voiceOnTooltip": "Stimme ist an — tippe zum Stummschalten",
+    "enableVoice": "Stimme einschalten",
+    "muteVoice": "Stimme stummschalten",
+    "empty": "Noch keine Nachrichten. Schreib unten etwas.",
+    "summarized": "Frühere Nachrichten zusammengefasst",
+    "summarizedCount_one": "{{count}} frühere Nachricht zusammengefasst",
+    "summarizedCount_other": "{{count}} frühere Nachrichten zusammengefasst",
+    "placeholder": "Nachricht schreiben…"
+  },
+  "chatWindow": {
+    "windowTitle": "UVI — Chat",
+    "newSession": "Neue Sitzung",
+    "waitReply": "Warte, bis die aktuelle Antwort fertig ist"
+  }
+}

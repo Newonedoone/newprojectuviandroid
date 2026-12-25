@@ -1,0 +1,186 @@
+{
+  "title": "Conectores",
+  "refreshTooltip": "Verificar as conexões de novo",
+  "refreshAria": "Atualizar conectores",
+  "filter": {
+    "all": "Todos",
+    "connected": "Conectados",
+    "preset": "Predefinidos",
+    "custom": "Adicionados"
+  },
+  "addCustom": "Adicionar conector",
+  "empty": "Nenhum conector por aqui ainda.",
+  "card": {
+    "connected": "Conectado",
+    "connecting": "Conectando…",
+    "error": "Erro",
+    "signIn": "Entrar",
+    "unsupported": "Sem suporte",
+    "disabled": "Desativado",
+    "custom": "Adicionado",
+    "auth": "autenticação: {{auth}}",
+    "toolsCount_one": "{{count}} ferramenta",
+    "toolsCount_other": "{{count}} ferramentas",
+    "enable": "Ativar",
+    "disable": "Desativar",
+    "toggleAria": "Alternar conector",
+    "delete": "Excluir conector"
+  },
+  "errors": {
+    "load": "Não foi possível carregar os conectores: {{error}}",
+    "refresh": "Não foi possível atualizar: {{error}}",
+    "update": "Não foi possível atualizar o conector: {{error}}",
+    "delete": "Não foi possível excluir o conector: {{error}}",
+    "nameRequired": "Informe um nome.",
+    "urlRequired": "Para http/sse é preciso uma URL.",
+    "credsRequired": "Informe o Client ID e o secret.",
+    "tarballRequired": "Escolha um arquivo .tgz do pacote local.",
+    "pkgRequired": "Para stdio é preciso um pacote npm.",
+    "connectionFailed": "Falha na conexão: {{error}}",
+    "signInFailed": "Falha ao entrar: {{error}}",
+    "signInTimeout": "O tempo para entrar esgotou. Tente de novo."
+  },
+  "form": {
+    "name": "Nome",
+    "namePlaceholder": "ex.: Meu servidor MCP",
+    "description": "Descrição",
+    "descriptionPlaceholder": "Opcional",
+    "transport": "Transporte",
+    "transportHttp": "HTTP (Streamable)",
+    "transportSse": "SSE",
+    "transportStdio": "stdio (pacote npm)",
+    "authentication": "Autenticação",
+    "authNone": "Nenhuma",
+    "authApiKey": "Chave de API",
+    "authOauth": "OAuth",
+    "packageSource": "Origem do pacote",
+    "pkgNpm": "Registro npm",
+    "pkgLocal": "Tarball local (.tgz)",
+    "npmPackage": "Pacote npm",
+    "npmPackagePlaceholder": "ex.: @scope/mcp-server",
+    "npmPackageHint": "Instalado sob demanda e executado com o Node embutido no aplicativo.",
+    "localTarball": "Tarball local",
+    "localTarballHint": "Um tarball do pacote gerado com npm pack: o mesmo arquivo que seria publicado no registro. Quando o arquivo muda, o pacote é reinstalado na próxima conexão (desative e reative o conector).",
+    "chooseTgz": "Escolher arquivo .tgz…",
+    "noFile": "Nenhum arquivo selecionado",
+    "packageInfo": "Pacote: {{pkg}}",
+    "serverUrl": "URL do servidor",
+    "presetMeta": "Transporte: {{transport}} · Autenticação: {{auth}}",
+    "arguments": "Argumentos",
+    "argumentsHint": "Separados por espaços ou quebras de linha; valores com espaços vão entre aspas.",
+    "argumentsHintPreset": "Separados por espaços ou quebras de linha; valores com espaços vão entre aspas. Limpe o campo para restaurar o padrão.",
+    "envTitle": "Variáveis de ambiente",
+    "envHint": "Configurações e segredos (ex.: tokens de API) passados ao servidor.",
+    "envValuePlaceholder": "valor",
+    "removeVarAria": "Remover variável",
+    "addVariable": "Adicionar variável",
+    "apiKey": "Chave de API",
+    "apiKeySaved": "•••••••• (salva — deixe em branco para manter)",
+    "apiKeyPlaceholder": "Cole sua chave de API",
+    "oauthClientId": "OAuth client ID",
+    "oauthClientIdHintRequired": "Crie um cliente OAuth (Desktop app) no seu projeto do Google Cloud e cole-o aqui.",
+    "oauthClientIdHintOptional": "Opcional — só para servidores sem registro dinâmico.",
+    "oauthClientSecret": "OAuth client secret",
+    "oauthCredsSaved": "•••• (salvo — deixe em branco para manter)"
+  },
+  "watch": {
+    "ownerId": "ID do proprietário",
+    "ownerHint": "Seu ID numérico de usuário: em chats diretos o companheiro responde só a esse ID.",
+    "ownerEmpty": "Vazio = o companheiro não responde a ninguém.",
+    "ownerPlaceholder": "ex.: 123456789",
+    "voice": "Falar as respostas em voz alta",
+    "voiceHint": "As respostas no mensageiro também são faladas em voz alta no desktop. Desligado: respostas só em texto.",
+    "trustedTitle": "Chats confiáveis",
+    "trustedHint": "Chats em grupo nos quais o companheiro também responde. Todo mundo ali fala com o mesmo companheiro e compartilha o contexto da conversa dele.",
+    "chatIdPlaceholder": "ID do chat",
+    "labelPlaceholder": "Rótulo (opcional)",
+    "mentionsOnly": "Menções",
+    "allMessages": "Todas",
+    "removeChatAria": "Remover chat confiável",
+    "addChat": "Adicionar chat",
+    "saved": "Salvo",
+    "save": "Salvar configurações"
+  },
+  "oauth": {
+    "inFlight": "Conclua o login no navegador e volte para cá.",
+    "signedIn": "Login concluído. Clique em “Conectar” para ativar este conector.",
+    "explain": "Entrar abre o navegador para autorizar. Seu acesso fica só neste dispositivo.",
+    "page": {
+      "successTitle": "Login concluído",
+      "successText": "Você já pode fechar esta aba e voltar ao {{app}}.",
+      "errorTitle": "Falha ao entrar",
+      "errorText": "Volte ao {{app}} e tente de novo."
+    }
+  },
+  "postSignIn": {
+    "connectFirst": "Conecte primeiro, depois entre.",
+    "browser": "Conclua o login no navegador…",
+    "checking": "Verificando o status do login…",
+    "signedIn": "Login concluído. O companheiro já pode usar este conector.",
+    "required": "É preciso entrar para o companheiro poder usar este conector.",
+    "reauth": "Entrar novamente"
+  },
+  "test": {
+    "ok_one": "Conexão OK — {{count}} ferramenta: {{list}}",
+    "ok_other": "Conexão OK — {{count}} ferramentas: {{list}}"
+  },
+  "actions": {
+    "test": "Testar",
+    "disconnect": "Desconectar",
+    "signIn": "Entrar",
+    "connect": "Conectar"
+  },
+  "deleteModal": {
+    "title": "Excluir conector",
+    "body": "Excluir o conector <b>{{name}}</b>? As ferramentas dele serão removidas do seu companheiro.",
+    "inUse": "O conector <b>{{name}}</b> está ativado em outros perfis: {{profiles}}. Desative-o nesses perfis para excluí-lo."
+  },
+  "presets": {
+    "playwright": {
+      "description": "Controle do navegador: abrir páginas, clicar, digitar e ler o conteúdo."
+    },
+    "uvi-motions": {
+      "description": "Pacote embutido de movimentos do avatar: acenos, poses, pulos, um beijo no ar e mais, executados no avatar 3D quando você pedir. Animation credits to pixiv Inc.'s VRoid Project."
+    },
+    "uvi-dances": {
+      "description": "Pacote embutido de danças do avatar: danças de estilos e climas variados, executadas no avatar 3D quando você pedir."
+    },
+    "telegram-bot": {
+      "description": "Converse pelo Telegram: as mensagens que você manda para o seu bot chegam aqui, e a resposta volta ali mesmo no chat do Telegram.",
+      "watch": {
+        "ownerHint": "Telegram: envie /setup para o seu bot para ver o ID.",
+        "chatPlaceholder": "ID do chat (ex.: -1001234567890)"
+      }
+    },
+    "discord-bot": {
+      "description": "Converse pelo Discord: mande uma DM para o seu bot e a resposta volta no chat; adicione o bot a um canal confiável para conversar junto com os amigos.",
+      "watch": {
+        "ownerHint": "Discord: ative o Modo desenvolvedor (Configurações → Avançado) e clique com o botão direito no seu nome → “Copiar ID do usuário”.",
+        "chatPlaceholder": "ID do canal (botão direito no canal → “Copiar ID do canal”)"
+      }
+    },
+    "gmail": {
+      "description": "Leia, pesquise, envie e organize seu Gmail: mensagens, rascunhos, conversas e marcadores. Você precisa do Client ID e do Client Secret OAuth do Google Cloud (tipo Desktop app) com a Gmail API ativada."
+    },
+    "google-calendar": {
+      "description": "Leia e gerencie seu Google Calendar: liste, pesquise, crie e atualize eventos e confira a disponibilidade. Você precisa do Client ID e do Client Secret OAuth do Google Cloud (tipo Desktop app) com a Google Calendar API ativada."
+    },
+    "notion": {
+      "description": "Pesquise e gerencie suas páginas, bases de dados e comentários do Notion."
+    },
+    "todoist": {
+      "description": "Gerencie suas tarefas e projetos do Todoist: adicione, conclua, reagende e pesquise tarefas, comentários e etiquetas."
+    },
+    "spotify": {
+      "description": "Controle seu player do Spotify: tocar, pausar, pular, fila, dispositivos, busca, playlists e biblioteca. Você precisa de um Client ID do Spotify (developer.spotify.com). Adicione o Redirect URI http://127.0.0.1:8888/callback. Controlar a reprodução exige Spotify Premium."
+    },
+    "twitch": {
+      "description": "Acesso ao chat de uma stream da Twitch: ler as mensagens recentes, enviar respostas e reagir ao que acontece. Você fornece um user access token da Twitch com os escopos chat:read + chat:edit (ex.: de twitchtokengenerator.com) e o canal para entrar.",
+      "watch": {
+        "ownerHint": "Twitch: o login do seu canal em minúsculas (o nome em twitch.tv/<login>).",
+        "chatPlaceholder": "Login do canal (minúsculas, sem #)",
+        "trustedNote": "Chats confiáveis são outros canais da Twitch; o bot precisa entrar neles primeiro (env TWITCH_CHANNEL ou a ferramenta joinChannel)."
+      }
+    }
+  }
+}

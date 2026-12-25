@@ -1,0 +1,94 @@
+{
+  "title": "Agendador",
+  "addTask": "Adicionar tarefa",
+  "empty": "Nenhuma tarefa agendada por enquanto.",
+  "errors": {
+    "load": "Não foi possível carregar as tarefas: {{error}}",
+    "run": "Não foi possível executar a tarefa: {{error}}",
+    "delete": "Não foi possível excluir a tarefa: {{error}}",
+    "save": "Não foi possível salvar a tarefa: {{error}}",
+    "create": "Não foi possível criar a tarefa: {{error}}",
+    "titleRequired": "Informe um título.",
+    "pickDateTime": "Escolha uma data e um horário.",
+    "invalidDateTime": "Data e horário inválidos.",
+    "futureTime": "Escolha um horário no futuro.",
+    "intervalMin": "O intervalo deve ser 1 ou mais.",
+    "pickTime": "Escolha um horário.",
+    "dayOfMonthRange": "O dia do mês deve estar entre 1 e 31."
+  },
+  "notice": {
+    "running": "Executando “{{title}}” agora.",
+    "busy": "Seu companheiro está ocupado ou sem provedor de LLM agora — tente de novo daqui a pouco."
+  },
+  "editor": {
+    "addTitle": "Adicionar tarefa",
+    "addHint": "Adicione uma tarefa aqui — ou simplesmente peça ao companheiro para agendar uma.",
+    "editTitle": "Editar tarefa",
+    "titleLabel": "Título",
+    "titlePlaceholder": "ex.: Resumo de notícias",
+    "instructionsLabel": "Instruções",
+    "instructionsHint": "O que deve acontecer quando a tarefa for executada? Deixe vazio para um lembrete simples.",
+    "instructionsPlaceholder": "ex.: Pesquise na web as principais notícias de hoje, resuma e salve em uma nota.",
+    "oneTime": "Única",
+    "recurring": "Recorrente",
+    "when": "Quando",
+    "whenPlaceholder": "Escolha data e horário",
+    "repeatEvery": "Repetir a cada",
+    "unit": "Unidade",
+    "onWeekday": "No dia da semana",
+    "onDayOfMonth": "No dia do mês",
+    "startingAt": "Começando em",
+    "atTime": "No horário",
+    "startingAtHint": "Alinha o ciclo; a primeira execução é o próximo horário a partir de agora.",
+    "create": "Criar"
+  },
+  "units": {
+    "minute_one": "minuto",
+    "minute_other": "minutos",
+    "hour_one": "hora",
+    "hour_other": "horas",
+    "day_one": "dia",
+    "day_other": "dias",
+    "week_one": "semana",
+    "week_other": "semanas",
+    "month_one": "mês",
+    "month_other": "meses"
+  },
+  "card": {
+    "recurring": "Recorrente",
+    "done": "Concluída",
+    "scheduled": "Agendada",
+    "runNow": "Executar agora",
+    "runAria": "Executar tarefa agora",
+    "deleteTask": "Excluir tarefa",
+    "next": "próx. execução {{rel}}",
+    "every": {
+      "minute_one": "A cada minuto",
+      "minute_other": "A cada {{count}} minutos",
+      "hour_one": "A cada hora",
+      "hour_other": "A cada {{count}} horas",
+      "day_one": "Todo dia",
+      "day_other": "A cada {{count}} dias",
+      "week_one": "Toda semana",
+      "week_other": "A cada {{count}} semanas",
+      "month_one": "Todo mês",
+      "month_other": "A cada {{count}} meses"
+    },
+    "fromTime": "{{every}} a partir de {{time}}",
+    "everyHourAt": "A cada hora em :{{minutes}}",
+    "atTime": "{{every}} às {{time}}",
+    "onWeekdayAt": "{{every}}: {{weekday}}, às {{time}}",
+    "onDayAt": "{{every}} no dia {{day}} às {{time}}",
+    "relative": {
+      "dueNow": "agora mesmo",
+      "lessMin": "em <1 min",
+      "min": "em {{count}} min",
+      "hours": "em {{count}} h",
+      "days": "em {{count}} d"
+    }
+  },
+  "deleteModal": {
+    "title": "Excluir tarefa",
+    "body": "Excluir a tarefa <b>{{title}}</b>? Ela não será mais executada."
+  }
+}

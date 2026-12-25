@@ -1,0 +1,43 @@
+{
+  "title": "Avatare",
+  "tabs": {
+    "added": "Hinzugefügt",
+    "explore": "Katalog"
+  },
+  "added": {
+    "upload": "Avatar hochladen",
+    "empty": "Noch keine Avatare. Lade ein .vrm-Modell hoch oder hol dir eins aus dem Katalog.",
+    "generatingPreview": "Vorschau wird erstellt…",
+    "inUse": "Aktiv",
+    "default": "Standard",
+    "use": "Avatar wählen",
+    "deleteAria": "Avatar löschen",
+    "importError": "Avatar konnte nicht importiert werden. Stelle sicher, dass die Datei ein gültiges .vrm-Modell ist.",
+    "rejectError": "Datei abgelehnt. Es werden nur .vrm-Modelle bis 200 MB unterstützt.",
+    "dropTitle": "Zieh eine .vrm-Datei hierher oder klicke zum Auswählen",
+    "dropHint": "VRM-Avatare aus VRoid Studio / VRoid Hub / Booth Pm. Die Vorschau wird automatisch erstellt.",
+    "deleteTitle": "Avatar löschen",
+    "deleteConfirm": "<b>{{name}}</b> löschen? Das Modell wird aus deiner Bibliothek entfernt. Das lässt sich nicht rückgängig machen.",
+    "deleteInUse": "Der Avatar <b>{{name}}</b> ist in anderen Profilen ausgewählt: {{profiles}}. Wähle dort zuerst einen anderen Avatar, um ihn zu löschen."
+  },
+  "explore": {
+    "empty": "Im Katalog sind gerade keine Avatare verfügbar.",
+    "noPreview": "Keine Vorschau",
+    "download": "Herunterladen",
+    "downloaded": "Heruntergeladen"
+  },
+  "details": {
+    "openAria": "Details zu {{name}} anzeigen",
+    "author": "Erstellt von",
+    "license": "Lizenz",
+    "redistribution": "Weitergabe",
+    "modification": "Bearbeitung",
+    "credit": "Namensnennung",
+    "commercial": "Kommerzielle Nutzung",
+    "allowed": "Erlaubt",
+    "notAllowed": "Nicht erlaubt",
+    "required": "Erforderlich",
+    "notRequired": "Nicht erforderlich",
+    "personalOnly": "Nur privat"
+  }
+}

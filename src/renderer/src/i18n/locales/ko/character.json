@@ -1,0 +1,15 @@
+{
+  "title": "캐릭터 설정",
+  "tabs": {
+    "agent": "성격",
+    "me": "내 소개",
+    "memory": "메모리"
+  },
+  "editor": {
+    "loadError": "문서를 불러오지 못했어요: {{error}}",
+    "saveError": "문서를 저장하지 못했어요: {{error}}",
+    "preview": "미리보기",
+    "edit": "편집",
+    "sourceAria": "Markdown 원본"
+  }
+}

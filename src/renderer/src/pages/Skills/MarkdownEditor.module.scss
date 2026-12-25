@@ -1,0 +1,15 @@
+// Облегчённый markdown-редактор тела SKILL.md (копия стилей DocEditor —
+// выносить общий компонент имеет смысл при третьем потребителе).
+
+.editorInput {
+  font-family:
+    ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
+  font-size: var(--mantine-font-size-sm);
+  line-height: 1.6;
+}
+
+// Контейнер предпросмотра: TypographyStylesProvider уже стилизует теги, тут —
+// только лёгкие отступы, чтобы превью не липло к панели кнопок.
+.preview {
+  padding-top: var(--mantine-spacing-xs);
+}

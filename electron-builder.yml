@@ -1,0 +1,164 @@
+# Идентификатор приложения образован от домена uviapp.ai и названия платформы.
+# НЕ МЕНЯТЬ после первого публичного релиза: для macOS смена appId = «другое приложение»
+# (слетают TCC-гранты микрофона, Squirrel.Mac отвергает обновление), на Windows из appId
+# выводится GUID NSIS-инсталлятора (новая запись в «Приложениях» рядом со старой).
+# Продублирован в setAppUserModelId (src/main/index.ts).
+appId: ai.uviapp.desktop
+productName: Uvi
+# Адреса каналов обновления задаёт сборщик через UVI_UPDATE_FEED_URL.
+extends: ./build/update-feeds.ts
+directories:
+  buildResources: build
+files:
+  - '!**/.vscode/*'
+  - '!src/*'
+  - '!electron.vite.config.{js,ts,mjs,cjs}'
+  - '!{.eslintcache,eslint.config.mjs,.prettierignore,.prettierrc.yaml,dev-app-update.yml,CHANGELOG.md,README.md}'
+  - '!{.env,.env.*,.npmrc,pnpm-lock.yaml}'
+  - '!{tsconfig.json,tsconfig.node.json,tsconfig.web.json,tsconfig.test.json}'
+  # Пак логотипов для лендинга/документации (brand/, ~4 МБ картинок) — приложению не нужен.
+  - '!brand/**'
+  # Материалы разработки: без исключений они уезжали в app.asar целиком (~16 МБ) —
+  # документация, задачи, инструкции ИИ-ассистентов, dev-скрипты и исходники VRMA-паков.
+  # В asar должны остаться только out/, node_modules/, resources/ и
+  # package.json.
+  - '!{docs,tasks,scripts,tests,packages,.github,.claude,.agents,.codex}/**'
+  - '!{CLAUDE.md,AGENTS.md,postcss.config.cjs,skills-lock.json}'
+  # Карты из out/ и node_modules нужны только для отладки.
+  - '!**/*.map'
+  # Лицензия Uvi и уведомления о сторонних компонентах едут обычными файлами через
+  # extraResources (ниже), не в asar.
+  - '!LICENSE.txt'
+  - '!out/THIRD_PARTY_NOTICES.txt'
+  # Исходники, кэши Swift и Go и рабочие копии утилит. afterPack добавляет нужный бинарник.
+  - '!native/**'
+  - '!out/seat/**'
+  # Дефолтные VRM (и их превью) кладём только через extraResources (ниже) — исключаем из asar,
+  # чтобы тяжёлые модели не дублировались (asar.unpacked + Resources/avatars).
+  - '!resources/avatars/**'
+  - '!resources/animations/idle/**'
+  # Архивы паков нужны только при установке. Готовые серверы MCP копирует afterPack.
+  - '!resources/animation-packs/**'
+  - '!resources/mcp-stdio/**'
+  # Дефолтные скиллы — только через extraResources (ниже), как аватары.
+  - '!resources/skills/**'
+  # Модель распознавания говорящих — только через extraResources (ниже).
+  - '!resources/speaker/**'
+  # Графы OpenANI и сопутствующие файлы — только через extraResources.
+  - '!resources/openani/**'
+  # Неиспользуемые тяжёлые deps officeparser (~112 МБ): PDF у нас идёт через
+  # unpdf (PDF-путь officeparser недостижим), OCR не включаем никогда (ocr:false).
+  # Оба грузятся строго лениво (await import(...) в moduleLoader/ocrUtils), поэтому
+  # исключение безопасно — при обычном парсинге xlsx/pptx/odf/rtf/epub они не нужны.
+  - '!node_modules/pdfjs-dist/**'
+  - '!node_modules/tesseract.js/**'
+  - '!node_modules/tesseract.js-core/**'
+  # Опциональная зависимость pdfjs-dist (~31 МБ): нативный Skia для рендера страниц
+  # PDF в картинку. В lockfile лежит внутри pdfjs-dist/node_modules, но electron-builder поднимает
+  # её на верхний уровень, и паттерн pdfjs-dist выше её не задевает. Ставится только под платформу
+  # сборочной машины (darwin-x64) — на остальных таргетах не загрузилась бы в принципе. unpdf её
+  # сам не грузит (canvas только через canvasImport в renderPageAsImage/extractImages — мы их не зовём).
+  - '!node_modules/@napi-rs/canvas/**'
+  - '!node_modules/@napi-rs/canvas-*/**'
+asarUnpack:
+  - resources/**
+  # Нативные бинарники onnxruntime-node распаковываем на диск. После упаковки
+  # build/prune-onnxruntime.cjs удаляет файлы для других платформ и архитектур.
+  - node_modules/onnxruntime-node/**
+extraResources:
+  # Дефолтные VRM-аватары и их готовые превью (.png): main читает их при первом запуске
+  # и копирует в workspace/avatars (seed-once, см. src/main/avatars). В проде кладутся рядом с
+  # app.asar → process.resourcesPath/avatars; в деве main берёт их из <root>/resources/avatars.
+  - from: resources/avatars
+    to: avatars
+  # Собственные клипы ожидания Uvi.
+  - from: resources/animations/idle
+    to: animations/idle
+    filter: ['*.vrma']
+  # Модель распознавания говорящих (WeSpeaker ResNet34-LM): в проде —
+  # process.resourcesPath/speaker, в деве — <root>/resources/speaker (резолв
+  # как у аватаров, через getBundledResourcesDir → src/main/speakers/embedder.ts).
+  - from: resources/speaker
+    to: speaker
+  # Один комплект для обоих окон. Не брать Face, временные файлы и данные стенда.
+  - from: resources/openani
+    to: openani
+    filter: ['body.onnx', 'decoder.onnx', 'body.json', 'mel.f32', 'manifest.json', 'LICENSE', 'NOTICE']
+  # Дефолтные скиллы (стандарт Agent Skills): main копирует их в
+  # workspace/skills при первом запуске (seed-once, см. src/main/skills).
+  - from: resources/skills
+    to: skills
+  # Иконка панели About на Windows/Linux (main/about.ts): GTK читает iconPath
+  # нативно (gdk_pixbuf), внутрь app.asar ему не заглянуть — ?asset-импорт давал путь в
+  # asar и «перечёркнутую» иконку. Нужен настоящий файл на диске: в проде — этот 256px-срез
+  # логотипа (process.resourcesPath/icon.png), в деве about.ts берёт <root>/resources/icon.png.
+  - from: build/icons/256x256.png
+    to: icon.png
+  # Лицензия Uvi и уведомления о сторонних компонентах — рядом с приложением
+  # (process.resourcesPath). THIRD_PARTY_NOTICES.txt генерирует `electron-vite build`
+  # (electron.vite.config.ts) — electron-builder без свежего out/ его не найдёт.
+  - from: LICENSE.txt
+    to: LICENSE.txt
+  - from: out/THIRD_PARTY_NOTICES.txt
+    to: THIRD_PARTY_NOTICES.txt
+# Веса скачивает только postinstall. Здесь проверяем локальную копию до упаковки.
+beforePack: scripts/ensure-openani.cjs
+# Убираем бинарники чужих платформ из app.asar.unpacked после упаковки.
+# Правила files на уровне платформы нарушают применение общих исключений,
+# из-за чего в asar попадают даже .git и предыдущие сборки.
+# Очистка ONNX Runtime, пакеты MCP, утилита для целевой ОС и лаунчер Linux.
+afterPack: build/after-pack.cjs
+win:
+  executableName: Uvi
+nsis:
+  artifactName: ${name}-${version}-setup.${ext}
+  shortcutName: ${productName}
+  uninstallDisplayName: ${productName}
+  createDesktopShortcut: always
+mac:
+  # entitlements — для самого приложения, entitlementsInherit — для дочерних
+  # хелпер-процессов. Доступ к микрофону (com.apple.security.device.audio-input)
+  # должен быть в обоих, иначе при подписи с hardened runtime микрофон молчит.
+  entitlements: build/entitlements.mac.plist
+  entitlementsInherit: build/entitlements.mac.plist
+  extendInfo:
+    - NSCameraUsageDescription: Application requests access to the device's camera.
+    - NSMicrophoneUsageDescription: Application requests access to the device's microphone.
+    - NSDocumentsFolderUsageDescription: Application requests access to the user's Documents folder.
+    - NSDownloadsFolderUsageDescription: Application requests access to the user's Downloads folder.
+  # Для нотаризации нужны Developer ID Application в keychain и переменные
+  # APPLE_API_KEY, APPLE_API_KEY_ID, APPLE_API_ISSUER.
+  notarize: true
+  # В macOS добавляем лицензии Electron и Chromium к общим extraResources.
+  # В Windows упаковщик сам кладёт их рядом с exe.
+  extraResources:
+    - from: node_modules/electron/dist/LICENSE
+      to: LICENSE.electron.txt
+    - from: node_modules/electron/dist/LICENSES.chromium.html
+      to: LICENSES.chromium.html
+dmg:
+  # Суффикс архитектуры разделяет файлы arm64 и x64 в общем каталоге.
+  artifactName: ${name}-${version}-${arch}.${ext}
+linux:
+  # AppImage может установить обновление при выходе. Для deb ждём явного
+  # нажатия UI «Restart», поскольку pkexec может запросить пароль.
+  target:
+    - AppImage
+    - deb
+  # Размеры hicolor от 16 до 512 берём из build/icons. Одиночный PNG попадает
+  # в пакет без масштабирования, а hicolor может не поддерживать 1024×1024.
+  icon: icons
+  # Для поля Maintainer пакета deb используем проектный адрес.
+  # Homepage берётся из package.json.
+  maintainer: 'Uvi <contact@uviapp.ai>'
+  category: Utility
+deb:
+  # afterPack оставляет имя uvi лаунчеру, сам Electron лежит в uvi-bin.
+  appArmorProfile: build/linux-apparmor.tpl
+appImage:
+  artifactName: ${name}-${version}.${ext}
+# Статический рантайм AppImage использует fusermount3. Старый рантайм требует
+# libfuse.so.2, которой может не быть в базовой установке Ubuntu.
+toolsets:
+  appimage: '1.0.3'
+npmRebuild: false

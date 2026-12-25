@@ -1,0 +1,3 @@
+# В dev electron-updater читает здесь имя папки кэша. Адрес для текущей
+# платформы задаёт UVI_UPDATE_FEED_URL при запуске с UVI_UPDATER_DEV=1.
+updaterCacheDirName: uvi-updater

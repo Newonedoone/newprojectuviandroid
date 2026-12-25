@@ -1,0 +1,36 @@
+// Стили кастомного тайтлбара macOS, Windows и Linux (нативный скрыт в main/window.ts):
+// шапка целиком — drag-регион для перетаскивания окна, интерактив исключается
+// точечно классом noDrag.
+
+.drag {
+  user-select: none;
+  -webkit-app-region: drag;
+  app-region: drag;
+}
+
+.noDrag {
+  -webkit-app-region: no-drag;
+  app-region: no-drag;
+}
+
+// Windows и Linux: отступ правого края хэдера под оверлей системных кнопок (WCO) + зазор
+// xs = 10px (меньше штатного md: у соседней системной «свернуть» глиф маленький и
+// вокруг него много воздуха — 16px читались слишком широко). Ширина оверлея — из
+// env-переменных titlebar-area-* (Chromium задаёт их только при включённом WCO;
+// фолбэки схлопывают выражение в чистый xs-зазор).
+.winControlsPad {
+  // В Linux кнопки могут быть слева.
+  padding-left: calc(env(titlebar-area-x, 0px) + var(--mantine-spacing-md));
+  padding-right: calc(
+    100vw - env(titlebar-area-x, 0px) - env(titlebar-area-width, 100vw) +
+      var(--mantine-spacing-xs)
+  );
+}
+
+// Логотип в векторе (assets/images/*.svg — форма и кадр заданы в самом SVG).
+.logo {
+  display: block;
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+}

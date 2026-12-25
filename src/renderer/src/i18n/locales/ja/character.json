@@ -1,0 +1,15 @@
+{
+  "title": "キャラクター設定",
+  "tabs": {
+    "agent": "性格",
+    "me": "私について",
+    "memory": "メモリ"
+  },
+  "editor": {
+    "loadError": "ドキュメントの読み込みに失敗しました: {{error}}",
+    "saveError": "ドキュメントの保存に失敗しました: {{error}}",
+    "preview": "プレビュー",
+    "edit": "編集",
+    "sourceAria": "Markdown ソース"
+  }
+}

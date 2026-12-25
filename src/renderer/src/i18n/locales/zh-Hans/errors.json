@@ -1,0 +1,26 @@
+{
+  "pipeline": {
+    "module": {
+      "stt": "语音识别（STT）",
+      "llm": "LLM",
+      "tts": "语音合成（TTS）"
+    },
+    "notConfiguredTitle": "{{module}} 尚未配置",
+    "disabledTitle": "{{module}} 已关闭",
+    "errorTitle": "{{module}} 出错",
+    "notConfigured": {
+      "stt": "想要语音对话，需要先配置语音识别提供商，才能听见你的声音。",
+      "llm": "需要一个 LLM 提供商才能回复。",
+      "tts": "需要一个语音合成提供商，才能把回复说出来。"
+    },
+    "disabled": {
+      "stt": "语音识别模块已关闭，现在听不见你的声音。",
+      "llm": "LLM 模块已关闭，现在无法回复。",
+      "tts": "语音合成模块已关闭，现在无法把回复说出来。"
+    },
+    "pickProvider": "到“模块”页面选择一个提供商即可继续。",
+    "turnOnQuestion": "要重新打开吗？",
+    "turnOn": "打开",
+    "openModules": "打开模块"
+  }
+}

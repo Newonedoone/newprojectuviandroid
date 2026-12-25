@@ -1,0 +1,55 @@
+{
+  "title": "スキル",
+  "tabs": {
+    "added": "追加済み",
+    "explore": "カタログ"
+  },
+  "added": {
+    "create": "スキルを作成",
+    "upload": "スキルをアップロード",
+    "empty": "スキルはまだありません。自分で作成するか、アップロードするか、「カタログ」タブからダウンロードしてください。",
+    "deleteTitle": "スキルを削除",
+    "deleteConfirm": "<b>{{name}}</b> を削除しますか？スキルのフォルダーが全ファイルごと削除され、元に戻せません。",
+    "deleteInUse": "スキル <b>{{name}}</b> はほかのプロフィールで有効になっています: {{profiles}}。削除するには、そちらで無効にしてください。"
+  },
+  "card": {
+    "scriptsBadge": "スクリプトを含む",
+    "scriptsTooltip": "同梱のスクリプトは保存されるだけで、決して実行されません",
+    "enable": "有効にする",
+    "disable": "無効にする",
+    "toggleAria": "スキルを切り替え",
+    "edit": "スキルを編集",
+    "delete": "スキルを削除"
+  },
+  "explore": {
+    "empty": "今のところ、カタログに公開中のスキルはありません。",
+    "download": "ダウンロード",
+    "downloaded": "ダウンロード済み"
+  },
+  "upload": {
+    "nameLabel": "名前",
+    "nameDescription": "任意 — スキルの表示名を上書きします。ファイルに frontmatter がない場合は必須です。",
+    "namePlaceholder": "マイスキル",
+    "descriptionLabel": "説明",
+    "descriptionDescription": "任意 — SKILL.md の説明を上書きします。",
+    "descriptionPlaceholder": "スキルが何をするか、いつ使うか",
+    "rejectError": "ファイルが拒否されました。対応しているのは 30 MB までの .zip アーカイブまたは SKILL.md のみです。",
+    "dropTitle": "スキルをここにドラッグするか、クリックして選択",
+    "dropHint": "スキルフォルダーの .zip（Agent Skills 形式）または単体の SKILL.md。同梱のスクリプトは保存されるだけで、決して実行されません。"
+  },
+  "editor": {
+    "createTitle": "スキルを作成",
+    "editTitle": "スキルを編集",
+    "back": "戻る",
+    "nameLabel": "名前",
+    "namePlaceholder": "マイスキル",
+    "nameHintEdit": "カードに表示される名前です。スキル ID「{{id}}」は変わりません。",
+    "nameHintCreate": "この名前からスキル ID（フォルダー名）が生成されます。",
+    "descriptionLabel": "説明",
+    "descriptionPlaceholder": "スキルが何をするか、いつ使うか：スキルはこのテキストを頼りに選ばれます。",
+    "bodyLabel": "指示（SKILL.md）",
+    "preview": "プレビュー",
+    "edit": "編集",
+    "sourceAria": "Markdown ソース"
+  }
+}

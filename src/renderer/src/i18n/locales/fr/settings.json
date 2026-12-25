@@ -1,0 +1,185 @@
+{
+  "title": "Paramètres",
+  "tabs": {
+    "security": "Sécurité",
+    "voice": "Voix",
+    "appearance": "Apparence",
+    "privacy": "Vie privée",
+    "tools": "Outils",
+    "api": "API"
+  },
+  "language": {
+    "ariaLabel": "Langue de l'interface"
+  },
+  "security": {
+    "permissionsTitle": "Autorisations",
+    "approvalPolicyLabel": "Politique d'approbation",
+    "policy": {
+      "ask": "Toujours demander",
+      "balanced": "Équilibrée",
+      "autonomous": "Autonome"
+    },
+    "policyHint": "Détermine quand le compagnon demande avant d'exécuter une action (un outil). <b>Toujours demander</b> confirme chaque action. <b>Équilibrée</b> exécute automatiquement les actions sûres et demande pour les actions sensibles ou dangereuses. <b>Autonome</b> exécute tout sans demander de confirmation.",
+    "allowlistTitle": "Outils toujours autorisés",
+    "allowlistEmpty": "Aucun outil n'est encore toujours autorisé. Quand le compagnon demande à exécuter une action, choisir <b>Toujours autoriser</b> dans la boîte de confirmation ajoute l'outil ici. Il s'exécutera alors sans demander, quelle que soit la politique d'approbation ci-dessus.",
+    "toolColumn": "Outil",
+    "removeToolTooltip": "Retirer des outils toujours autorisés",
+    "removeToolAria": "Retirer {{name}} des outils toujours autorisés",
+    "fileAccessTitle": "Accès aux fichiers",
+    "fileAccessHint": "Les dossiers que le compagnon a le droit de lire. Les actions sur les fichiers (lire un fichier, lister un dossier, chercher par nom) ne fonctionnent qu'à l'intérieur de ces dossiers. Tout le reste est hors de portée. Sous la politique Équilibrée, la lecture demande quand même une confirmation, sauf si tu l'autorises pour toujours.",
+    "folderPlaceholder": "Chemin d'un dossier",
+    "chooseFolder": "Choisir un dossier",
+    "addFolderError": "Impossible d'ajouter le dossier.",
+    "rootsEmpty": "Aucun dossier autorisé pour l'instant : le compagnon ne peut lire aucun fichier. Ajoute un dossier ci-dessus pour lui permettre d'y lire.",
+    "pathColumn": "Chemin",
+    "removeFolderTooltip": "Retirer le dossier",
+    "removeFolderAria": "Retirer {{path}}"
+  },
+  "voice": {
+    "voiceTitle": "Voix",
+    "bargeIn": {
+      "label": "Interruption à la voix (mode continu)",
+      "description": "Permet d'interrompre le compagnon en commençant à parler pendant qu'il répond — uniquement en mode d'écoute continu (TOUJOURS). La détection est prudente pour éviter que le compagnon ne se coupe lui-même avec sa propre voix : il faut donc parler distinctement. N'affecte ni le bouton Stop ni le mode « Appuyer pour parler ».",
+      "sensitivityLabel": "Sensibilité de l'interruption",
+      "low": "Faible",
+      "medium": "Moyenne",
+      "high": "Élevée",
+      "sensitivityHint": "Une sensibilité élevée interrompt plus facilement mais peut se déclencher sur un bruit de fond ou la voix du compagnon lui-même. Une sensibilité faible est plus fiable mais demande une parole plus nette et plus longue pour interrompre."
+    },
+    "wakeWord": {
+      "label": "Mot d'activation (mode continu)",
+      "description": "En mode d'écoute continu (TOUJOURS), le compagnon ne réagit qu'aux phrases qui commencent par un mot d'activation — ex. « Uvi, quel temps fait-il ? » — et ignore silencieusement tout le reste. Saisis d'abord un mot d'activation ci-dessous pour activer. Le mode « Appuyer pour parler » et le raccourci du compagnon ne sont pas concernés.",
+      "namesLabel": "Mot d'activation (plusieurs possibles)",
+      "namesPlaceholder": "ex. Uvi, Chérie",
+      "namesHint": "Tu peux lister plusieurs mots d'activation, séparés par des virgules : le compagnon réagit à chacun. Toutes les langues fonctionnent, et la correspondance tolère les petites erreurs de reconnaissance vocale, donc les formes déclinées sont reconnues aussi. Les mots du quotidien (comme « Chérie ») marchent aussi, mais toute phrase ordinaire qui commence par eux déclenchera le compagnon.",
+      "nameRequired": "Ajoute au moins un mot d'activation : sans lui, le compagnon n'a rien à quoi réagir."
+    },
+    "speakers": {
+      "title": "Reconnaissance des locuteurs",
+      "label": "Reconnaître qui parle à la voix",
+      "description": "Permet au compagnon de savoir qui parle grâce à sa voix : chaque message vocal est comparé aux voix enregistrées localement, et le nom reconnu est attaché au message. Pour lui apprendre une nouvelle voix, demande simplement — ex. « retiens la voix de mon ami Alex » — puis laisse Alex dire quelques mots.",
+      "modelMissing": "Le fichier du modèle de reconnaissance des voix est absent de cette installation : la reconnaissance des locuteurs ne peut pas fonctionner.",
+      "savedTitle": "Voix enregistrées",
+      "savedEmpty": "Aucune voix enregistrée pour le moment. Les voix s'ajoutent en parlant au compagnon : demande-lui de retenir une voix, laisse la personne dire quelques mots, et elle apparaîtra ici.",
+      "nameColumn": "Nom",
+      "samplesColumn": "Échantillons",
+      "forgetTooltip": "Oublier cette voix",
+      "forgetAria": "Oublier la voix de {{name}}"
+    }
+  },
+  "appearance": {
+    "themeTitle": "Thème",
+    "light": "Clair",
+    "dark": "Sombre",
+    "system": "Système",
+    "subtitles": {
+      "title": "Sous-titres",
+      "enable": {
+        "label": "Afficher des sous-titres sur l'avatar",
+        "description": "Les réponses s'affichent en sous-titres au bas de la vue de l'avatar (sur l'écran d'accueil et dans la fenêtre du compagnon). Seule la dernière réponse est affichée ; un texte long se dissout par le haut."
+      },
+      "fontSize": "Taille de police",
+      "fontColor": "Couleur de police",
+      "autoHide": {
+        "label": "Masquer les sous-titres après la réponse",
+        "description": "Si activé, les sous-titres s'estompent après le délai défini ci-dessous une fois la réponse terminée. Si désactivé, la dernière réponse reste affichée jusqu'à la suivante."
+      },
+      "hideDelay": "Délai de masquage (secondes)"
+    }
+  },
+  "privacy": {
+    "title": "Statistiques d'utilisation",
+    "analytics": {
+      "label": "Envoyer des statistiques d'utilisation anonymes",
+      "description": "Nous aide à savoir combien de personnes utilisent l'application et à quelle fréquence elle est lancée. Seuls la version de l'application, le système d'exploitation et la langue de l'interface sont envoyés, associés à un identifiant aléatoire."
+    }
+  },
+  "tools": {
+    "title": "Outils intégrés",
+    "hint": "Choisis les outils intégrés que le compagnon peut utiliser. Fonctionne avec les modèles qui prennent en charge les outils (function calling).",
+    "all": {
+      "label": "Utiliser les outils intégrés",
+      "description": "Désactivé, le compagnon n'utilise que les outils des connecteurs. Tes choix ci-dessous sont conservés."
+    },
+    "columns": {
+      "tool": "Outil",
+      "risk": "Risque",
+      "description": "Ce qu'il fait",
+      "enabled": "Actif"
+    },
+    "groups": {
+      "screen": "Écran",
+      "web": "Web",
+      "files-read": "Lecture de fichiers",
+      "files-write": "Modification de fichiers",
+      "apps": "Applications et liens",
+      "memory": "Mémoire",
+      "time": "Heure et planification",
+      "system": "Presse-papiers et système",
+      "messengers": "Fichiers des messageries et de l'API",
+      "other": "Autres"
+    },
+    "items": {
+      "take_screenshot": "Fait une capture d'écran pour voir ce qui s'y trouve.",
+      "web_search": "Cherche des informations récentes sur le web.",
+      "web_fetch": "Ouvre une page web et en lit le texte.",
+      "download_file": "Télécharge un fichier depuis un lien dans un dossier autorisé.",
+      "read_file": "Lit les fichiers texte et les documents : PDF, Word, Excel, etc.",
+      "list_dir": "Affiche le contenu d'un dossier.",
+      "search_files": "Trouve des fichiers par leur nom.",
+      "search_in_files": "Trouve du texte dans les fichiers et les documents.",
+      "read_image": "Regarde les fichiers image.",
+      "write_file": "Crée des fichiers texte, les réécrit ou ajoute du texte à la fin.",
+      "edit_file": "Modifie une partie d'un fichier texte.",
+      "delete_file": "Place les fichiers dans la corbeille.",
+      "move_file": "Déplace et renomme les fichiers et les dossiers.",
+      "copy_file": "Copie les fichiers et les dossiers.",
+      "create_folder": "Crée des dossiers.",
+      "open_url": "Ouvre des liens dans le navigateur.",
+      "open_path": "Ouvre les fichiers et les dossiers dans leur application par défaut.",
+      "open_app": "Lance des applications par leur nom.",
+      "show_in_folder": "Affiche un fichier ou un dossier dans le gestionnaire de fichiers.",
+      "remember": "Enregistre des faits dans la mémoire à long terme.",
+      "recall": "Cherche dans la mémoire à long terme.",
+      "update_user": "Met à jour les informations sur toi (USER.md).",
+      "get_time": "Consulte la date et l'heure actuelles.",
+      "set_reminder": "Crée des rappels ponctuels.",
+      "schedule_task": "Planifie des tâches pour plus tard ou de façon récurrente.",
+      "list_scheduled": "Affiche les rappels et tâches planifiés.",
+      "wait": "Fait une pause de 30 secondes maximum avant l'étape suivante.",
+      "clipboard_read": "Lit le presse-papiers.",
+      "clipboard_write": "Copie du texte dans le presse-papiers.",
+      "system_info": "Consulte le système d'exploitation, la mémoire et l'espace disque libre.",
+      "save_attachment": "Enregistre les fichiers reçus dans les messageries ou via l'API.",
+      "send_file": "Envoie des fichiers dans les discussions de messagerie ou en retour via l'API.",
+      "compact_conversation": "Résume une longue conversation pour libérer du contexte.",
+      "load_skill": "Ouvre les instructions d'une compétence quand la demande y correspond."
+    }
+  },
+  "api": {
+    "title": "Accès API",
+    "status": {
+      "running": "En marche",
+      "error": "Erreur",
+      "stopped": "Arrêté"
+    },
+    "enable": {
+      "label": "Activer le serveur API",
+      "description": "Permet à des outils et scripts externes de parler au compagnon via HTTP : envoie un POST avec un message (et éventuellement des fichiers) à l'endpoint ci-dessous, et il sera traité comme un tour de parole normal."
+    },
+    "startError": "Le serveur n'a pas pu démarrer : {{error}}",
+    "portLabel": "Port",
+    "endpointHint": "L'endpoint est <code>POST http://127.0.0.1:{{port}}/v1/message</code>. Envoie du JSON {message, voice?} ou du multipart/form-data avec des fichiers joints.",
+    "lan": {
+      "label": "Autoriser l'accès depuis le réseau local",
+      "description": "Accepte les requêtes d'autres appareils de ton réseau local (téléphones, hubs domotiques, autres machines), pas seulement de cet ordinateur."
+    },
+    "lanWarning": "Les requêtes passent en HTTP simple, sans chiffrement. Laisse cette option désactivée si tu ne fais pas confiance au réseau.",
+    "tokenLabel": "Jeton d'accès",
+    "tokenPlaceholder": "Généré à la première activation du serveur",
+    "copyToken": "Copier le jeton",
+    "regenerate": "Régénérer",
+    "exampleLabel": "Exemple de requête",
+    "copyExample": "Copier la requête"
+  }
+}

@@ -1,0 +1,26 @@
+// Отдельное окно чата (?mode=chat): flex-колонка на всю высоту
+// окна — сверху кастомный тайтлбар (WindowTitleBar), ниже контент:
+// шапка, лента сообщений (общие стили components/Chat), инпут снизу.
+
+.window {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.root {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  padding: var(--mantine-spacing-md);
+  gap: var(--mantine-spacing-md);
+  background: var(--mantine-color-body);
+}
+
+// Заголовок не выпихивает кнопки — обрезаем длинный title многоточием.
+.title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

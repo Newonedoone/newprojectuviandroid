@@ -1,0 +1,185 @@
+{
+  "title": "Ajustes",
+  "tabs": {
+    "security": "Seguridad",
+    "voice": "Voz",
+    "appearance": "Apariencia",
+    "privacy": "Privacidad",
+    "tools": "Herramientas",
+    "api": "API"
+  },
+  "language": {
+    "ariaLabel": "Idioma de la interfaz"
+  },
+  "security": {
+    "permissionsTitle": "Permisos",
+    "approvalPolicyLabel": "Política de aprobación",
+    "policy": {
+      "ask": "Preguntar siempre",
+      "balanced": "Equilibrada",
+      "autonomous": "Autónoma"
+    },
+    "policyHint": "Determina cuándo el compañero pide permiso antes de ejecutar una acción (herramienta). <b>Preguntar siempre</b> confirma cada acción. <b>Equilibrada</b> ejecuta sola las acciones seguras y pregunta ante las sensibles o peligrosas. <b>Autónoma</b> lo ejecuta todo sin pedir confirmación.",
+    "allowlistTitle": "Herramientas siempre permitidas",
+    "allowlistEmpty": "Aún no hay herramientas siempre permitidas. Cuando el compañero pida permiso para una acción, elige <b>Permitir siempre</b> en el diálogo de confirmación. La herramienta aparecerá aquí y se ejecutará sin preguntar, sea cual sea la política de arriba.",
+    "toolColumn": "Herramienta",
+    "removeToolTooltip": "Quitar de las siempre permitidas",
+    "removeToolAria": "Quitar {{name}} de las siempre permitidas",
+    "fileAccessTitle": "Acceso a archivos",
+    "fileAccessHint": "Carpetas de las que el compañero puede leer. Las acciones con archivos (leer un archivo, listar una carpeta, buscar por nombre) solo funcionan dentro de estas carpetas. Todo lo demás queda fuera de su alcance. Con la política «Equilibrada», leer sigue pidiendo confirmación salvo que lo permitas siempre.",
+    "folderPlaceholder": "Ruta a una carpeta",
+    "chooseFolder": "Elegir carpeta",
+    "addFolderError": "No se pudo añadir la carpeta.",
+    "rootsEmpty": "Aún no hay carpetas permitidas, así que el compañero no puede leer ningún archivo. Añade una carpeta arriba para permitirle leer desde ahí.",
+    "pathColumn": "Ruta",
+    "removeFolderTooltip": "Eliminar carpeta",
+    "removeFolderAria": "Eliminar {{path}}"
+  },
+  "voice": {
+    "voiceTitle": "Voz",
+    "bargeIn": {
+      "label": "Interrupción por voz (modo continuo)",
+      "description": "Permite interrumpir al compañero si empiezas a hablar mientras él responde — solo en el modo de escucha continua (SIEMPRE). Usa una detección prudente para que el compañero no se corte a sí mismo con su propia voz, así que quizá tengas que hablar con claridad. No afecta al botón «Detener» ni al modo «Pulsa para hablar».",
+      "sensitivityLabel": "Sensibilidad de la interrupción",
+      "low": "Baja",
+      "medium": "Media",
+      "high": "Alta",
+      "sensitivityHint": "Con una sensibilidad alta es más fácil interrumpir, pero puede saltar con el ruido de fondo o con la propia voz del compañero. Una baja es más robusta, pero exige hablar más claro y más rato para interrumpir."
+    },
+    "wakeWord": {
+      "label": "Palabra de activación (modo continuo)",
+      "description": "En el modo de escucha continua (SIEMPRE), el compañero solo reacciona a las frases que empiezan por una palabra de activación (p. ej. «Uvi, ¿qué tiempo hace?») e ignora en silencio todo lo demás. Escribe primero una palabra de activación abajo para activarlo. No afecta a «Pulsa para hablar» ni al atajo del compañero.",
+      "namesLabel": "Palabra de activación (puedes poner varias)",
+      "namesPlaceholder": "p. ej. Uvi, Cariño",
+      "namesHint": "Puedes poner varias palabras de activación separadas por comas — el compañero responde a cualquiera de ellas. Vale cualquier idioma, y la coincidencia perdona los pequeños errores del reconocimiento de voz, así que las variantes de la palabra también se reconocen. Las palabras corrientes (como «Cariño») también funcionan, pero cualquier frase normal que empiece por ellas activará al compañero.",
+      "nameRequired": "Añade al menos una palabra de activación: sin ella, el compañero no tiene a qué responder."
+    },
+    "speakers": {
+      "title": "Reconocimiento de hablantes",
+      "label": "Reconocer a los hablantes por su voz",
+      "description": "Permite al compañero saber quién habla por su voz: cada mensaje de voz se compara con las voces guardadas localmente y el nombre reconocido se adjunta al mensaje. Para enseñarle una voz nueva, solo pídeselo (p. ej. «recuerda la voz de mi amigo Alex») y deja que Alex diga unas palabras.",
+      "modelMissing": "A esta instalación le falta el archivo del modelo de reconocimiento de voces, así que el reconocimiento de hablantes no puede funcionar.",
+      "savedTitle": "Voces guardadas",
+      "savedEmpty": "Aún no hay voces guardadas. Las voces se añaden hablando con el compañero: pídele que recuerde una voz, deja que la persona diga unas palabras, y aparecerá aquí.",
+      "nameColumn": "Nombre",
+      "samplesColumn": "Muestras",
+      "forgetTooltip": "Olvidar esta voz",
+      "forgetAria": "Olvidar la voz de {{name}}"
+    }
+  },
+  "appearance": {
+    "themeTitle": "Tema",
+    "light": "Claro",
+    "dark": "Oscuro",
+    "system": "Sistema",
+    "subtitles": {
+      "title": "Subtítulos",
+      "enable": {
+        "label": "Mostrar subtítulos sobre el avatar",
+        "description": "Las respuestas aparecen como subtítulos en la parte inferior de la vista del avatar: en la pantalla principal y en la ventana del compañero. Solo se muestra la última respuesta; el texto largo se desvanece por arriba."
+      },
+      "fontSize": "Tamaño de fuente",
+      "fontColor": "Color de fuente",
+      "autoHide": {
+        "label": "Ocultar subtítulos tras la respuesta",
+        "description": "Si está activado, los subtítulos se desvanecen tras el retraso configurado abajo cuando termina una respuesta. Si está desactivado, la última respuesta permanece en pantalla hasta la siguiente."
+      },
+      "hideDelay": "Retraso de ocultación (segundos)"
+    }
+  },
+  "privacy": {
+    "title": "Estadísticas de uso",
+    "analytics": {
+      "label": "Enviar estadísticas de uso anónimas",
+      "description": "Nos ayuda a ver cuántas personas usan la aplicación y con qué frecuencia se abre. Solo se envían la versión de la aplicación, el sistema operativo y el idioma de la interfaz, vinculados a un identificador aleatorio."
+    }
+  },
+  "tools": {
+    "title": "Herramientas integradas",
+    "hint": "Elige qué herramientas integradas puede usar el compañero. Funciona con modelos que admiten herramientas (function calling).",
+    "all": {
+      "label": "Usar herramientas integradas",
+      "description": "Si lo desactivas, el compañero solo usa las herramientas de los conectores. Tu selección de abajo se conserva."
+    },
+    "columns": {
+      "tool": "Herramienta",
+      "risk": "Riesgo",
+      "description": "Qué hace",
+      "enabled": "Activa"
+    },
+    "groups": {
+      "screen": "Pantalla",
+      "web": "Web",
+      "files-read": "Lectura de archivos",
+      "files-write": "Cambios en archivos",
+      "apps": "Aplicaciones y enlaces",
+      "memory": "Memoria",
+      "time": "Hora y planificación",
+      "system": "Portapapeles y sistema",
+      "messengers": "Archivos en mensajería y API",
+      "other": "Otras"
+    },
+    "items": {
+      "take_screenshot": "Hace una captura de pantalla para ver qué hay en ella.",
+      "web_search": "Busca información actual en internet.",
+      "web_fetch": "Abre una página web y lee su texto.",
+      "download_file": "Descarga un archivo desde un enlace a una carpeta permitida.",
+      "read_file": "Lee archivos de texto y documentos: PDF, Word, Excel y más.",
+      "list_dir": "Muestra el contenido de una carpeta.",
+      "search_files": "Busca archivos por nombre.",
+      "search_in_files": "Busca texto dentro de archivos y documentos.",
+      "read_image": "Mira archivos de imagen.",
+      "write_file": "Crea archivos de texto, los sobrescribe o añade texto al final.",
+      "edit_file": "Cambia una parte de un archivo de texto.",
+      "delete_file": "Mueve archivos a la papelera.",
+      "move_file": "Mueve y renombra archivos y carpetas.",
+      "copy_file": "Copia archivos y carpetas.",
+      "create_folder": "Crea carpetas.",
+      "open_url": "Abre enlaces en el navegador.",
+      "open_path": "Abre archivos y carpetas con su aplicación predeterminada.",
+      "open_app": "Abre aplicaciones por su nombre.",
+      "show_in_folder": "Muestra un archivo o una carpeta en el gestor de archivos.",
+      "remember": "Guarda datos en la memoria a largo plazo.",
+      "recall": "Busca en la memoria a largo plazo.",
+      "update_user": "Actualiza los datos sobre ti (USER.md).",
+      "get_time": "Consulta la fecha y la hora actuales.",
+      "set_reminder": "Programa recordatorios únicos.",
+      "schedule_task": "Programa tareas para más tarde o de forma periódica.",
+      "list_scheduled": "Muestra los recordatorios y tareas programados.",
+      "wait": "Hace una pausa de hasta 30 segundos antes del siguiente paso.",
+      "clipboard_read": "Lee el portapapeles.",
+      "clipboard_write": "Copia texto al portapapeles.",
+      "system_info": "Consulta el sistema operativo, la memoria y el espacio libre en disco.",
+      "save_attachment": "Guarda archivos recibidos en apps de mensajería o a través de la API.",
+      "send_file": "Envía archivos a chats de mensajería o de vuelta a través de la API.",
+      "compact_conversation": "Resume una conversación larga para liberar contexto.",
+      "load_skill": "Abre las instrucciones de una habilidad cuando la solicitud coincide con ella."
+    }
+  },
+  "api": {
+    "title": "Acceso por API",
+    "status": {
+      "running": "En marcha",
+      "error": "Error",
+      "stopped": "Detenido"
+    },
+    "enable": {
+      "label": "Activar el servidor API",
+      "description": "Permite que herramientas y scripts externos hablen con el compañero por HTTP: envía por POST un mensaje (con archivos opcionales) al endpoint de abajo y se tratará como un turno normal."
+    },
+    "startError": "El servidor no pudo iniciarse: {{error}}",
+    "portLabel": "Puerto",
+    "endpointHint": "El endpoint es <code>POST http://127.0.0.1:{{port}}/v1/message</code>. Envía JSON {message, voice?} o multipart/form-data con archivos adjuntos.",
+    "lan": {
+      "label": "Permitir acceso desde la red local",
+      "description": "Acepta peticiones de otros dispositivos de tu red local (teléfonos, hubs de automatización, otros equipos), no solo de este ordenador."
+    },
+    "lanWarning": "Las peticiones viajan por HTTP plano sin cifrado. Déjalo desactivado salvo que confíes en la red.",
+    "tokenLabel": "Token de acceso",
+    "tokenPlaceholder": "Se genera la primera vez que activas el servidor",
+    "copyToken": "Copiar token",
+    "regenerate": "Regenerar",
+    "exampleLabel": "Ejemplo de petición",
+    "copyExample": "Copiar petición"
+  }
+}

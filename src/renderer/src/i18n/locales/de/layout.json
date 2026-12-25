@@ -1,0 +1,135 @@
+{
+  "appName": "UVI",
+  "appTagline": "KI-Sprachbegleiter",
+  "nav": {
+    "home": "Startseite",
+    "modules": "Module",
+    "avatars": "Avatare",
+    "character": "Charakter",
+    "scheduler": "Planer",
+    "connectors": "Konnektoren",
+    "skills": "Fähigkeiten",
+    "settings": "Einstellungen",
+    "history": "Verlauf"
+  },
+  "profiles": {
+    "switch": "Profil wechseln",
+    "newProfile": "Neues Profil",
+    "renameAria": "Profil umbenennen",
+    "deleteAria": "Profil löschen",
+    "switchFailed": "Profil konnte nicht gewechselt werden: {{error}}",
+    "nameLabel": "Name",
+    "nameRequired": "Gib einen Namen ein",
+    "nameTaken": "Ein Profil mit diesem Namen gibt es schon",
+    "create": {
+      "title": "Neues Profil",
+      "source": "Ausgangspunkt",
+      "sourceDefault": "Standardvorlage",
+      "sourceDefaultHint": "Uvi wie bei der ersten Installation: ursprüngliche Persönlichkeit und Einstellungen. KI-Anbieter werden neu eingerichtet.",
+      "sourceCopy": "Kopie eines Profils",
+      "sourceCopyHint": "Einstellungen, Persönlichkeit, Über mich und Gedächtnis. Der Chatverlauf beginnt neu.",
+      "copyFrom": "Zu kopierendes Profil",
+      "submit": "Erstellen",
+      "failed": "Profil konnte nicht erstellt werden: {{error}}"
+    },
+    "rename": {
+      "title": "Profil umbenennen",
+      "failed": "Profil konnte nicht umbenannt werden: {{error}}"
+    },
+    "delete": {
+      "title": "Profil löschen",
+      "body": "Profil <b>{{name}}</b> löschen? Das Profil wird samt Persönlichkeit, Gedächtnis und Chatverlauf in den Papierkorb verschoben.",
+      "failed": "Profil konnte nicht gelöscht werden: {{error}}"
+    }
+  },
+  "companion": {
+    "settingsButton": "Companion-Einstellungen",
+    "run": "Companion starten",
+    "stop": "Companion stoppen"
+  },
+  "companionSettings": {
+    "title": "Companion-Einstellungen",
+    "animation": "Avatar-Animation",
+    "animationHint": "Gilt für die Startseite und das Begleiterfenster.",
+    "speechGestures": "Gesten beim Sprechen",
+    "gestureError": {
+      "load": "Das Gestenmodell konnte nicht geladen werden.",
+      "compute": "Die Gesten konnten nicht berechnet werden.",
+      "stopped": "Der Prozess für Gesten wurde beendet."
+    },
+    "retryGestures": "Gesten erneut starten",
+    "idleAnimations": "Bewegungen im Leerlauf",
+    "idleFolderHint": "Lege .vrma-Dateien in diesem gemeinsamen Ordner ab. Im Leerlauf spielt dein Avatar sie in zufälliger Reihenfolge ab.",
+    "openIdleFolder": "Animationsordner öffnen",
+    "idleFolderError": "Der Animationsordner konnte nicht geöffnet werden.",
+    "animationError": "Die Animationseinstellungen konnten nicht geladen oder gespeichert werden.",
+    "resizable": "Fenstergröße änderbar",
+    "resizableHint": "Zieh an einem Rand oder einer Ecke. Die Größe bleibt gespeichert; „Größe zurücksetzen“ stellt die Größe von der Startseite wieder her.",
+    "resetSize": "Größe zurücksetzen",
+    "showCorners": "Fensterecken anzeigen",
+    "clickThrough": "Klicks durchlassen",
+    "clickThroughHint": "Klicks gehen durch den Avatar. Du kannst das Fenster weder verschieben noch seine Größe ändern.",
+    "interactionReplies": "Auf Interaktionen mit dem Avatar reagieren",
+    "interactionRepliesHint": "Dein Begleiter kann reagieren, wenn du ihn an der Hand oder am Fuß ziehst oder über den Desktop bewegst.",
+    "shortcut": "Tastenkürzel",
+    "shortcutHint": "Drück es in jeder App: Der Companion hört sich einen Satz an und antwortet. Funktioniert, solange der Companion läuft.",
+    "recording": "Drücke ein Tastenkürzel… (Esc zum Abbrechen)",
+    "notSet": "nicht festgelegt",
+    "saveShortcut": "Tastenkürzel speichern",
+    "changeShortcut": "Tastenkürzel ändern",
+    "recordingHint": "Keine Reaktion? Das Kürzel ist vom System oder einer anderen App belegt. Probier ein anderes.",
+    "savedAlert": "Tastenkürzel gespeichert",
+    "failedAlert": "Dieses Tastenkürzel ist vom System oder einer anderen App belegt. Wähle ein anderes."
+  },
+  "chatWindow": {
+    "open": "Chatfenster öffnen"
+  },
+  "tray": {
+    "show": "{{app}} anzeigen",
+    "openChat": "Chat öffnen",
+    "closeCompanion": "Companion schließen",
+    "standUp": "Aufstehen",
+    "resizable": "Fenstergröße änderbar",
+    "resetSize": "Größe zurücksetzen",
+    "showCorners": "Fensterecken anzeigen",
+    "clickThrough": "Klicks durch den Companion lassen",
+    "restartUpdate": "Neu starten, um das Update anzuwenden",
+    "mic": "Mikrofon",
+    "mute": "Stimme stummschalten",
+    "ptt": "Drücken zum Sprechen",
+    "always": "Dauerhaft zuhören",
+    "about": "Über {{app}}",
+    "aboutVersion": "Version",
+    "aboutWebsite": "Website",
+    "aboutClose": "Schließen",
+    "quit": "Beenden"
+  },
+  "appMenu": {
+    "about": "Über {{app}}",
+    "services": "Dienste",
+    "hide": "{{app}} ausblenden",
+    "hideOthers": "Andere ausblenden",
+    "unhide": "Alle einblenden",
+    "quit": "{{app}} beenden",
+    "edit": "Bearbeiten",
+    "undo": "Widerrufen",
+    "redo": "Wiederholen",
+    "cut": "Ausschneiden",
+    "copy": "Kopieren",
+    "paste": "Einsetzen",
+    "selectAll": "Alles auswählen",
+    "window": "Fenster",
+    "minimize": "Minimieren",
+    "zoom": "Zoomen",
+    "close": "Schließen",
+    "front": "Alle nach vorne bringen",
+    "help": "Hilfe",
+    "documentation": "Dokumentation"
+  },
+  "updates": {
+    "title": "Update bereit",
+    "restartNow": "Neu starten",
+    "download": "Herunterladen",
+    "quitInstall": "Installieren"
+  }
+}

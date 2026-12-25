@@ -1,0 +1,43 @@
+{
+  "title": "アバター",
+  "tabs": {
+    "added": "追加済み",
+    "explore": "カタログ"
+  },
+  "added": {
+    "upload": "アバターをアップロード",
+    "empty": "アバターはまだありません。.vrm モデルをアップロードするか、カタログから入手してください。",
+    "generatingPreview": "プレビューを生成中…",
+    "inUse": "使用中",
+    "default": "デフォルト",
+    "use": "このアバターを使う",
+    "deleteAria": "アバターを削除",
+    "importError": "アバターをインポートできませんでした。ファイルが有効な .vrm モデルか確認してください。",
+    "rejectError": "ファイルが拒否されました。対応しているのは 200 MB までの .vrm モデルのみです。",
+    "dropTitle": ".vrm ファイルをここにドラッグするか、クリックして選択",
+    "dropHint": "VRoid Studio / VRoid Hub / Booth Pm の VRM アバターに対応しています。プレビューは自動で生成されます。",
+    "deleteTitle": "アバターを削除",
+    "deleteConfirm": "<b>{{name}}</b> を削除しますか？モデルはライブラリから削除され、元に戻せません。",
+    "deleteInUse": "アバター <b>{{name}}</b> はほかのプロフィールで選択されています: {{profiles}}。削除するには、先にそちらで別のアバターを選んでください。"
+  },
+  "explore": {
+    "empty": "今のところ、カタログに公開中のアバターはありません。",
+    "noPreview": "プレビューなし",
+    "download": "ダウンロード",
+    "downloaded": "ダウンロード済み"
+  },
+  "details": {
+    "openAria": "{{name}} の詳細を表示",
+    "author": "作者",
+    "license": "ライセンス",
+    "redistribution": "再配布",
+    "modification": "改変",
+    "credit": "クレジット表記",
+    "commercial": "商用利用",
+    "allowed": "許可",
+    "notAllowed": "禁止",
+    "required": "必要",
+    "notRequired": "不要",
+    "personalOnly": "個人のみ"
+  }
+}

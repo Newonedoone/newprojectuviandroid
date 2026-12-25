@@ -1,0 +1,43 @@
+{
+  "title": "形象",
+  "tabs": {
+    "added": "已添加",
+    "explore": "目录"
+  },
+  "added": {
+    "upload": "上传形象",
+    "empty": "还没有形象。上传一个 .vrm 模型，或到“目录”下载一个。",
+    "generatingPreview": "正在生成预览…",
+    "inUse": "使用中",
+    "default": "默认",
+    "use": "使用此形象",
+    "deleteAria": "删除形象",
+    "importError": "导入形象失败。请确认文件是有效的 .vrm 模型。",
+    "rejectError": "文件被拒绝。仅支持不超过 200 MB 的 .vrm 模型。",
+    "dropTitle": "把 .vrm 文件拖到这里，或点击选择",
+    "dropHint": "来自 VRoid Studio / VRoid Hub / Booth Pm 的 VRM 形象。预览会自动生成。",
+    "deleteTitle": "删除形象",
+    "deleteConfirm": "确定删除 <b>{{name}}</b>？该模型会从你的库中移除，且无法撤销。",
+    "deleteInUse": "形象 <b>{{name}}</b> 正在其他档案中使用：{{profiles}}。要删除它，请先在这些档案中选择其他形象。"
+  },
+  "explore": {
+    "empty": "目录里暂时没有可用的形象。",
+    "noPreview": "暂无预览",
+    "download": "下载",
+    "downloaded": "已下载"
+  },
+  "details": {
+    "openAria": "查看 {{name}} 的详情",
+    "author": "作者",
+    "license": "许可协议",
+    "redistribution": "再分发",
+    "modification": "修改",
+    "credit": "署名",
+    "commercial": "商业用途",
+    "allowed": "允许",
+    "notAllowed": "禁止",
+    "required": "必须",
+    "notRequired": "无需",
+    "personalOnly": "仅限个人"
+  }
+}

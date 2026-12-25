@@ -1,0 +1,15 @@
+{
+  "title": "Ajustes del personaje",
+  "tabs": {
+    "agent": "Personalidad",
+    "me": "Sobre mí",
+    "memory": "Memoria"
+  },
+  "editor": {
+    "loadError": "No se pudo cargar el documento: {{error}}",
+    "saveError": "No se pudo guardar el documento: {{error}}",
+    "preview": "Vista previa",
+    "edit": "Editar",
+    "sourceAria": "Código Markdown"
+  }
+}

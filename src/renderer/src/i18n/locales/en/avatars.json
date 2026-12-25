@@ -1,0 +1,43 @@
+{
+  "title": "Avatars",
+  "tabs": {
+    "added": "Added",
+    "explore": "Explore"
+  },
+  "added": {
+    "upload": "Upload avatar",
+    "empty": "No avatars yet. Upload a .vrm model or get one from the Marketplace.",
+    "generatingPreview": "Generating preview…",
+    "inUse": "In use",
+    "default": "Default",
+    "use": "Use this avatar",
+    "deleteAria": "Delete avatar",
+    "importError": "Failed to import avatar. Make sure the file is a valid .vrm model.",
+    "rejectError": "File rejected. Only .vrm models up to 200 MB are supported.",
+    "dropTitle": "Drag a .vrm file here or click to select",
+    "dropHint": "VRM avatars from VRoid Studio / VRoid Hub / Booth Pm. Preview is generated automatically.",
+    "deleteTitle": "Delete avatar",
+    "deleteConfirm": "Delete <b>{{name}}</b>? This removes the model from your library and cannot be undone.",
+    "deleteInUse": "The avatar <b>{{name}}</b> is selected in other profiles: {{profiles}}. To delete it, choose another avatar there first."
+  },
+  "explore": {
+    "empty": "No avatars available in the marketplace right now.",
+    "noPreview": "No preview",
+    "download": "Download",
+    "downloaded": "Downloaded"
+  },
+  "details": {
+    "openAria": "Show details for {{name}}",
+    "author": "Author",
+    "license": "License",
+    "redistribution": "Redistribution",
+    "modification": "Modification",
+    "credit": "Credit",
+    "commercial": "Commercial use",
+    "allowed": "Allowed",
+    "notAllowed": "Not allowed",
+    "required": "Required",
+    "notRequired": "Not required",
+    "personalOnly": "Personal only"
+  }
+}

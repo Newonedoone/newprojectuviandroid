@@ -1,0 +1,55 @@
+{
+  "title": "技能",
+  "tabs": {
+    "added": "已添加",
+    "explore": "目录"
+  },
+  "added": {
+    "create": "创建技能",
+    "upload": "上传技能",
+    "empty": "还没有技能。自己创建一个、上传一个，或到“目录”标签页下载。",
+    "deleteTitle": "删除技能",
+    "deleteConfirm": "确定删除 <b>{{name}}</b>？技能文件夹及其所有文件都会被移除，且无法撤销。",
+    "deleteInUse": "技能 <b>{{name}}</b> 在其他档案中已启用：{{profiles}}。要删除它，请先在这些档案中停用。"
+  },
+  "card": {
+    "scriptsBadge": "包含脚本",
+    "scriptsTooltip": "附带的脚本只会保存，绝不会被执行",
+    "enable": "启用",
+    "disable": "停用",
+    "toggleAria": "切换技能",
+    "edit": "编辑技能",
+    "delete": "删除技能"
+  },
+  "explore": {
+    "empty": "目录里暂时没有可用的技能。",
+    "download": "下载",
+    "downloaded": "已下载"
+  },
+  "upload": {
+    "nameLabel": "名称",
+    "nameDescription": "可选，覆盖技能的显示名称。若文件没有 frontmatter 则必填。",
+    "namePlaceholder": "我的技能",
+    "descriptionLabel": "描述",
+    "descriptionDescription": "可选，覆盖 SKILL.md 中的描述。",
+    "descriptionPlaceholder": "这个技能做什么、什么时候用",
+    "rejectError": "文件被拒绝。仅支持不超过 30 MB 的 .zip 压缩包或 SKILL.md。",
+    "dropTitle": "把技能拖到这里，或点击选择",
+    "dropHint": "技能文件夹的 .zip（Agent Skills 格式）或单个 SKILL.md。附带的脚本只会保存，绝不会被执行。"
+  },
+  "editor": {
+    "createTitle": "创建技能",
+    "editTitle": "编辑技能",
+    "back": "返回",
+    "nameLabel": "名称",
+    "namePlaceholder": "我的技能",
+    "nameHintEdit": "卡片上的显示名称；技能 id“{{id}}”保持不变。",
+    "nameHintCreate": "技能 id（文件夹名）将由此名称生成。",
+    "descriptionLabel": "描述",
+    "descriptionPlaceholder": "这个技能做什么、什么时候用。挑选技能时就看这段文字。",
+    "bodyLabel": "使用说明（SKILL.md）",
+    "preview": "预览",
+    "edit": "编辑",
+    "sourceAria": "Markdown 源码"
+  }
+}

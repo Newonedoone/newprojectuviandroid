@@ -1,0 +1,20 @@
+const { chmodSync, copyFileSync, renameSync } = require('node:fs');
+const { join } = require('node:path');
+const pruneOnnxruntime = require('./prune-onnxruntime.cjs');
+const packageStdio = require('./mcp-stdio.cjs');
+const packageSeatHelper = require('./seat-helper.cjs');
+
+// Общая точка входа deb и AppImage. Выбор Ozone происходит до main.
+function installLinuxLauncher(context) {
+  const launcher = join(context.appOutDir, context.packager.executableName);
+  renameSync(launcher, launcher + '-bin');
+  copyFileSync(join(__dirname, 'linux-launcher.sh'), launcher);
+  chmodSync(launcher, 0o755);
+}
+
+module.exports = async function afterPack(context) {
+  await pruneOnnxruntime(context);
+  packageStdio(context);
+  packageSeatHelper(context);
+  if (context.electronPlatformName === 'linux') installLinuxLauncher(context);
+};

@@ -1,0 +1,26 @@
+{
+  "pipeline": {
+    "module": {
+      "stt": "Reconocimiento de voz (STT)",
+      "llm": "LLM",
+      "tts": "Síntesis de voz (TTS)"
+    },
+    "notConfiguredTitle": "El módulo «{{module}}» no está configurado",
+    "disabledTitle": "El módulo «{{module}}» está desactivado",
+    "errorTitle": "Error del módulo «{{module}}»",
+    "notConfigured": {
+      "stt": "Para hablar por voz hace falta un proveedor de voz a texto que te escuche.",
+      "llm": "Para responder hace falta un proveedor LLM.",
+      "tts": "Para decir las respuestas en voz alta hace falta un proveedor de texto a voz."
+    },
+    "disabled": {
+      "stt": "El módulo de reconocimiento de voz está desactivado: ahora mismo tu voz no se escucha.",
+      "llm": "El módulo LLM está desactivado: ahora mismo no hay respuestas.",
+      "tts": "El módulo de síntesis de voz está desactivado: ahora mismo las respuestas no se dicen en voz alta."
+    },
+    "pickProvider": "Elige un proveedor en la sección Módulos para continuar.",
+    "turnOnQuestion": "¿Quieres activarlo de nuevo?",
+    "turnOn": "Activar",
+    "openModules": "Abrir Módulos"
+  }
+}

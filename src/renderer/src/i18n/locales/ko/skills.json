@@ -1,0 +1,55 @@
+{
+  "title": "스킬",
+  "tabs": {
+    "added": "추가됨",
+    "explore": "카탈로그"
+  },
+  "added": {
+    "create": "스킬 만들기",
+    "upload": "스킬 업로드",
+    "empty": "아직 스킬이 없어요. 직접 만들거나, 업로드하거나, 카탈로그 탭에서 받아 보세요.",
+    "deleteTitle": "스킬 삭제",
+    "deleteConfirm": "<b>{{name}}</b>을(를) 삭제할까요? 스킬 폴더가 모든 파일과 함께 제거되며 되돌릴 수 없어요.",
+    "deleteInUse": "<b>{{name}}</b> 스킬은 다른 프로필에서 켜져 있어요: {{profiles}}. 삭제하려면 그 프로필에서 꺼 주세요."
+  },
+  "card": {
+    "scriptsBadge": "스크립트 포함",
+    "scriptsTooltip": "포함된 스크립트는 보관만 되고 절대 실행되지 않아요",
+    "enable": "켜기",
+    "disable": "끄기",
+    "toggleAria": "스킬 켜기/끄기",
+    "edit": "스킬 편집",
+    "delete": "스킬 삭제"
+  },
+  "explore": {
+    "empty": "지금은 카탈로그에 받을 수 있는 스킬이 없어요.",
+    "download": "다운로드",
+    "downloaded": "다운로드됨"
+  },
+  "upload": {
+    "nameLabel": "이름",
+    "nameDescription": "선택 사항 — 스킬의 표시 이름을 덮어써요. 파일에 frontmatter가 없으면 필수예요.",
+    "namePlaceholder": "내 스킬",
+    "descriptionLabel": "설명",
+    "descriptionDescription": "선택 사항 — SKILL.md의 설명을 덮어써요.",
+    "descriptionPlaceholder": "스킬이 하는 일과 사용하는 상황",
+    "rejectError": "파일이 거부되었어요. 30MB 이하의 .zip 아카이브 또는 SKILL.md만 지원해요.",
+    "dropTitle": "스킬을 여기에 끌어다 놓거나 클릭해서 선택하세요",
+    "dropHint": "스킬 폴더의 .zip(Agent Skills 형식) 또는 단일 SKILL.md예요. 포함된 스크립트는 보관만 되고 절대 실행되지 않아요."
+  },
+  "editor": {
+    "createTitle": "스킬 만들기",
+    "editTitle": "스킬 편집",
+    "back": "뒤로",
+    "nameLabel": "이름",
+    "namePlaceholder": "내 스킬",
+    "nameHintEdit": "카드에 표시되는 이름이에요. 스킬 ID ‘{{id}}’는 바뀌지 않아요.",
+    "nameHintCreate": "이 이름으로 스킬 ID(폴더 이름)가 생성돼요.",
+    "descriptionLabel": "설명",
+    "descriptionPlaceholder": "스킬이 하는 일과 사용하는 상황: 이 텍스트를 보고 스킬이 선택돼요.",
+    "bodyLabel": "지침 (SKILL.md)",
+    "preview": "미리보기",
+    "edit": "편집",
+    "sourceAria": "Markdown 원본"
+  }
+}

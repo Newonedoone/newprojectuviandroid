@@ -1,0 +1,135 @@
+{
+  "appName": "UVI",
+  "appTagline": "AI voice companion",
+  "nav": {
+    "home": "Home",
+    "modules": "Modules",
+    "avatars": "Avatars",
+    "character": "Character",
+    "scheduler": "Scheduler",
+    "connectors": "Connectors",
+    "skills": "Skills",
+    "settings": "Settings",
+    "history": "History"
+  },
+  "profiles": {
+    "switch": "Switch profile",
+    "newProfile": "New profile",
+    "renameAria": "Rename profile",
+    "deleteAria": "Delete profile",
+    "switchFailed": "Couldn't switch the profile: {{error}}",
+    "nameLabel": "Name",
+    "nameRequired": "Enter a name",
+    "nameTaken": "A profile with this name already exists",
+    "create": {
+      "title": "New profile",
+      "source": "Start from",
+      "sourceDefault": "Default template",
+      "sourceDefaultHint": "Uvi as on first install: the original personality and settings. AI providers are set up from scratch.",
+      "sourceCopy": "Copy of a profile",
+      "sourceCopyHint": "Settings, Personality, About Me and Memory. Chat history starts fresh.",
+      "copyFrom": "Profile to copy",
+      "submit": "Create",
+      "failed": "Couldn't create the profile: {{error}}"
+    },
+    "rename": {
+      "title": "Rename profile",
+      "failed": "Couldn't rename the profile: {{error}}"
+    },
+    "delete": {
+      "title": "Delete profile",
+      "body": "Delete the profile <b>{{name}}</b>? The profile, along with its personality, memory and chat history, will be moved to the Trash.",
+      "failed": "Couldn't delete the profile: {{error}}"
+    }
+  },
+  "companion": {
+    "settingsButton": "Companion Settings",
+    "run": "Run Companion",
+    "stop": "Stop Companion"
+  },
+  "companionSettings": {
+    "title": "Companion Settings",
+    "animation": "Avatar animation",
+    "animationHint": "Applies on Home and in the companion window.",
+    "speechGestures": "Speech gestures",
+    "gestureError": {
+      "load": "Could not load the gesture model.",
+      "compute": "Could not calculate speech gestures.",
+      "stopped": "The gesture process stopped."
+    },
+    "retryGestures": "Retry speech gestures",
+    "idleAnimations": "Idle animations",
+    "idleFolderHint": "Add .vrma files to this shared folder to play them at random when your avatar is idle.",
+    "openIdleFolder": "Open idle folder",
+    "idleFolderError": "Could not open the idle folder.",
+    "animationError": "Could not load or save animation settings.",
+    "resizable": "Resizable window",
+    "resizableHint": "Drag an edge or corner. The size is remembered; Reset size brings back the size from Home.",
+    "resetSize": "Reset size",
+    "showCorners": "Show window corners",
+    "clickThrough": "Click-through",
+    "clickThroughHint": "Clicks pass through the avatar. You can’t drag or resize the window.",
+    "interactionReplies": "Respond to avatar interactions",
+    "interactionRepliesHint": "Your companion may respond when you pull their hand or foot or drag them across the desktop.",
+    "shortcut": "Shortcut",
+    "shortcutHint": "Press it in any app: the companion listens to one phrase and replies. Works while the companion is running.",
+    "recording": "Press a shortcut… (Esc to cancel)",
+    "notSet": "not set",
+    "saveShortcut": "Save shortcut",
+    "changeShortcut": "Change shortcut",
+    "recordingHint": "No reaction? The shortcut is taken by the system or another app. Try another one.",
+    "savedAlert": "Shortcut saved",
+    "failedAlert": "This shortcut is taken by the system or another app. Choose another one."
+  },
+  "chatWindow": {
+    "open": "Open chat window"
+  },
+  "tray": {
+    "show": "Show {{app}}",
+    "openChat": "Open Chat",
+    "closeCompanion": "Close companion",
+    "standUp": "Stand up",
+    "resizable": "Resizable window",
+    "resetSize": "Reset size",
+    "showCorners": "Show window corners",
+    "clickThrough": "Companion click-through",
+    "restartUpdate": "Restart to apply update",
+    "mic": "Microphone",
+    "mute": "Mute voice",
+    "ptt": "Push to talk",
+    "always": "Always listening",
+    "about": "About {{app}}",
+    "aboutVersion": "Version",
+    "aboutWebsite": "Website",
+    "aboutClose": "Close",
+    "quit": "Quit"
+  },
+  "appMenu": {
+    "about": "About {{app}}",
+    "services": "Services",
+    "hide": "Hide {{app}}",
+    "hideOthers": "Hide Others",
+    "unhide": "Show All",
+    "quit": "Quit {{app}}",
+    "edit": "Edit",
+    "undo": "Undo",
+    "redo": "Redo",
+    "cut": "Cut",
+    "copy": "Copy",
+    "paste": "Paste",
+    "selectAll": "Select All",
+    "window": "Window",
+    "minimize": "Minimize",
+    "zoom": "Zoom",
+    "close": "Close",
+    "front": "Bring All to Front",
+    "help": "Help",
+    "documentation": "Documentation"
+  },
+  "updates": {
+    "title": "Update ready",
+    "restartNow": "Restart",
+    "download": "Download",
+    "quitInstall": "Install"
+  }
+}

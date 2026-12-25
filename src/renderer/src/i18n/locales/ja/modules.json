@@ -1,0 +1,201 @@
+{
+  "title": "モジュール",
+  "subtitle": "聴覚・思考・声・Web アクセスを支える AI プロバイダーを設定します。",
+  "setupAssistant": "セットアップアシスタント",
+  "notConfigured": "未設定",
+  "moduleSwitchAria": "{{module}}のオン／オフ",
+  "meta": {
+    "stt": {
+      "title": "音声認識",
+      "tech": "音声からテキストへ（STT）",
+      "description": "あなたの声をテキストに変換します：話した言葉がそのまま会話のメッセージになります。"
+    },
+    "llm": {
+      "title": "言語モデル",
+      "tech": "言語モデル（LLM）",
+      "description": "考えて、どう答えるかを決めます。必須のモジュールです。"
+    },
+    "tts": {
+      "title": "音声合成",
+      "tech": "テキストから音声へ（TTS）",
+      "description": "答えを声に出して話します：アバターはこの声で話します。"
+    }
+  },
+  "searchMeta": {
+    "title": "Web 検索",
+    "tech": "検索エンジン",
+    "description": "Web を検索してページを読み、答えを新鮮で最新の内容に保ちます。"
+  },
+  "detail": {
+    "back": "戻る",
+    "backToModules": "モジュール一覧へ",
+    "unknown": "不明なモジュールです。",
+    "providerType": "プロバイダー",
+    "freeTier": "{{name}}（無料枠）",
+    "noActive": "アクティブなプロバイダーがありません：「これを使う」で選択するまで、このモジュールは動作しません。",
+    "empty": "プロバイダーはまだありません。上でプロバイダーを選び、「追加」をクリックしてください。",
+    "addTitle": "{{kind}} プロバイダーを追加",
+    "editTitle": "{{kind}} プロバイダーを編集",
+    "deleteTitle": "プロバイダーを削除",
+    "deleteConfirm": "プロバイダー「{{name}}」を削除しますか？元に戻せません。"
+  },
+  "card": {
+    "inUse": "使用中",
+    "useThis": "これを使う",
+    "delete": "削除",
+    "deleteAria": "プロバイダーを削除",
+    "toolsBadge": "ツール",
+    "toolsTooltip": "ツール（function calling）対応",
+    "visionBadge": "ビジョン",
+    "visionTooltip": "ビジョン（マルチモーダル）対応",
+    "detailVoice": "声: {{voice}}",
+    "detailLang": "言語: {{lang}}"
+  },
+  "search": {
+    "subtitle": "Web を検索してページを読みます",
+    "noActive": "プロバイダーが未選択です：「これを使う」で選択するまで、Web 検索は動作しません。",
+    "empty": "プロバイダーはまだありません。上でプロバイダーを選んで「追加」、続けて「これを使う」で Web 検索を有効にしてください。"
+  },
+  "form": {
+    "name": "名前",
+    "apiKey": "API キー",
+    "model": "モデル",
+    "voiceModel": "音声モデル",
+    "baseUrl": "Base URL",
+    "instanceUrl": "インスタンス URL",
+    "plan": "プラン",
+    "namePlaceholder": "マイ {{brand}}",
+    "namePlaceholderGeneric": "マイプロバイダー",
+    "namePlaceholderLocal": "マイローカルサーバー",
+    "namePlaceholderLocalOllama": "マイローカル Ollama",
+    "suggested": "おすすめ",
+    "allModels": "すべてのモデル",
+    "allVoices": "すべての声",
+    "formats": {
+      "pcm": "PCM（生ストリーム、低遅延）",
+      "mp3": "MP3（圧縮）",
+      "wav": "WAV",
+      "wavGroq": "WAV（Groq が返す唯一の形式）"
+    },
+    "extras": {
+      "languageLabel": "言語",
+      "languageHint": "任意。空欄で自動検出します（例: en、fr）。",
+      "languagePlaceholder": "自動検出",
+      "voiceLabel": "声",
+      "voicePlaceholder": "声の ID / 名前",
+      "formatLabel": "形式",
+      "formatHint": "再生時にデコードされる音声形式です。",
+      "toolsLabel": "ツール（function calling）対応",
+      "toolsHint": "このモデルでエージェントループ（ツール / アクション）を有効にします。function calling 非対応のモデルではオフにしてください。返答は通常のテキストのみになります。",
+      "visionLabel": "ビジョン（マルチモーダル）対応",
+      "visionHint": "このモデルで画面のビジョンと画像認識を有効にします。画像を受け付けないモデルではオフにしてください。"
+    },
+    "hints": {
+      "local": {
+        "baseUrl": {
+          "stt": "/audio/transcriptions を公開する OpenAI 互換サーバー、例: speaches（faster-whisper）、whisper.cpp server、LocalAI。",
+          "llm": "/chat/completions を公開する OpenAI 互換サーバー、例: llama.cpp server、vLLM、LocalAI。",
+          "tts": "/audio/speech を公開する OpenAI 互換サーバー、例: Kokoro-FastAPI、openedai-speech、LocalAI。"
+        },
+        "apiKey": "任意 — ローカルサーバーが要求する場合のみ。"
+      },
+      "elevenlabs": {
+        "modelStt": "文字起こし用の ElevenLabs model_id（scribe ファミリー）。",
+        "modelTts": "音声合成用の ElevenLabs model_id（eleven ファミリー）。",
+        "voice": "あなたの ElevenLabs ライブラリの声（API キーが必要）。"
+      },
+      "groq": {
+        "apiKey": "console.groq.com/keys で取得できます（無料プランあり）。"
+      },
+      "ollamaCloud": {
+        "apiKey": "ollama.com/settings/keys で取得できます。ローカルインストールは不要です。",
+        "model": "クラウドカタログのモデル ID（-cloud サフィックスなし）。"
+      },
+      "opencode": {
+        "apiKey": "opencode.ai/auth でサインインし、コンソールからキーを取得してください。"
+      },
+      "ollamaLmstudio": {
+        "baseUrl": "Ollama: {{ollama}} · LM Studio: {{lmstudio}}",
+        "model": "ローカルサーバーにインストール済みのモデル。"
+      },
+      "mistral": {
+        "apiKey": "console.mistral.ai/api-keys、先に Billing でプランを有効化してください（無料の Experiment プランで可）。",
+        "modelStt": "Voxtral の文字起こしモデル（voxtral ファミリー）。",
+        "modelLlm": "チャットモデル（mistral-*-latest エイリアスは常に最新です）。"
+      },
+      "deepseek": {
+        "apiKey": "platform.deepseek.com/api_keys、先に残高をチャージしてください（無料枠はありません）。"
+      },
+      "zai": {
+        "apiKey": "z.ai/manage-apikey/apikey-list（bigmodel.cn ではなく国際版 z.ai アカウント）。Flash モデルは無料です。"
+      },
+      "cerebras": {
+        "apiKey": "cloud.cerebras.ai で取得できます。",
+        "model": "カタログは小さく、入れ替わりも頻繁です。記憶よりライブの一覧を信頼してください。"
+      },
+      "nvidia": {
+        "apiKey": "build.nvidia.com、登録時に無料の推論クレジット、カード不要。無料枠は遅いことがあります（キュー待ち）。",
+        "model": "ベンダー接頭辞付きの ID（meta/…、nvidia/…）。"
+      },
+      "together": {
+        "apiKey": "together.ai コンソール → API keys。",
+        "modelStt": "文字起こしモデル（whisper / parakeet ファミリー）。",
+        "modelLlm": "HF 形式の ID、大文字と小文字を区別します。"
+      },
+      "fireworks": {
+        "apiKey": "fireworks.ai コンソール → API keys。",
+        "model": "accounts/fireworks/models/ 接頭辞付きの完全な ID。"
+      },
+      "moonshot": {
+        "apiKey": "platform.moonshot.ai（.cn プラットフォームではなく国際版アカウント）。"
+      },
+      "minimax": {
+        "apiKey": "minimax.io コンソール（国際版プラットフォーム）。",
+        "model": "大文字と小文字を区別する ID（MiniMax-M3）。"
+      },
+      "deepgram": {
+        "apiKey": "console.deepgram.com → API Keys。",
+        "modelStt": "Deepgram モデル（nova ファミリー、nova-3 推奨）。",
+        "modelTts": "Aura 音声モデル：モデルがそのまま声です（aura-2-*）。",
+        "language": "任意。空欄はモデルのデフォルト（en）で、自動検出ではありません。multi はコードスイッチング（nova-3）。"
+      },
+      "xai": {
+        "apiKey": "console.x.ai → API Keys。",
+        "model": "カタログのモデルはすべてマルチモーダル（ビジョン）かつツール対応です。",
+        "voice": "xAI の voice_id（すべての声が多言語対応）。"
+      },
+      "openai": {
+        "apiKey": "platform.openai.com → API keys。",
+        "modelStt": "文字起こしモデル（gpt-4o-*-transcribe、whisper-1）。",
+        "modelTts": "音声合成モデル（gpt-4o-mini-tts、tts-1）。",
+        "modelLlm": "チャットモデル。"
+      },
+      "gemini": {
+        "apiKey": "aistudio.google.com → Get API key。",
+        "model": "Flash モデルは高速・マルチモーダルで、ツールに対応しています。",
+        "voice": "Gemini の声の名前（すべての声が多言語対応）。"
+      },
+      "alibaba": {
+        "apiKey": "Alibaba Cloud Model Studio または qwencloud.com、どちらのコンソールのキーでも使えます。",
+        "modelLlm": "qwen-flash が最速。qwen3.7-plus と qwen3.7-max はより高性能です。",
+        "modelStt": "qwen3-asr-flash：多言語対応で、言語を自動検出します。",
+        "modelTts": "qwen3-tts-flash：多言語対応のストリーミング合成。"
+      },
+      "fishaudio": {
+        "apiKey": "fish.audio/app/api-keys、s2.1-pro-free モデルは無料で使えます。",
+        "modelTts": "s2.1-pro-free は無料（s2.1-pro と同じモデル）。s2-pro と s1 は旧世代です。",
+        "voice": "fish.audio マーケットプレイスの声。「おすすめ」＝あなたの声、「すべての声」＝人気の公開ボイス（API キーが必要）。"
+      }
+    },
+    "searchHints": {
+      "brave": "api-dashboard.search.brave.com で API キーを取得してください",
+      "tavily": "app.tavily.com で API キーを取得してください",
+      "firecrawl": "firecrawl.dev で API キーを取得してください",
+      "searxng": "あなたの SearXNG インスタンスの URL、その設定で JSON 出力を有効にしておく必要があります",
+      "ollama": "ollama.com/settings/keys、Ollama Cloud（LLM）と同じキー",
+      "minimax": "minimax.io プラットフォームの API キー、MiniMax（LLM）と同じキー",
+      "xai": "console.x.ai、xAI（LLM / STT / TTS）と同じキー"
+    },
+    "xaiSearchModel": "検索ループを実行する Grok モデル。トークン課金に加えて、検索呼び出し 1 回につき $0.005 かかります。"
+  }
+}

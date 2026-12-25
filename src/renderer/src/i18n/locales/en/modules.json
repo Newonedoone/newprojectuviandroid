@@ -1,0 +1,201 @@
+{
+  "title": "Modules",
+  "subtitle": "Configure the AI providers behind hearing, mind, voice and web access.",
+  "setupAssistant": "Setup assistant",
+  "notConfigured": "Not configured",
+  "moduleSwitchAria": "Toggle {{module}}",
+  "meta": {
+    "stt": {
+      "title": "Speech Recognition",
+      "tech": "Speech-to-Text (STT)",
+      "description": "Turns your voice into text — spoken words become a message in the conversation."
+    },
+    "llm": {
+      "title": "Language Model",
+      "tech": "Language model (LLM)",
+      "description": "Thinks and decides how to respond — a required module."
+    },
+    "tts": {
+      "title": "Speech Synthesis",
+      "tech": "Text-to-Speech (TTS)",
+      "description": "Speaks the answer out loud — this is the avatar's voice."
+    }
+  },
+  "searchMeta": {
+    "title": "Web Search",
+    "tech": "Search Engine",
+    "description": "Searches the web and reads pages, so answers stay fresh and current."
+  },
+  "detail": {
+    "back": "Back",
+    "backToModules": "Back to modules",
+    "unknown": "Unknown module.",
+    "providerType": "Provider",
+    "freeTier": "{{name}} (free to start)",
+    "noActive": "No active provider — this module is inactive until you pick one with “Use this”.",
+    "empty": "No providers yet. Pick a provider above and click “Add”.",
+    "addTitle": "Add {{kind}} provider",
+    "editTitle": "Edit {{kind}} provider",
+    "deleteTitle": "Delete provider",
+    "deleteConfirm": "Delete provider “{{name}}”? This can’t be undone."
+  },
+  "card": {
+    "inUse": "In use",
+    "useThis": "Use this",
+    "delete": "Delete",
+    "deleteAria": "Delete provider",
+    "toolsBadge": "Tools",
+    "toolsTooltip": "Supports tools (function calling)",
+    "visionBadge": "Vision",
+    "visionTooltip": "Supports vision (multimodal)",
+    "detailVoice": "voice: {{voice}}",
+    "detailLang": "lang: {{lang}}"
+  },
+  "search": {
+    "subtitle": "Searches the web and reads pages",
+    "noActive": "No provider selected — web search is inactive until you pick one with “Use this”.",
+    "empty": "No providers yet. Pick a provider above and click “Add”, then “Use this” to enable web search."
+  },
+  "form": {
+    "name": "Name",
+    "apiKey": "API key",
+    "model": "Model",
+    "voiceModel": "Voice model",
+    "baseUrl": "Base URL",
+    "instanceUrl": "Instance URL",
+    "plan": "Plan",
+    "namePlaceholder": "My {{brand}}",
+    "namePlaceholderGeneric": "My provider",
+    "namePlaceholderLocal": "My local server",
+    "namePlaceholderLocalOllama": "My local Ollama",
+    "suggested": "Suggested",
+    "allModels": "All models",
+    "allVoices": "All voices",
+    "formats": {
+      "pcm": "PCM (raw, lower latency)",
+      "mp3": "MP3 (compressed)",
+      "wav": "WAV",
+      "wavGroq": "WAV (the only format Groq returns)"
+    },
+    "extras": {
+      "languageLabel": "Language",
+      "languageHint": "Optional. Leave empty to auto-detect (e.g. en, fr).",
+      "languagePlaceholder": "auto-detect",
+      "voiceLabel": "Voice",
+      "voicePlaceholder": "Voice id / name",
+      "formatLabel": "Format",
+      "formatHint": "Audio format decoded for playback.",
+      "toolsLabel": "Supports tools (function calling)",
+      "toolsHint": "Enable the agent loop (tools / actions) for this model. Turn off for models without function calling — replies fall back to plain text.",
+      "visionLabel": "Supports vision (multimodal)",
+      "visionHint": "Enable screen vision and image recognition for this model. Turn off for models that don't accept images."
+    },
+    "hints": {
+      "local": {
+        "baseUrl": {
+          "stt": "OpenAI-compatible server exposing /audio/transcriptions — e.g. speaches (faster-whisper), whisper.cpp server, LocalAI.",
+          "llm": "OpenAI-compatible server exposing /chat/completions — e.g. llama.cpp server, vLLM, LocalAI.",
+          "tts": "OpenAI-compatible server exposing /audio/speech — e.g. Kokoro-FastAPI, openedai-speech, LocalAI."
+        },
+        "apiKey": "Optional — only if your local server requires one."
+      },
+      "elevenlabs": {
+        "modelStt": "ElevenLabs model_id for transcription (scribe family).",
+        "modelTts": "ElevenLabs model_id for speech synthesis (eleven family).",
+        "voice": "Voices from your ElevenLabs library (requires API key)."
+      },
+      "groq": {
+        "apiKey": "Get one at console.groq.com/keys (free plan available)."
+      },
+      "ollamaCloud": {
+        "apiKey": "Get one at ollama.com/settings/keys. No local install needed.",
+        "model": "Cloud catalog model id (no -cloud suffix)."
+      },
+      "opencode": {
+        "apiKey": "Sign in at opencode.ai/auth and grab the key from the console."
+      },
+      "ollamaLmstudio": {
+        "baseUrl": "Ollama: {{ollama}} · LM Studio: {{lmstudio}}",
+        "model": "Models installed on the local server."
+      },
+      "mistral": {
+        "apiKey": "console.mistral.ai/api-keys — activate a plan in Billing first (free Experiment plan works).",
+        "modelStt": "Voxtral transcription model (voxtral family).",
+        "modelLlm": "Chat model (mistral-*-latest aliases stay current)."
+      },
+      "deepseek": {
+        "apiKey": "platform.deepseek.com/api_keys — top up the balance first (no free tier)."
+      },
+      "zai": {
+        "apiKey": "z.ai/manage-apikey/apikey-list (international z.ai account, not bigmodel.cn). Flash models are free."
+      },
+      "cerebras": {
+        "apiKey": "Get one at cloud.cerebras.ai.",
+        "model": "Small catalog that rotates often — trust the live list over memory."
+      },
+      "nvidia": {
+        "apiKey": "build.nvidia.com — free inference credits on signup, no card. Free tier can be slow (queued).",
+        "model": "Vendor-prefixed ids (meta/…, nvidia/…)."
+      },
+      "together": {
+        "apiKey": "together.ai console → API keys.",
+        "modelStt": "Transcription model (whisper / parakeet families).",
+        "modelLlm": "HF-style ids, case-sensitive."
+      },
+      "fireworks": {
+        "apiKey": "fireworks.ai console → API keys.",
+        "model": "Full ids with the accounts/fireworks/models/ prefix."
+      },
+      "moonshot": {
+        "apiKey": "platform.moonshot.ai (international account, not the .cn platform)."
+      },
+      "minimax": {
+        "apiKey": "minimax.io console (international platform).",
+        "model": "Case-sensitive ids (MiniMax-M3)."
+      },
+      "deepgram": {
+        "apiKey": "console.deepgram.com → API Keys.",
+        "modelStt": "Deepgram model (nova family; nova-3 recommended).",
+        "modelTts": "Aura voice model — the model IS the voice (aura-2-*).",
+        "language": "Optional. Empty = model default (en), NOT auto-detect; multi = code-switching (nova-3)."
+      },
+      "xai": {
+        "apiKey": "console.x.ai → API Keys.",
+        "model": "All catalog models are multimodal (vision) with tools.",
+        "voice": "xAI voice_id (all voices are multilingual)."
+      },
+      "openai": {
+        "apiKey": "platform.openai.com → API keys.",
+        "modelStt": "Transcription model (gpt-4o-*-transcribe, whisper-1).",
+        "modelTts": "Speech model (gpt-4o-mini-tts, tts-1).",
+        "modelLlm": "Chat model."
+      },
+      "gemini": {
+        "apiKey": "aistudio.google.com → Get API key.",
+        "model": "Flash models are fast, multimodal and support tools.",
+        "voice": "Gemini voice name (all voices are multilingual)."
+      },
+      "alibaba": {
+        "apiKey": "Alibaba Cloud Model Studio or qwencloud.com — keys from either console work.",
+        "modelLlm": "qwen-flash is the fastest; qwen3.7-plus and qwen3.7-max are stronger.",
+        "modelStt": "qwen3-asr-flash — multilingual with automatic language detection.",
+        "modelTts": "qwen3-tts-flash — multilingual streaming synthesis."
+      },
+      "fishaudio": {
+        "apiKey": "fish.audio/app/api-keys — the s2.1-pro-free model is free to use.",
+        "modelTts": "s2.1-pro-free is free (same model as s2.1-pro); s2-pro and s1 are older generations.",
+        "voice": "Voice from the fish.audio marketplace: Suggested = your own voices, All voices = popular public ones (requires API key)."
+      }
+    },
+    "searchHints": {
+      "brave": "Get an API key at api-dashboard.search.brave.com",
+      "tavily": "Get an API key at app.tavily.com",
+      "firecrawl": "Get an API key at firecrawl.dev",
+      "searxng": "URL of your SearXNG instance — JSON output must be enabled in its settings",
+      "ollama": "ollama.com/settings/keys — the same key as Ollama Cloud (LLM)",
+      "minimax": "minimax.io platform API key — the same key as MiniMax (LLM)",
+      "xai": "console.x.ai — the same key as xAI (LLM / STT / TTS)"
+    },
+    "xaiSearchModel": "Grok model that runs the search loop. Billed per token + $0.005 per search call."
+  }
+}

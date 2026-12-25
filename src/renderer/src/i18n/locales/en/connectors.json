@@ -1,0 +1,186 @@
+{
+  "title": "Connectors",
+  "refreshTooltip": "Re-check connections",
+  "refreshAria": "Refresh connectors",
+  "filter": {
+    "all": "All",
+    "connected": "Connected",
+    "preset": "Preset",
+    "custom": "Added"
+  },
+  "addCustom": "Add connector",
+  "empty": "No connectors here yet.",
+  "card": {
+    "connected": "Connected",
+    "connecting": "Connecting…",
+    "error": "Error",
+    "signIn": "Sign in",
+    "unsupported": "Unsupported",
+    "disabled": "Disabled",
+    "custom": "Added",
+    "auth": "auth: {{auth}}",
+    "toolsCount_one": "{{count}} tool",
+    "toolsCount_other": "{{count}} tools",
+    "enable": "Enable",
+    "disable": "Disable",
+    "toggleAria": "Toggle connector",
+    "delete": "Delete connector"
+  },
+  "errors": {
+    "load": "Failed to load connectors: {{error}}",
+    "refresh": "Failed to refresh: {{error}}",
+    "update": "Failed to update connector: {{error}}",
+    "delete": "Failed to delete connector: {{error}}",
+    "nameRequired": "Name is required.",
+    "urlRequired": "URL is required for http/sse.",
+    "credsRequired": "Client ID and secret are required.",
+    "tarballRequired": "Choose a .tgz file for the local package.",
+    "pkgRequired": "npm package is required for stdio.",
+    "connectionFailed": "Connection failed: {{error}}",
+    "signInFailed": "Sign-in failed: {{error}}",
+    "signInTimeout": "Sign-in timed out. Try again."
+  },
+  "form": {
+    "name": "Name",
+    "namePlaceholder": "e.g. My MCP server",
+    "description": "Description",
+    "descriptionPlaceholder": "Optional",
+    "transport": "Transport",
+    "transportHttp": "HTTP (Streamable)",
+    "transportSse": "SSE",
+    "transportStdio": "stdio (npm package)",
+    "authentication": "Authentication",
+    "authNone": "None",
+    "authApiKey": "API key",
+    "authOauth": "OAuth",
+    "packageSource": "Package source",
+    "pkgNpm": "npm registry",
+    "pkgLocal": "Local tarball (.tgz)",
+    "npmPackage": "npm package",
+    "npmPackagePlaceholder": "e.g. @scope/mcp-server",
+    "npmPackageHint": "Installed on demand and run with the app's built-in Node.",
+    "localTarball": "Local tarball",
+    "localTarballHint": "A package tarball built with npm pack (the same file that would be published to the registry). When the file changes, the package is reinstalled on the next connect (toggle the connector off and on).",
+    "chooseTgz": "Choose .tgz file…",
+    "noFile": "No file selected",
+    "packageInfo": "Package: {{pkg}}",
+    "serverUrl": "Server URL",
+    "presetMeta": "Transport: {{transport}} · Auth: {{auth}}",
+    "arguments": "Arguments",
+    "argumentsHint": "Separated by spaces or new lines; quote values with spaces.",
+    "argumentsHintPreset": "Separated by spaces or new lines; quote values with spaces. Clear to restore the default.",
+    "envTitle": "Environment variables",
+    "envHint": "Config and secrets (e.g. API tokens) passed to the server.",
+    "envValuePlaceholder": "value",
+    "removeVarAria": "Remove variable",
+    "addVariable": "Add variable",
+    "apiKey": "API key",
+    "apiKeySaved": "•••••••• (saved — leave blank to keep)",
+    "apiKeyPlaceholder": "Paste your API key",
+    "oauthClientId": "OAuth client ID",
+    "oauthClientIdHintRequired": "Create an OAuth client (Desktop app) in your Google Cloud project and paste it here.",
+    "oauthClientIdHintOptional": "Optional — only for servers without dynamic registration.",
+    "oauthClientSecret": "OAuth client secret",
+    "oauthCredsSaved": "•••• (saved — leave blank to keep)"
+  },
+  "watch": {
+    "ownerId": "Owner ID",
+    "ownerHint": "Your numeric user ID: in direct chats the companion replies only to this ID.",
+    "ownerEmpty": "Empty = the companion replies to no one.",
+    "ownerPlaceholder": "e.g. 123456789",
+    "voice": "Speak replies out loud",
+    "voiceHint": "Messenger replies are also spoken out loud on the desktop. Off — text-only replies.",
+    "trustedTitle": "Trusted chats",
+    "trustedHint": "Group chats the companion also responds in. Everyone there talks to the same companion and shares its conversation context.",
+    "chatIdPlaceholder": "Chat ID",
+    "labelPlaceholder": "Label (optional)",
+    "mentionsOnly": "Mentions",
+    "allMessages": "All",
+    "removeChatAria": "Remove trusted chat",
+    "addChat": "Add chat",
+    "saved": "Saved",
+    "save": "Save access settings"
+  },
+  "oauth": {
+    "inFlight": "Complete the sign-in in your browser, then come back here.",
+    "signedIn": "Signed in. Click Connect to enable this connector.",
+    "explain": "Sign in opens your browser to authorize. Your access stays on this device.",
+    "page": {
+      "successTitle": "Signed in",
+      "successText": "You can close this tab and return to {{app}}.",
+      "errorTitle": "Sign-in failed",
+      "errorText": "Return to {{app}} and try again."
+    }
+  },
+  "postSignIn": {
+    "connectFirst": "Connect first, then sign in.",
+    "browser": "Complete the sign-in in your browser…",
+    "checking": "Checking sign-in status…",
+    "signedIn": "Signed in. The companion can use this connector.",
+    "required": "Sign-in required to let the companion use this connector.",
+    "reauth": "Re-authenticate"
+  },
+  "test": {
+    "ok_one": "Connection OK — {{count}} tool: {{list}}",
+    "ok_other": "Connection OK — {{count}} tools: {{list}}"
+  },
+  "actions": {
+    "test": "Test",
+    "disconnect": "Disconnect",
+    "signIn": "Sign in",
+    "connect": "Connect"
+  },
+  "deleteModal": {
+    "title": "Delete connector",
+    "body": "Delete the connector <b>{{name}}</b>? Its tools will be removed from your companion.",
+    "inUse": "The connector <b>{{name}}</b> is enabled in other profiles: {{profiles}}. Disable it there to delete it."
+  },
+  "presets": {
+    "playwright": {
+      "description": "Browser control — open pages, click, type and read content."
+    },
+    "uvi-motions": {
+      "description": "Built-in avatar motion pack — waves, poses, jumps, a blown kiss and more, played on the 3D avatar on request. Animation credits to pixiv Inc.'s VRoid Project."
+    },
+    "uvi-dances": {
+      "description": "Built-in avatar dance pack — dances in different moods and styles, played on the 3D avatar on request."
+    },
+    "telegram-bot": {
+      "description": "Chat from Telegram: messages you send to your bot are delivered here, and the reply comes back right in the Telegram chat.",
+      "watch": {
+        "ownerHint": "Telegram: send /setup to your bot to see it.",
+        "chatPlaceholder": "Chat ID (e.g. -1001234567890)"
+      }
+    },
+    "discord-bot": {
+      "description": "Chat from Discord: DM your bot and the reply comes back in the chat; add the bot to a trusted channel to chat together with friends.",
+      "watch": {
+        "ownerHint": "Discord: enable Developer Mode (Settings → Advanced), then right-click your name → Copy User ID.",
+        "chatPlaceholder": "Channel ID (right-click the channel → Copy Channel ID)"
+      }
+    },
+    "gmail": {
+      "description": "Read, search, send and organize your Gmail — messages, drafts, threads and labels. You need a Google Cloud OAuth Client ID and Client Secret (Desktop app type) with the Gmail API enabled."
+    },
+    "google-calendar": {
+      "description": "Read and manage your Google Calendar — list, search, create and update events, and check free/busy. You need a Google Cloud OAuth Client ID and Client Secret (Desktop app type) with the Google Calendar API enabled."
+    },
+    "notion": {
+      "description": "Search and manage your Notion pages, databases and comments."
+    },
+    "todoist": {
+      "description": "Manage your Todoist tasks and projects — add, complete, reschedule and search tasks, comments and labels."
+    },
+    "spotify": {
+      "description": "Control your Spotify player — play, pause, skip, queue, devices, search, playlists and library. You need a Spotify Client ID (developer.spotify.com). Add the Redirect URI http://127.0.0.1:8888/callback. Playback control requires Spotify Premium."
+    },
+    "twitch": {
+      "description": "Access to a Twitch stream chat — read recent messages, send replies and react to what happens. You provide a Twitch user access token with chat:read + chat:edit scopes (e.g. from twitchtokengenerator.com) and the channel to join.",
+      "watch": {
+        "ownerHint": "Twitch: your channel login in lowercase (the name in twitch.tv/<login>).",
+        "chatPlaceholder": "Channel login (lowercase, no #)",
+        "trustedNote": "Trusted chats are other Twitch channels; the bot must join them first (TWITCH_CHANNEL env or the joinChannel tool)."
+      }
+    }
+  }
+}

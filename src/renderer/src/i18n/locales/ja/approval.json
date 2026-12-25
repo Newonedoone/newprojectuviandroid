@@ -1,0 +1,11 @@
+{
+  "risk": {
+    "safe": "安全",
+    "sensitive": "要注意",
+    "dangerous": "危険"
+  },
+  "toolLabel": "ツール:",
+  "deny": "拒否",
+  "allowAlways": "常に許可",
+  "allow": "許可"
+}

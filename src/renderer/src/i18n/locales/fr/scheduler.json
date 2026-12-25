@@ -1,0 +1,94 @@
+{
+  "title": "Planificateur",
+  "addTask": "Ajouter une tâche",
+  "empty": "Aucune tâche planifiée pour le moment.",
+  "errors": {
+    "load": "Impossible de charger les tâches : {{error}}",
+    "run": "Impossible de lancer la tâche : {{error}}",
+    "delete": "Impossible de supprimer la tâche : {{error}}",
+    "save": "Impossible d'enregistrer la tâche : {{error}}",
+    "create": "Impossible de créer la tâche : {{error}}",
+    "titleRequired": "Indique un titre.",
+    "pickDateTime": "Choisis une date et une heure.",
+    "invalidDateTime": "Date et heure invalides.",
+    "futureTime": "Choisis un moment dans le futur.",
+    "intervalMin": "L'intervalle doit être d'au moins 1.",
+    "pickTime": "Choisis une heure.",
+    "dayOfMonthRange": "Le jour du mois doit être compris entre 1 et 31."
+  },
+  "notice": {
+    "running": "Lancement de « {{title}} ».",
+    "busy": "Ton compagnon est occupé ou n'a pas de fournisseur LLM pour l'instant, donc réessaie dans un moment."
+  },
+  "editor": {
+    "addTitle": "Ajouter une tâche",
+    "addHint": "Ajoute une tâche ici, ou demande simplement à ton compagnon d'en planifier une.",
+    "editTitle": "Modifier la tâche",
+    "titleLabel": "Titre",
+    "titlePlaceholder": "ex. Résumé des actus",
+    "instructionsLabel": "Instructions",
+    "instructionsHint": "Que doit-il se passer au lancement de la tâche ? Laisse vide pour un simple rappel.",
+    "instructionsPlaceholder": "ex. Cherche sur le web les grands titres du jour, résume-les et enregistre le tout dans une note.",
+    "oneTime": "Ponctuelle",
+    "recurring": "Récurrente",
+    "when": "Quand",
+    "whenPlaceholder": "Choisis la date et l'heure",
+    "repeatEvery": "Répéter tous les",
+    "unit": "Unité",
+    "onWeekday": "Le jour de la semaine",
+    "onDayOfMonth": "Le jour du mois",
+    "startingAt": "À partir de",
+    "atTime": "À l'heure",
+    "startingAtHint": "Cale le cycle ; le premier lancement est le prochain créneau à partir de maintenant.",
+    "create": "Créer"
+  },
+  "units": {
+    "minute_one": "minute",
+    "minute_other": "minutes",
+    "hour_one": "heure",
+    "hour_other": "heures",
+    "day_one": "jour",
+    "day_other": "jours",
+    "week_one": "semaine",
+    "week_other": "semaines",
+    "month_one": "mois",
+    "month_other": "mois"
+  },
+  "card": {
+    "recurring": "Récurrente",
+    "done": "Terminée",
+    "scheduled": "Planifiée",
+    "runNow": "Lancer maintenant",
+    "runAria": "Lancer la tâche maintenant",
+    "deleteTask": "Supprimer la tâche",
+    "next": "prochain lancement {{rel}}",
+    "every": {
+      "minute_one": "Toutes les minutes",
+      "minute_other": "Toutes les {{count}} minutes",
+      "hour_one": "Toutes les heures",
+      "hour_other": "Toutes les {{count}} heures",
+      "day_one": "Tous les jours",
+      "day_other": "Tous les {{count}} jours",
+      "week_one": "Toutes les semaines",
+      "week_other": "Toutes les {{count}} semaines",
+      "month_one": "Tous les mois",
+      "month_other": "Tous les {{count}} mois"
+    },
+    "fromTime": "{{every}} à partir de {{time}}",
+    "everyHourAt": "Toutes les heures à :{{minutes}}",
+    "atTime": "{{every}} à {{time}}",
+    "onWeekdayAt": "{{every}}, le {{weekday}} à {{time}}",
+    "onDayAt": "{{every}}, le {{day}} à {{time}}",
+    "relative": {
+      "dueNow": "imminent",
+      "lessMin": "dans <1 min",
+      "min": "dans {{count}} min",
+      "hours": "dans {{count}} h",
+      "days": "dans {{count}} j"
+    }
+  },
+  "deleteModal": {
+    "title": "Supprimer la tâche",
+    "body": "Supprimer la tâche <b>{{title}}</b> ? Elle ne sera plus lancée."
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "loadingAvatar": "Chargement de l'avatar…",
+  "loadingAvatarAria": "Chargement de l'avatar",
+  "loadError": "Impossible de charger le modèle",
+  "companion": {
+    "starting": "Lancement du compagnon…",
+    "running": "Mode compagnon actif",
+    "runningHint": "L'avatar vit dans une fenêtre séparée au-dessus du bureau. Appuie sur « Arrêter le compagnon » pour le faire revenir."
+  },
+  "session": {
+    "new": "Nouvelle session",
+    "waitReply": "Attends la fin de la réponse en cours"
+  },
+  "edit": {
+    "start": "Modifier la position et l'échelle (glisser pour tourner, clic droit ou Shift+glisser pour monter/descendre, molette pour zoomer)",
+    "startAria": "Modifier la position",
+    "save": "Enregistrer la position et l'échelle",
+    "saveAria": "Enregistrer la position",
+    "exit": "Quitter sans enregistrer",
+    "reset": "Rétablir la position par défaut",
+    "resetAria": "Réinitialiser la position",
+    "help": "Comment fonctionne l'édition",
+    "helpAria": "Comment fonctionne l'édition",
+    "helpModal": {
+      "title": "Modifier la position de l'avatar",
+      "intro": "Ajuste la place de l'avatar dans le cadre : tourne-le, monte-le ou descends-le, rapproche-le ou éloigne-le. La conversation est en pause pendant l'édition.",
+      "rotateLabel": "Tourner",
+      "rotateBody": "Maintiens le bouton gauche de la souris et fais glisser : un mouvement latéral tourne l'avatar, vers le haut ou le bas l'incline.",
+      "moveLabel": "Monter ou descendre",
+      "moveBody": "Fais glisser avec le bouton droit de la souris, ou maintiens Shift et fais glisser avec le gauche. L'avatar suit le curseur.",
+      "zoomLabel": "Zoomer",
+      "zoomBody": "Fais tourner la molette de la souris (ou fais défiler sur le pavé tactile) pour rapprocher ou éloigner l'avatar.",
+      "saveLabel": "Enregistrer",
+      "saveBody": "Le bouton disquette en haut à droite mémorise la position actuelle et quitte le mode édition.",
+      "resetLabel": "Réinitialiser",
+      "resetBody": "Remet l'avatar au cadrage par défaut. Tu restes en mode édition et peux continuer les réglages.",
+      "exitLabel": "Quitter sans enregistrer",
+      "exitBody": "La flèche en haut à gauche quitte le mode édition et annule les changements non enregistrés."
+    }
+  },
+  "controlBar": {
+    "status": {
+      "standby": "EN VEILLE",
+      "ready": "PRÊTE",
+      "noProvider": "NON CONFIGURÉ",
+      "llmDisabled": "DÉSACTIVÉ",
+      "transcribing": "TRANSCRIPTION…",
+      "thinking": "RÉFLEXION…",
+      "speaking": "PAROLE…",
+      "micError": "ERREUR MICRO",
+      "editing": "ÉDITION…"
+    },
+    "setupHint": "Clique pour ouvrir l'Assistant de configuration",
+    "disabledHint": "Clique pour le réactiver",
+    "stop": "Stop",
+    "micOff": "Couper le micro",
+    "micOn": "Activer le micro",
+    "micAria": "Micro",
+    "pttTooltip": "Mode « Appuyer pour parler » (PTT) — appuie pour passer en mode continu",
+    "alwaysTooltip": "Mode continu — appuie pour passer en « Appuyer pour parler »",
+    "ptt": "PTT",
+    "always": "TOUJOURS",
+    "hold": "Maintiens (Espace)",
+    "send": "Envoyer"
+  },
+  "mute": {
+    "voiceOffTooltip": "Voix coupée — appuie pour l'activer",
+    "voiceOnTooltip": "Voix activée — appuie pour la couper",
+    "enableVoice": "Activer la voix",
+    "muteVoice": "Couper la voix"
+  }
+}

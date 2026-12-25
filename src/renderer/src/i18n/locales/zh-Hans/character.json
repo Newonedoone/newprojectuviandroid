@@ -1,0 +1,15 @@
+{
+  "title": "角色设置",
+  "tabs": {
+    "agent": "性格",
+    "me": "关于我",
+    "memory": "记忆"
+  },
+  "editor": {
+    "loadError": "加载文档失败：{{error}}",
+    "saveError": "保存文档失败：{{error}}",
+    "preview": "预览",
+    "edit": "编辑",
+    "sourceAria": "Markdown 源码"
+  }
+}

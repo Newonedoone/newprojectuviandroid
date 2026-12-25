@@ -1,0 +1,84 @@
+{
+  "title": "计划任务",
+  "addTask": "添加任务",
+  "empty": "还没有计划任务。",
+  "errors": {
+    "load": "加载任务失败：{{error}}",
+    "run": "运行任务失败：{{error}}",
+    "delete": "删除任务失败：{{error}}",
+    "save": "保存任务失败：{{error}}",
+    "create": "创建任务失败：{{error}}",
+    "titleRequired": "请填写标题。",
+    "pickDateTime": "请选择日期和时间。",
+    "invalidDateTime": "日期或时间无效。",
+    "futureTime": "请选择一个将来的时间。",
+    "intervalMin": "间隔不能小于 1。",
+    "pickTime": "请选择时间。",
+    "dayOfMonthRange": "每月的日期须在 1 到 31 之间。"
+  },
+  "notice": {
+    "running": "正在运行“{{title}}”。",
+    "busy": "你的助手正忙，或者当前没有 LLM 提供商，稍后再试。"
+  },
+  "editor": {
+    "addTitle": "添加任务",
+    "addHint": "可以在这里添加任务，也可以直接让伙伴帮你安排。",
+    "editTitle": "编辑任务",
+    "titleLabel": "标题",
+    "titlePlaceholder": "如：新闻摘要",
+    "instructionsLabel": "指令",
+    "instructionsHint": "任务运行时要做什么？留空则只是普通提醒。",
+    "instructionsPlaceholder": "如：搜索今天的头条新闻，做个总结并保存成笔记。",
+    "oneTime": "单次",
+    "recurring": "重复",
+    "when": "执行时间",
+    "whenPlaceholder": "选择日期和时间",
+    "repeatEvery": "每隔",
+    "unit": "单位",
+    "onWeekday": "星期几",
+    "onDayOfMonth": "每月几号",
+    "startingAt": "开始于",
+    "atTime": "时间",
+    "startingAtHint": "用于对齐周期；首次运行是当前或之后的下一个时间点。",
+    "create": "创建"
+  },
+  "units": {
+    "minute_other": "分钟",
+    "hour_other": "小时",
+    "day_other": "天",
+    "week_other": "周",
+    "month_other": "个月"
+  },
+  "card": {
+    "recurring": "重复",
+    "done": "已完成",
+    "scheduled": "已计划",
+    "runNow": "立即运行",
+    "runAria": "立即运行任务",
+    "deleteTask": "删除任务",
+    "next": "下次：{{rel}}",
+    "every": {
+      "minute_other": "每 {{count}} 分钟",
+      "hour_other": "每 {{count}} 小时",
+      "day_other": "每 {{count}} 天",
+      "week_other": "每 {{count}} 周",
+      "month_other": "每 {{count}} 个月"
+    },
+    "fromTime": "{{every}}，从 {{time}} 开始",
+    "everyHourAt": "每小时的第 {{minutes}} 分钟",
+    "atTime": "{{every}} {{time}}",
+    "onWeekdayAt": "{{every}}，{{weekday}} {{time}}",
+    "onDayAt": "{{every}}，{{day}} 号 {{time}}",
+    "relative": {
+      "dueNow": "现在",
+      "lessMin": "1 分钟内",
+      "min": "{{count}} 分钟后",
+      "hours": "{{count}} 小时后",
+      "days": "{{count}} 天后"
+    }
+  },
+  "deleteModal": {
+    "title": "删除任务",
+    "body": "确定删除任务 <b>{{title}}</b>？它将不再运行。"
+  }
+}

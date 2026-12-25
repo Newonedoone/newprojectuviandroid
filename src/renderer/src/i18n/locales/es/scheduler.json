@@ -1,0 +1,94 @@
+{
+  "title": "Planificador",
+  "addTask": "Añadir tarea",
+  "empty": "Aún no hay tareas programadas.",
+  "errors": {
+    "load": "No se pudieron cargar las tareas: {{error}}",
+    "run": "No se pudo ejecutar la tarea: {{error}}",
+    "delete": "No se pudo eliminar la tarea: {{error}}",
+    "save": "No se pudo guardar la tarea: {{error}}",
+    "create": "No se pudo crear la tarea: {{error}}",
+    "titleRequired": "El título es obligatorio.",
+    "pickDateTime": "Elige una fecha y una hora.",
+    "invalidDateTime": "Fecha y hora no válidas.",
+    "futureTime": "Elige una hora en el futuro.",
+    "intervalMin": "El intervalo debe ser 1 o más.",
+    "pickTime": "Elige una hora.",
+    "dayOfMonthRange": "El día del mes debe estar entre 1 y 31."
+  },
+  "notice": {
+    "running": "Ejecutando «{{title}}».",
+    "busy": "Tu compañero está ocupado o no tiene proveedor LLM ahora mismo, así que inténtalo de nuevo en un momento."
+  },
+  "editor": {
+    "addTitle": "Añadir tarea",
+    "addHint": "Añade una tarea aquí, o simplemente pídele a tu compañero que la programe.",
+    "editTitle": "Editar tarea",
+    "titleLabel": "Título",
+    "titlePlaceholder": "p. ej. Resumen de noticias",
+    "instructionsLabel": "Instrucciones",
+    "instructionsHint": "¿Qué debe pasar cuando se ejecute la tarea? Déjalo vacío para un simple recordatorio.",
+    "instructionsPlaceholder": "p. ej. Busca en la web las noticias más importantes de hoy, resúmelas y guárdalas en una nota.",
+    "oneTime": "Única",
+    "recurring": "Periódica",
+    "when": "Cuándo",
+    "whenPlaceholder": "Elige fecha y hora",
+    "repeatEvery": "Repetir cada",
+    "unit": "Unidad",
+    "onWeekday": "El día de la semana",
+    "onDayOfMonth": "El día del mes",
+    "startingAt": "A partir de",
+    "atTime": "A qué hora",
+    "startingAtHint": "Fija el punto de partida del ciclo; la primera ejecución es el siguiente turno a partir de ahora.",
+    "create": "Crear"
+  },
+  "units": {
+    "minute_one": "minuto",
+    "minute_other": "minutos",
+    "hour_one": "hora",
+    "hour_other": "horas",
+    "day_one": "día",
+    "day_other": "días",
+    "week_one": "semana",
+    "week_other": "semanas",
+    "month_one": "mes",
+    "month_other": "meses"
+  },
+  "card": {
+    "recurring": "Periódica",
+    "done": "Completada",
+    "scheduled": "Programada",
+    "runNow": "Ejecutar ahora",
+    "runAria": "Ejecutar la tarea ahora",
+    "deleteTask": "Eliminar tarea",
+    "next": "próx. {{rel}}",
+    "every": {
+      "minute_one": "Cada minuto",
+      "minute_other": "Cada {{count}} minutos",
+      "hour_one": "Cada hora",
+      "hour_other": "Cada {{count}} horas",
+      "day_one": "Cada día",
+      "day_other": "Cada {{count}} días",
+      "week_one": "Cada semana",
+      "week_other": "Cada {{count}} semanas",
+      "month_one": "Cada mes",
+      "month_other": "Cada {{count}} meses"
+    },
+    "fromTime": "{{every}} desde las {{time}}",
+    "everyHourAt": "Cada hora en el minuto {{minutes}}",
+    "atTime": "{{every}} a las {{time}}",
+    "onWeekdayAt": "{{every}}, el {{weekday}} a las {{time}}",
+    "onDayAt": "{{every}}, el día {{day}} a las {{time}}",
+    "relative": {
+      "dueNow": "ya mismo",
+      "lessMin": "en <1 min",
+      "min": "en {{count}} min",
+      "hours": "en {{count}} h",
+      "days": "en {{count}} d"
+    }
+  },
+  "deleteModal": {
+    "title": "Eliminar tarea",
+    "body": "¿Eliminar la tarea <b>{{title}}</b>? Dejará de ejecutarse."
+  }
+}
