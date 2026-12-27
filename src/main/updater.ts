@@ -1,4 +1,4 @@
-import { app } from 'electron';
+import { app, autoUpdater as nativeAutoUpdater } from 'electron';
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import {
@@ -14,23 +14,23 @@ import { getMainWindow, markQuitting, unmarkQuitting } from './window';
 import { setTrayInstallUpdateHandler, setTrayUpdateReady } from './tray';
 
 // При старте и раз в CHECK_INTERVAL_MS проверяем фид платформы из app-update.yml.
-// Обновление загружается в фоне и устанавливается по кнопке UI «Restart» или при
-// выходе из программы. Скрытие окна в трей оставляет приложение запущенным.
+// Обновление загружается в фоне. Установку запускает только пользователь
+// через «Restart» в Home, трее или контекстном меню компаньона.
 // На macOS Squirrel.Mac проверяет Team ID подписи. При смене команды оставляем
-// старый фид на переходном релизе (см. migration.ts). На Linux режим установки
-// определяется форматом пакета в resolveUpdater.
+// старый фид на переходном релизе (см. migration.ts).
 
 export type UpdatesStatus =
   | 'idle' // обновлений нет (или ещё не проверяли)
   | 'checking'
   | 'available' // найдено на фиде, скачивание вот-вот начнётся
   | 'downloading'
-  | 'downloaded' // скачано и «на взводе» — ставится при выходе или по Restart
+  | 'downloaded' // скачано, ждём команды «Restart»
+  | 'installing' // нажали «Restart», установщик готовит перезапуск
   | 'error';
 
 export interface UpdatesState {
   status: UpdatesStatus;
-  /** Версия обновления (для downloaded/available); null, пока не известна. */
+  /** Версия обновления, включая подготовку перезапуска. */
   version: string | null;
 }
 
@@ -41,8 +41,6 @@ const CHECK_INTERVAL_MS = 4 * 60 * 60 * 1000;
 
 let state: UpdatesState = { status: 'idle', version: null };
 let started = false;
-/** Идёт синхронный вызов quitAndInstall — см. installUpdateNow. */
-let installing = false;
 /** Активный апдейтер: singleton electron-updater на mac/win, свой инстанс на Linux (resolveUpdater). */
 let updater: AppUpdater | null = null;
 
@@ -51,31 +49,37 @@ export function getUpdatesState(): UpdatesState {
 }
 
 function setState(next: UpdatesState): void {
-  // «downloaded» — терминальное до перезапуска: периодическая перепроверка того же
-  // фида не должна прятать кнопку Restart (update-not-available/транзиентная ошибка
-  // сети её бы сбрасывали). Новый update-downloaded (вышла ещё более свежая версия)
-  // проходит — состояние остаётся downloaded с новой версией.
-  if (state.status === 'downloaded' && next.status !== 'downloaded') return;
   state = next;
   getMainWindow()?.webContents.send('updates:changed', state);
   setTrayUpdateReady(state.status === 'downloaded');
 }
 
-/** Немедленная установка скачанного обновления (кнопка Restart / пункт трея). */
+// Фоновая проверка может принести более свежую версию, но не должна скрывать
+// готовое обновление или прерывать уже начатую установку.
+function setCheckState(next: UpdatesState): void {
+  if (state.status === 'installing') return;
+  if (state.status === 'downloaded' && next.status !== 'downloaded') return;
+  setState(next);
+}
+
+function onInstallFailed(): void {
+  if (state.status !== 'installing') return;
+  // При отмене pkexec на Linux следующий «✕» должен снова скрывать окно в трей.
+  if (process.platform !== 'darwin') unmarkQuitting();
+  setState({ status: 'downloaded', version: state.version });
+  console.warn('[updater] install did not start; staying alive');
+}
+
+/** Установка скачанного обновления по явной команде пользователя. */
 export function installUpdateNow(): void {
   if (state.status !== 'downloaded' || !updater) return;
-  // hide-to-tray: без markQuitting перехват close окна Home спрятал бы
-  // окно вместо закрытия и quitAndInstall завис бы на живом окне.
-  markQuitting();
-  // Установка может отказать СИНХРОННО, не доходя до выхода: на Linux deb это Cancel в
-  // диалоге пароля pkexec — electron-updater эмитит `error` прямо изнутри
-  // quitAndInstall и приложение продолжает жить. Флаг выхода тогда снимается в
-  // обработчике `error` (иначе следующий «✕» закрыл бы окно вместо hide-to-tray).
-  installing = true;
+  setState({ status: 'installing', version: state.version });
+  if (process.platform !== 'darwin') markQuitting();
   try {
     updater.quitAndInstall(false, true);
-  } finally {
-    installing = false;
+  } catch (error) {
+    onInstallFailed();
+    console.error('[updater] install failed:', error);
   }
 }
 
@@ -127,38 +131,24 @@ function detectLinuxPackaging(): LinuxPackaging {
  * фабрика проверяет маркер первым и в таком случае ошибочно выберет DebUpdater.
  * Для неподдерживаемой упаковки возвращаем null и пропускаем обновление.
  */
-function resolveUpdater(): { updater: AppUpdater; installOnQuit: boolean } | null {
-  if (process.platform !== 'linux' || !app.isPackaged) {
-    return { updater: autoUpdater, installOnQuit: true };
-  }
-  // AppImage — полноценно, как mac/win. deb (и rpm/pacman, если вдруг) —
-  // проверка/скачивание/плашка работают, но установка ТОЛЬКО по клику «Restart»:
-  // пакет ставится через pkexec, системный запрос пароля уместен по клику, а не
-  // внезапно при выходе/выключении. snap и всё без APPIMAGE/package-type — молчим
-  // (Snap Store обновляет сам; распакованная папка — не установка).
+function resolveUpdater(): AppUpdater | null {
+  if (process.platform !== 'linux' || !app.isPackaged) return autoUpdater;
+
   const packaging = detectLinuxPackaging();
-  let resolved: { updater: AppUpdater; installOnQuit: boolean };
+  console.log(`[updater] linux packaging: ${packaging}`);
   switch (packaging) {
     case 'appimage':
-      resolved = { updater: new AppImageUpdater(), installOnQuit: true };
-      break;
+      return new AppImageUpdater();
     case 'deb':
-      resolved = { updater: new DebUpdater(), installOnQuit: false };
-      break;
+      return new DebUpdater();
     case 'rpm':
-      resolved = { updater: new RpmUpdater(), installOnQuit: false };
-      break;
+      return new RpmUpdater();
     case 'pacman':
-      resolved = { updater: new PacmanUpdater(), installOnQuit: false };
-      break;
+      return new PacmanUpdater();
     default:
       console.log(`[updater] disabled: unsupported Linux packaging (${packaging})`);
       return null;
   }
-  console.log(
-    `[updater] linux packaging: ${packaging}; install on quit: ${resolved.installOnQuit}`,
-  );
-  return resolved;
 }
 
 /** Инициализация автообновления (зовётся один раз из app.whenReady, после initTray). */
@@ -178,11 +168,8 @@ export function initUpdater(): void {
     console.log('[updater] disabled: no update feed configured');
     return;
   }
-  // Linux: свой апдейтер живёт там, где
-  // доставка НАША; класс и режим установки — resolveUpdater.
-  const resolved = resolveUpdater();
-  if (!resolved) return;
-  const u = resolved.updater;
+  const u = resolveUpdater();
+  if (!u) return;
   updater = u;
   if (devFeed) {
     u.forceDevUpdateConfig = true;
@@ -193,36 +180,43 @@ export function initUpdater(): void {
   // и ошибок скачивания доступна в проде без DevTools.
   u.logger = console;
   u.autoDownload = true;
-  u.autoInstallOnAppQuit = resolved.installOnQuit;
+  u.autoInstallOnAppQuit = false;
 
-  u.on('checking-for-update', () => setState({ status: 'checking', version: null }));
+  if (process.platform === 'darwin') {
+    // После «Restart» Squirrel.Mac асинхронно готовит уже скачанный ZIP.
+    // Только перед закрытием окон отключаем скрытие Home в трей. Ошибки
+    // фоновой проверки фида не должны прерывать подготовку установки.
+    nativeAutoUpdater.on('before-quit-for-update', markQuitting);
+    nativeAutoUpdater.on('error', onInstallFailed);
+    nativeAutoUpdater.on('update-not-available', onInstallFailed);
+  } else {
+    u.on('error', onInstallFailed);
+  }
+
+  u.on('checking-for-update', () => setCheckState({ status: 'checking', version: null }));
   u.on('update-available', (info: UpdateInfo) =>
-    setState({ status: 'available', version: info.version }),
+    setCheckState({ status: 'available', version: info.version }),
   );
-  u.on('update-not-available', () => setState({ status: 'idle', version: null }));
+  u.on('update-not-available', () => setCheckState({ status: 'idle', version: null }));
   u.on('download-progress', () => {
-    if (state.status !== 'downloading') setState({ status: 'downloading', version: state.version });
+    if (state.status !== 'downloading') {
+      setCheckState({ status: 'downloading', version: state.version });
+    }
   });
   u.on('update-downloaded', (info: UpdateInfo) =>
-    setState({ status: 'downloaded', version: info.version }),
+    setCheckState({ status: 'downloaded', version: info.version }),
   );
   u.on('error', (error) => {
     // Оффлайн/недоступный фид — штатная ситуация (ноут без сети), не крашим и не
     // шумим стектрейсом; следующая периодическая проверка попробует снова.
     console.error('[updater] error:', error instanceof Error ? error.message : error);
-    if (installing) {
-      // Установка отказала, не дойдя до выхода (Linux deb: Cancel в pkexec) —
-      // приложение живёт дальше, снимаем флаг выхода. Статус остаётся downloaded
-      // (setState его не сбрасывает), плашка/пункт трея на месте.
-      console.warn('[updater] install did not start; staying alive, quit flag reset');
-      unmarkQuitting();
-    }
-    setState({ status: 'error', version: null });
+    setCheckState({ status: 'error', version: null });
   });
 
   setTrayInstallUpdateHandler(installUpdateNow);
 
   const check = (): void => {
+    if (state.status === 'installing') return;
     void u.checkForUpdates().catch((e: unknown) => {
       console.error('[updater] check failed:', e instanceof Error ? e.message : e);
     });

@@ -8,8 +8,8 @@ type UpdatesState = Awaited<ReturnType<Window['electronUpdates']['getState']>>;
 
 interface UpdatesStore extends UpdatesState {
   /**
-   * Пользователь закрыл плашку крестиком (сессионное, не персистится): плашка
-   * прячется до конца сессии, установка при выходе и пункт трея остаются.
+   * Пользователь закрыл плашку крестиком до конца сессии. Установку по-прежнему
+   * можно запустить через меню трея или компаньона.
    * Сбрасывается, если скачалась ещё более новая версия (другой version).
    */
   dismissed: boolean;
@@ -21,28 +21,40 @@ interface UpdatesStore extends UpdatesState {
   dismiss: () => void;
 }
 
-let initialized = false;
+export const useUpdatesStore = create<UpdatesStore>()((set, get) => {
+  let initialized = false;
 
-export const useUpdatesStore = create<UpdatesStore>()((set, get) => ({
-  status: 'idle',
-  version: null,
-  dismissed: false,
+  const apply = (next: UpdatesState): void => {
+    const versionChanged = next.version !== null && next.version !== get().version;
+    set(versionChanged ? { ...next, dismissed: false } : next);
+  };
 
-  init: () => {
-    if (initialized) return;
-    initialized = true;
-    const apply = (state: UpdatesState): void => {
-      // Новая версия поверх закрытой плашки — показать снова.
-      const versionChanged = state.version !== null && state.version !== get().version;
-      set(versionChanged ? { ...state, dismissed: false } : state);
-    };
-    window.electronUpdates.onChanged(apply);
-    void window.electronUpdates.getState().then(apply);
-  },
+  return {
+    status: 'idle',
+    version: null,
+    dismissed: false,
 
-  installNow: () => {
-    void window.electronUpdates.installNow();
-  },
+    init: () => {
+      if (initialized) return;
+      initialized = true;
+      const initial = get();
+      window.electronUpdates.onChanged(apply);
+      void window.electronUpdates.getState().then((snapshot) => {
+        // Запоздалый снимок не должен отменять уже полученное событие установки.
+        if (get() === initial) apply(snapshot);
+      });
+    },
 
-  dismiss: () => set({ dismissed: true }),
-}));
+    installNow: () => {
+      if (get().status !== 'downloaded') return;
+      // Показываем индикатор сразу. На Linux main может ждать ответа на запрос пароля.
+      set({ status: 'installing' });
+      void window.electronUpdates.installNow().catch((error: unknown) => {
+        console.error('[updater] install request failed:', error);
+        if (get().status === 'installing') set({ status: 'downloaded' });
+      });
+    },
+
+    dismiss: () => set({ dismissed: true }),
+  };
+});

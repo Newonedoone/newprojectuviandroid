@@ -9,11 +9,12 @@ export type UpdatesStatus =
   | 'available'
   | 'downloading'
   | 'downloaded'
+  | 'installing'
   | 'error';
 
 export interface UpdatesState {
   status: UpdatesStatus;
-  /** Версия обновления (для downloaded/available); null, пока не известна. */
+  /** Версия обновления, включая подготовку перезапуска. */
   version: string | null;
 }
 

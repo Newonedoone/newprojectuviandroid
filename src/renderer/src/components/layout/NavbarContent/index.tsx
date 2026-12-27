@@ -37,9 +37,8 @@ const navItems = [
 // прижат к его низу absolute-позиционированием (навбар AppShell — fixed-элемент,
 // он и есть containing block) — при малой высоте окна плашку не выталкивает за
 // край, она перекрывает нижние пункты (хэдер перегружен,
-// туда не добавляем). Появляется ТОЛЬКО когда обновление скачано и «на взводе»
-// (тихие фазы в UI не видны); крестик прячет её до конца сессии — установка при
-// выходе и пункт трея остаются.
+// туда не добавляем). Появляется только после загрузки обновления. Крестик
+// скрывает плашку до конца сессии, команда обновления остаётся в меню.
 function UpdateReadyPanel(): React.JSX.Element | null {
   const { t } = useTranslation('layout');
   const { t: tCommon } = useTranslation('common');
@@ -59,7 +58,9 @@ function UpdateReadyPanel(): React.JSX.Element | null {
   useEffect(() => initMigration(), [initMigration]);
 
   const migrationVisible = migration.armed && !migration.dismissed;
-  const updateVisible = status === 'downloaded' && !dismissed;
+  const installing = !migrationVisible && status === 'installing';
+  // При запуске из меню показываем ожидание и после закрытия плашки.
+  const updateVisible = installing || (status === 'downloaded' && !dismissed);
 
   if (!migrationVisible && !updateVisible) return null;
   const onDismiss = migrationVisible ? migration.dismiss : dismiss;
@@ -78,20 +79,22 @@ function UpdateReadyPanel(): React.JSX.Element | null {
       >
         {/* Крестик — абсолютом в углу, ВНЕ флекс-ряда заголовка: в ряду он отъедал
             ~40px и русский заголовок переносился на две строки. */}
-        <ActionIcon
-          variant="subtle"
-          color="gray"
-          size="xs"
-          onClick={onDismiss}
-          aria-label={tCommon('dismiss')}
-          style={{ position: 'absolute', top: 6, right: 6 }}
-        >
-          <IconX size={12} />
-        </ActionIcon>
+        {!installing && (
+          <ActionIcon
+            variant="subtle"
+            color="gray"
+            size="xs"
+            onClick={onDismiss}
+            aria-label={tCommon('dismiss')}
+            style={{ position: 'absolute', top: 6, right: 6 }}
+          >
+            <IconX size={12} />
+          </ActionIcon>
+        )}
         {/* pr: резерв под угловой крестик, чтобы длинный заголовок не залезал под
             него. Иконки слева нет — в узком сайдбаре она провоцировала перенос
             заголовка на две строки. */}
-        <Text size="sm" fw={600} pr={20}>
+        <Text size="sm" fw={600} pr={20} role="status">
           {t('updates.title')}
         </Text>
         {migrationVisible ? (
@@ -107,7 +110,14 @@ function UpdateReadyPanel(): React.JSX.Element | null {
             </Button>
           )
         ) : (
-          <Button fullWidth size="xs" mt="sm" onClick={installNow}>
+          <Button
+            fullWidth
+            size="xs"
+            mt="sm"
+            loading={installing}
+            aria-busy={installing}
+            onClick={installNow}
+          >
             {t('updates.restartNow')}
           </Button>
         )}
