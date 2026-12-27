@@ -44,8 +44,8 @@ export const RECOMMENDED_OPENROUTER_SETUP = {
 export const RECOMMENDED_LLM_OPTIONS = [
   {
     kind: 'openrouter',
-    model: 'google/gemini-3.1-flash-lite',
-    modelName: 'Gemini 3.1 Flash-Lite',
+    model: 'deepseek/deepseek-v4.1-flash-1214',
+    modelName: 'DeepSeek-V4.1 Flash 1214',
     keyUrl: 'https://openrouter.ai/settings/keys',
     site: 'openrouter.ai',
   },

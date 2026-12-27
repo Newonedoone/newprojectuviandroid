@@ -108,9 +108,11 @@ const PRESETS: Record<SuggestionsKind, Record<ModuleId, string[]>> = {
     // Для DeepSeek через OpenRouter оставляем настройки рассуждений провайдера.
     // Разница в задержке укладывалась в разброс между серверами.
     llm: [
-      'google/gemini-3.1-flash-lite',
-      'google/gemini-3.5-flash-lite',
+      'deepseek/deepseek-v4.1-flash-1214',
+      'deepseek/deepseek-v4.1-flash-1017',
       'deepseek/deepseek-v4.1-flash',
+      'google/gemini-3.5-flash-lite',
+      'google/gemini-3.1-flash-lite',
       'openai/gpt-5.6-luna',
       'anthropic/claude-haiku-4.5',
       'openai/gpt-5.4-mini',
