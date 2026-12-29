@@ -41,6 +41,7 @@ import type { CompanionCursor } from '../src/preload/api/companion';
 import type { IdleEntry } from '../src/preload/idle-animations';
 import type { BodyBlock } from '../src/preload/openani';
 import type { SpeechPosition } from '../src/preload/speech-audio';
+import { AvatarViewport } from '../src/renderer/src/lib/avatar-viewport';
 import { alphaSpans, framePixel, readArea } from '../src/renderer/src/lib/frame-alpha';
 import { InteractionLayer } from '../src/renderer/src/lib/interaction/layer';
 import { LimbAnchor, limbOf, usableLimb } from '../src/renderer/src/lib/interaction/target';
@@ -62,6 +63,61 @@ import { bindIdlePlayer } from '../src/renderer/src/lib/idle-player';
 import { IdleScheduler } from '../src/renderer/src/lib/idle-scheduler';
 import { LipPlayback } from '../src/renderer/src/lib/lipsync/playback';
 import { MouthRig } from '../src/renderer/src/lib/lipsync/rig';
+
+test('Avatar viewport leaves the last frame intact until the next draw', () => {
+  const container = { clientWidth: 800, clientHeight: 600 };
+  const writes: number[][] = [];
+  const viewport = new AvatarViewport(container, {
+    setDrawingBufferSize: (...size) => writes.push(size),
+  });
+  assert.equal(viewport.apply(1.25), 800 / 600);
+  assert.deepEqual(writes, [[800, 600, 1.25]]);
+  writes.length = 0;
+
+  // Пока кадр пропущен по лимиту FPS, ширина успела вернуться к исходной.
+  container.clientWidth = 801;
+  viewport.invalidate();
+  container.clientWidth = 800;
+  viewport.invalidate();
+  assert.equal(writes.length, 0);
+  assert.equal(viewport.apply(1.25), undefined);
+  assert.equal(writes.length, 0);
+
+  // Ручной ресайз и смена дисплея попали в один кадр.
+  container.clientWidth = 820;
+  viewport.invalidate();
+  container.clientWidth = 840;
+  viewport.invalidate();
+  assert.equal(writes.length, 0);
+  assert.equal(viewport.apply(1.5), 840 / 600);
+  assert.deepEqual(writes, [[840, 600, 1.5]]);
+});
+
+test('Avatar viewport skips hidden sizes and keeps camera framing on density changes', () => {
+  const container = { clientWidth: 800, clientHeight: 600 };
+  const writes: number[][] = [];
+  const viewport = new AvatarViewport(container, {
+    setDrawingBufferSize: (...size) => writes.push(size),
+  });
+  viewport.apply(1);
+  container.clientHeight = 0;
+  viewport.invalidate();
+  assert.equal(viewport.apply(1), undefined);
+  container.clientHeight = 500;
+  viewport.invalidate();
+  assert.equal(viewport.apply(1), 800 / 500);
+
+  // Переход на Retina без изменения CSS-размера, затем снижение качества.
+  assert.equal(viewport.apply(2), undefined);
+  assert.equal(viewport.apply(2), undefined);
+  assert.equal(viewport.apply(1), undefined);
+  assert.deepEqual(writes, [
+    [800, 600, 1],
+    [800, 500, 1],
+    [800, 500, 2],
+    [800, 500, 1],
+  ]);
+});
 
 test('Companion cursor maps content DIP to the actual WebGL buffer, including the edges', () => {
   const bounds = { x: -1200, y: -100, width: 800, height: 600 };

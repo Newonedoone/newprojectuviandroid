@@ -15,6 +15,7 @@
 //  - dispose() полностью освобождает ресурсы (важно для SPA-навигации и
 //    React StrictMode с двойным монтированием эффектов).
 
+import { AvatarViewport } from './avatar-viewport';
 import { MouthRig } from './lipsync/rig';
 import type { Conversation } from './gestures/leg-playback';
 import type { SpeechPosition } from '../../../preload/speech-audio';
@@ -934,7 +935,6 @@ export class AvatarEngine {
   readonly config: AvatarEngineConfig;
   readonly getAnimationSettings: AvatarEngineOptions['getAnimationSettings'];
 
-  private readonly container: HTMLElement;
   private readonly callbacks: AvatarEngineOptions;
   private body?: AvatarBodyLayer;
   private interaction?: AvatarInteractionLayer;
@@ -950,6 +950,7 @@ export class AvatarEngine {
   private readonly ktx2Loader: KTX2Loader;
   private readonly gltfLoader: GLTFLoader;
   private readonly clock = new THREE.Clock();
+  private readonly viewport: AvatarViewport;
   private readonly resizeObserver: ResizeObserver;
 
   private state = createInitialState();
@@ -1095,14 +1096,10 @@ export class AvatarEngine {
   }
 
   constructor(container: HTMLElement, options: AvatarEngineOptions = {}) {
-    this.container = container;
     this.callbacks = options;
     this.audio = options.audio ?? SILENT_AUDIO_PROVIDER;
     this.getAnimationSettings = options.getAnimationSettings;
     this.config = deepMerge(structuredClone(DEFAULT_CONFIG), options.config);
-
-    const width = Math.max(1, container.clientWidth);
-    const height = Math.max(1, container.clientHeight);
 
     const transparent = options.transparent ?? false;
     this.transparent = transparent;
@@ -1112,10 +1109,8 @@ export class AvatarEngine {
       premultipliedAlpha: true,
       powerPreference: 'high-performance',
     });
-    this.renderer.setPixelRatio(
-      Math.min(window.devicePixelRatio, this.config.render.maxPixelRatio),
-    );
-    this.renderer.setSize(width, height);
+    this.viewport = new AvatarViewport(container, this.renderer);
+    const aspect = this.viewport.apply(this.renderPixelRatio) ?? 1;
     this.renderer.outputColorSpace = THREE.SRGBColorSpace;
     this.renderer.toneMapping =
       TONE_MAPPING[this.config.lighting.toneMapping] ?? THREE.NeutralToneMapping;
@@ -1127,12 +1122,15 @@ export class AvatarEngine {
       this.config.render.shadows && !this.config.render.shadowThrottle;
     // Прозрачный фон (компаньон) → clearColor с alpha 0; иначе тёмный непрозрачный.
     this.renderer.setClearColor(0x0a0a0a, transparent ? 0 : 1);
+    // Пока ждём кадр, CSS растягивает последнее изображение на весь контейнер.
     this.renderer.domElement.style.display = 'block';
+    this.renderer.domElement.style.width = '100%';
+    this.renderer.domElement.style.height = '100%';
     container.appendChild(this.renderer.domElement);
 
     this.camera = new THREE.PerspectiveCamera(
       this.config.camera.fov,
-      width / height,
+      aspect,
       this.config.camera.near,
       this.config.camera.far,
     );
@@ -1157,7 +1155,7 @@ export class AvatarEngine {
 
     // Размер берём от контейнера, не от window — движок может занимать часть
     // страницы (многостраничное приложение).
-    this.resizeObserver = new ResizeObserver(() => this.handleResize());
+    this.resizeObserver = new ResizeObserver(() => this.viewport.invalidate());
     this.resizeObserver.observe(container);
 
     window.addEventListener('focus', this.handleFocus);
@@ -1234,6 +1232,8 @@ export class AvatarEngine {
       cancelAnimationFrame(this.rafId);
       return;
     }
+    // За время паузы хост Home мог переехать в другой контейнер.
+    this.viewport.invalidate();
     // Сбросить накопленную за паузу дельту, чтобы рефлексы не «прыгнули».
     this.clock.getDelta();
     this.lastFrameTime = performance.now();
@@ -1886,10 +1886,6 @@ export class AvatarEngine {
   // ============================================
   private frameCamera(model: THREE.Group): void {
     model.updateMatrixWorld(true);
-
-    // Обе камеры видят полный кадр. Пропорции контейнера нужны при расчёте dist.
-    this.camera.aspect =
-      Math.max(1, this.container.clientWidth) / Math.max(1, this.container.clientHeight);
 
     const box = new THREE.Box3().setFromObject(model);
     const center = box.getCenter(tempVecA);
@@ -3395,10 +3391,14 @@ export class AvatarEngine {
   // ============================================
   // ГЛАВНЫЙ ЦИКЛ
   // ============================================
+  private get renderPixelRatio(): number {
+    const cap = this.qualityLevel >= 1 ? 1 : this.config.render.maxPixelRatio;
+    return Math.min(window.devicePixelRatio, cap);
+  }
+
   private applyQualityDowngrade(level: number): void {
     if (level === 1) {
-      // Падение до нативного (1x) разрешения.
-      this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.0));
+      // Новое ограничение плотности применится в этом же кадре.
       console.warn('[AvatarEngine] Adaptive quality: pixelRatio → 1.0');
     } else if (level === 2) {
       // Полное отключение теней. Переключение shadowMap.enabled в рантайме
@@ -3544,6 +3544,14 @@ export class AvatarEngine {
       }
     }
 
+    // Меняем буфер после проверки FPS, чтобы отрисовать его в этом же кадре.
+    const aspect = this.viewport.apply(this.renderPixelRatio);
+    if (aspect !== undefined) {
+      this.camera.aspect = aspect;
+      this.camera.updateProjectionMatrix();
+      this.frameCameraNeutral();
+    }
+
     if (this.state.loaded) this.updateAvatar(now, dt);
 
     this.renderer.render(this.scene, this.camera);
@@ -3559,25 +3567,8 @@ export class AvatarEngine {
   };
 
   // ============================================
-  // RESIZE (от контейнера, не от window)
+  // КАДРИРОВАНИЕ ПОСЛЕ ИЗМЕНЕНИЯ РАЗМЕРА
   // ============================================
-  private handleResize(): void {
-    if (this.disposed) return;
-    const width = this.container.clientWidth;
-    const height = this.container.clientHeight;
-    if (!width || !height) return;
-
-    // Переприменяем pixelRatio: window.devicePixelRatio меняется при переносе
-    // окна между мониторами с разной плотностью (Retina ↔ обычный), а он
-    // выставлялся только в конструкторе. Кап уважает адаптивный даунгрейд
-    // (qualityLevel ≥ 1 — держим 1.0, см. applyQualityDowngrade).
-    const ratioCap = this.qualityLevel >= 1 ? 1.0 : this.config.render.maxPixelRatio;
-    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, ratioCap));
-    this.renderer.setSize(width, height);
-    this.camera.aspect = width / height;
-    this.camera.updateProjectionMatrix();
-    this.frameCameraNeutral();
-  }
 
   // Кадрирование с временно сброшенными поворотом/смещением модели: база камеры
   // должна считаться по нейтральной позе, чтобы фрейминг не «съедал» пользовательский
