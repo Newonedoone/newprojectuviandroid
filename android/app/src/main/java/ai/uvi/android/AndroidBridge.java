@@ -2,8 +2,8 @@ package ai.uvi.android;
 
 import android.content.Context;
 import android.content.SharedPreferences;
-import android.content.res.Configuration;
 import android.webkit.JavascriptInterface;
+import java.io.IOException;
 import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
@@ -11,11 +11,17 @@ import org.json.JSONObject;
 final class AndroidBridge {
   private final Context context;
   private final SharedPreferences preferences;
+  private final AndroidProfileService profileService;
+  private final AndroidSettingsService settingsService;
+  private final AndroidSessionService sessionService;
 
   AndroidBridge(Context context) {
     this.context = context.getApplicationContext();
     this.preferences =
         this.context.getSharedPreferences("uvi-android-settings", Context.MODE_PRIVATE);
+    this.profileService = new AndroidProfileService(preferences);
+    this.settingsService = new AndroidSettingsService(this.context, preferences, profileService);
+    this.sessionService = new AndroidSessionService(this.context, profileService);
   }
 
   @JavascriptInterface
@@ -28,29 +34,25 @@ final class AndroidBridge {
     JSONObject response = new JSONObject();
     try {
       JSONArray arguments = new JSONArray(argumentsJson);
-      if ("settings".equals(domain) && "getUiLanguage".equals(method)) {
-        String language = preferences.getString("uiLanguage", null);
-        response.put("value", language == null ? JSONObject.NULL : language);
-      } else if ("settings".equals(domain) && "setUiLanguage".equals(method)) {
-        String language = arguments.getString(0);
-        preferences.edit().putString("uiLanguage", language).apply();
-        response.put("value", language);
-      } else if ("theme".equals(domain) && "setPreference".equals(method)) {
-        preferences.edit().putString("theme", arguments.getString(0)).apply();
-        response.put("value", JSONObject.NULL);
-      } else if ("theme".equals(domain) && "isDark".equals(method)) {
-        int nightMode =
-            context.getResources().getConfiguration().uiMode
-                & Configuration.UI_MODE_NIGHT_MASK;
-        response.put("value", nightMode == Configuration.UI_MODE_NIGHT_YES);
+      Object value;
+      if ("settings".equals(domain)) {
+        value = settingsService.invoke(method, arguments);
+      } else if ("theme".equals(domain)) {
+        value = settingsService.invokeTheme(method, arguments);
+      } else if ("profiles".equals(domain)) {
+        value = profileService.invoke(method, arguments);
+      } else if ("session".equals(domain)) {
+        value = sessionService.invoke(method, arguments);
       } else if ("app-menu".equals(domain) && "setLabels".equals(method)) {
-        response.put("value", JSONObject.NULL);
+        value = null;
       } else {
-        response.put("error", "Android service is not ported yet: " + domain + "." + method);
+        throw new UnsupportedOperationException(
+            "Android service is not ported yet: " + domain + "." + method);
       }
-    } catch (JSONException | IndexOutOfBoundsException error) {
+      response.put("value", value == null ? JSONObject.NULL : value);
+    } catch (JSONException | IOException | IllegalArgumentException | UnsupportedOperationException error) {
       try {
-        response.put("error", "Invalid Android bridge request for " + domain + "." + method);
+        response.put("error", error.getMessage() == null ? "Invalid Android bridge request" : error.getMessage());
       } catch (JSONException ignored) {
         return "{\"error\":\"Could not create Android bridge response\"}";
       }

@@ -1,5 +1,6 @@
 (() => {
   const uiLanguageListeners = new Set();
+  const avatarAnimationListeners = new Set();
 
   const createDomain = (domain) =>
     new Proxy(
@@ -11,6 +12,12 @@
             return (callback) => {
               uiLanguageListeners.add(callback);
               return () => uiLanguageListeners.delete(callback);
+            };
+          }
+          if (domain === 'settings' && method === 'onAvatarAnimationChanged') {
+            return (callback) => {
+              avatarAnimationListeners.add(callback);
+              return () => avatarAnimationListeners.delete(callback);
             };
           }
           if (method.startsWith('on')) {
@@ -27,7 +34,15 @@
               if (domain === 'settings' && method === 'setUiLanguage') {
                 for (const listener of uiLanguageListeners) listener(response.value);
               }
-              return Promise.resolve(response.value);
+              if (domain === 'settings' && method === 'setAvatarAnimation') {
+                for (const listener of avatarAnimationListeners) listener(response.value);
+              }
+              return Promise.resolve(response.value).then((value) => {
+                if (domain === 'profiles' && method === 'switch') {
+                  window.setTimeout(() => window.location.reload(), 0);
+                }
+                return value;
+              });
             } catch (error) {
               return Promise.reject(error);
             }
