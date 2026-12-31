@@ -10,7 +10,8 @@
     "connectors": "コネクター",
     "skills": "スキル",
     "settings": "設定",
-    "history": "履歴"
+    "history": "履歴",
+    "toggle": "ナビゲーションを切り替え"
   },
   "profiles": {
     "switch": "プロフィールを切り替え",

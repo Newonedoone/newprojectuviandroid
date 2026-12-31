@@ -219,6 +219,23 @@ settings, check that values survive a restart and a profile switch.
 | `npm run build:mac:all` | Packages for Intel and Apple Silicon and a shared update file |
 | `npm run build:linux` | AppImage and deb packages |
 
+#### Android APK builder
+
+The repository includes a reusable
+[Android APK Builder workflow](.github/workflows/android-apk-builder.yml)
+for Android Gradle projects. It uses the GitHub-hosted runner's preinstalled
+Android SDK and redirects Google's Maven repository to the configured Aliyun
+mirror; it does not run `sdkmanager` or download SDK packages. Starting another
+run does not cancel one already in progress. The resulting APK is uploaded as
+the `Android-APK` workflow artifact. The same repository
+policy can be used locally with
+`bash scripts/build-apk.sh <project-dir> [gradle-task]`. A local JDK, Android
+SDK, and Gradle or project wrapper must already be installed.
+
+This checkout does not yet contain an Android Gradle project or Android
+runtime bridge. The workflow provides APK packaging infrastructure; it does
+not, by itself, port Uvi's Electron services to Android.
+
 Run the type check separately before packaging. Some platform scripts invoke the
 bundler directly.
 

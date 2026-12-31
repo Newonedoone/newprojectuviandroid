@@ -126,7 +126,7 @@ function UpdateReadyPanel(): React.JSX.Element | null {
   );
 }
 
-function NavbarContent(): React.JSX.Element {
+function NavbarContent({ onNavigate }: { onNavigate: () => void }): React.JSX.Element {
   const navigate = useNavigate();
   const location = useLocation();
   const { t } = useTranslation('layout');
@@ -150,7 +150,10 @@ function NavbarContent(): React.JSX.Element {
                 label={t(item.labelKey)}
                 leftSection={<Icon size={18} stroke={2} />}
                 active={active}
-                onClick={() => navigate(item.path)}
+                onClick={() => {
+                  navigate(item.path);
+                  onNavigate();
+                }}
               />
             );
           })}

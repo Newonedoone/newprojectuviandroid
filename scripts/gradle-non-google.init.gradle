@@ -1,0 +1,34 @@
+import org.gradle.api.artifacts.repositories.MavenArtifactRepository
+
+def aliyunGoogleMirror = 'https://maven.aliyun.com/repository/google'
+
+def redirectGoogleRepository = { repository ->
+    if (repository instanceof MavenArtifactRepository) {
+        def url = repository.url.toString()
+        if (repository.name.equalsIgnoreCase('Google') ||
+                url.contains('dl.google.com/dl/android/maven2') ||
+                url.contains('maven.google.com')) {
+            repository.setUrl(aliyunGoogleMirror)
+        }
+    }
+}
+
+def redirectRepositories = { repositories ->
+    repositories.all { repository ->
+        redirectGoogleRepository(repository)
+    }
+}
+
+gradle.settingsEvaluated { settings ->
+    redirectRepositories(settings.pluginManagement.repositories)
+    def dependencyResolutionManagement =
+            settings.extensions.findByName('dependencyResolutionManagement')
+    if (dependencyResolutionManagement != null) {
+        redirectRepositories(dependencyResolutionManagement.repositories)
+    }
+}
+
+gradle.allprojects { project ->
+    redirectRepositories(project.buildscript.repositories)
+    redirectRepositories(project.repositories)
+}

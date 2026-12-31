@@ -10,7 +10,8 @@
     "connectors": "Connectors",
     "skills": "Skills",
     "settings": "Settings",
-    "history": "History"
+    "history": "History",
+    "toggle": "Toggle navigation"
   },
   "profiles": {
     "switch": "Switch profile",

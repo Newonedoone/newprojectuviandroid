@@ -10,7 +10,8 @@
     "connectors": "连接器",
     "skills": "技能",
     "settings": "设置",
-    "history": "历史"
+    "history": "历史",
+    "toggle": "切换导航菜单"
   },
   "profiles": {
     "switch": "切换档案",

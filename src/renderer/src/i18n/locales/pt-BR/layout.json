@@ -10,7 +10,8 @@
     "connectors": "Conectores",
     "skills": "Habilidades",
     "settings": "Configurações",
-    "history": "Histórico"
+    "history": "Histórico",
+    "toggle": "Alternar navegação"
   },
   "profiles": {
     "switch": "Trocar de perfil",

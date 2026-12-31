@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ActionIcon, Box, Flex, Button, Stack, Text, Tooltip } from '@mantine/core';
+import { ActionIcon, Box, Burger, Flex, Button, Stack, Text, Tooltip } from '@mantine/core';
 import { IS_MAC } from '@renderer/lib/platform';
 import classes from './HeaderContent.module.scss';
 import {
@@ -15,7 +15,13 @@ import { openChatWindow } from '@renderer/lib/chat-window-link';
 import logoUrl from '@renderer/assets/images/logo.svg';
 import logoSilhouetteUrl from '@renderer/assets/images/logo-silhouette.svg';
 
-function HeaderContent(): React.JSX.Element {
+function HeaderContent({
+  navigationOpened,
+  onNavigationToggle,
+}: {
+  navigationOpened: boolean;
+  onNavigationToggle: () => void;
+}): React.JSX.Element {
   const { t } = useTranslation('layout');
   const [settingsOpen, setSettingsOpen] = useState(false);
 
@@ -36,6 +42,14 @@ function HeaderContent(): React.JSX.Element {
       pr={IS_MAC ? 'md' : undefined}
       className={IS_MAC ? classes.drag : `${classes.drag} ${classes.winControlsPad}`}
     >
+      <Burger
+        className={classes.noDrag}
+        hiddenFrom="sm"
+        size="sm"
+        opened={navigationOpened}
+        onClick={onNavigationToggle}
+        aria-label={t('nav.toggle')}
+      />
       <Flex align="center" gap="sm" mb={-3}>
         {/* В светлой теме используем значок приложения, в тёмной — силуэт без подложки.
             Переключение CSS-ом по атрибуту схемы (lightHidden/darkHidden) — без мигания
@@ -70,25 +84,29 @@ function HeaderContent(): React.JSX.Element {
       </Flex>
       <Flex gap="sm" align="center" className={classes.noDrag}>
         {/* Отдельное окно текстового чата — зеркало ChatPage. */}
-        <Tooltip label={t('chatWindow.open')}>
-          <ActionIcon
-            size={30}
-            variant="default"
-            color="gray"
-            onClick={openChatWindow}
-            aria-label={t('chatWindow.open')}
-          >
-            <IconMessage size={18} />
-          </ActionIcon>
-        </Tooltip>
+        <Box visibleFrom="sm">
+          <Tooltip label={t('chatWindow.open')}>
+            <ActionIcon
+              size={30}
+              variant="default"
+              color="gray"
+              onClick={openChatWindow}
+              aria-label={t('chatWindow.open')}
+            >
+              <IconMessage size={18} />
+            </ActionIcon>
+          </Tooltip>
+        </Box>
         <Button
           size="xs"
           variant="default"
           color="gray"
           leftSection={<IconSettingsCode size={18} />}
           onClick={() => setSettingsOpen(true)}
+          className={classes.settingsButton}
+          aria-label={t('companion.settingsButton')}
         >
-          {t('companion.settingsButton')}
+          <span className={classes.settingsLabel}>{t('companion.settingsButton')}</span>
         </Button>
         <CompanionSettingsModal opened={settingsOpen} onClose={() => setSettingsOpen(false)} />
 
@@ -100,8 +118,9 @@ function HeaderContent(): React.JSX.Element {
             loading={companionBusy}
             leftSection={<IconPlayerStopFilled size={18} />}
             onClick={() => void stopCompanion()}
+            className={classes.companionButton}
           >
-            {t('companion.stop')}
+            <span className={classes.companionLabel}>{t('companion.stop')}</span>
           </Button>
         ) : (
           <Button
@@ -110,8 +129,9 @@ function HeaderContent(): React.JSX.Element {
             loading={companionBusy}
             leftSection={<IconDeviceDesktopCode size={18} />}
             onClick={() => void startCompanion()}
+            className={classes.companionButton}
           >
-            {t('companion.run')}
+            <span className={classes.companionLabel}>{t('companion.run')}</span>
           </Button>
         )}
       </Flex>
