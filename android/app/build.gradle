@@ -1,0 +1,14 @@
+apply plugin: 'com.android.application'
+
+android {
+  namespace 'ai.uvi.android'
+  compileSdk 35
+
+  defaultConfig {
+    applicationId 'ai.uvi.android'
+    minSdk 24
+    targetSdk 35
+    versionCode 1
+    versionName '1.2.1-android-preview'
+  }
+}

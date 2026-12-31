@@ -31,6 +31,7 @@ import type { ProfilesApi } from './api/profiles';
 // расходятся — правка модуля сразу меняет тип на window.
 declare global {
   interface Window {
+    __UVI_ANDROID__?: boolean;
     electron: ElectronAPI;
     api: unknown;
     electronTheme: ThemeApi;

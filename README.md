@@ -219,22 +219,21 @@ settings, check that values survive a restart and a profile switch.
 | `npm run build:mac:all` | Packages for Intel and Apple Silicon and a shared update file |
 | `npm run build:linux` | AppImage and deb packages |
 
-#### Android APK builder
+#### Android build
 
 The repository includes a reusable
-[Android APK Builder workflow](.github/workflows/android-apk-builder.yml)
-for Android Gradle projects. It uses the GitHub-hosted runner's preinstalled
-Android SDK and redirects Google's Maven repository to the configured Aliyun
-mirror; it does not run `sdkmanager` or download SDK packages. Starting another
-run does not cancel one already in progress. The resulting APK is uploaded as
-the `Android-APK` workflow artifact. The same repository
-policy can be used locally with
-`bash scripts/build-apk.sh <project-dir> [gradle-task]`. A local JDK, Android
-SDK, and Gradle or project wrapper must already be installed.
+[Android APK Builder workflow](.github/workflows/android-apk-builder.yml).
+It packages the shared renderer in an Android WebView and uses the
+GitHub-hosted runner's preinstalled Android SDK. Google's Maven repository is
+redirected to Aliyun; the workflow does not run `sdkmanager` or download SDK
+packages, and starting another run does not cancel one already in progress.
+The APK is uploaded as the `Android-APK` workflow artifact.
 
-This checkout does not yet contain an Android Gradle project or Android
-runtime bridge. The workflow provides APK packaging infrastructure; it does
-not, by itself, port Uvi's Electron services to Android.
+The Android activity and renderer packaging are an initial port foundation.
+Most Electron IPC services still need Android implementations, so this build
+does not yet provide desktop feature parity. The same build can run locally
+with `bash scripts/build-apk.sh`. A local JDK, Android SDK, Node.js 24, and
+Gradle or a project wrapper must already be installed.
 
 Run the type check separately before packaging. Some platform scripts invoke the
 bundler directly.

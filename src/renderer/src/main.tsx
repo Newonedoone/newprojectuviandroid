@@ -34,7 +34,11 @@ const mode = new URLSearchParams(window.location.search).get('mode');
 
 void initUiLanguage().then(() => {
   const formants = DEFAULT_CONFIG.audio.lipSync === 'formants';
-  if ((HAS_ANIMATION_SETTINGS || formants) && (mode === null || mode === 'companion')) {
+  if (
+    !window.__UVI_ANDROID__ &&
+    (HAS_ANIMATION_SETTINGS || formants) &&
+    (mode === null || mode === 'companion')
+  ) {
     initAnimationSettings(mode === 'companion');
     if (mode === null) initAnimationReceiver();
     if (formants) initLipSync(mode === 'companion');

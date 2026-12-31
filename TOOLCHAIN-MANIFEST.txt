@@ -4,7 +4,8 @@ Android APK Builder toolchain
 Workflow runner: GitHub-hosted ubuntu-24.04
 Android SDK: use only SDK components already installed in the runner image
 Java: Temurin 17 by default; workflow also offers 21
-Gradle: project wrapper when present; otherwise Gradle 9.6.0
+Gradle: project wrapper when present; otherwise Gradle 8.14.3
+Node.js: 24.x for the renderer asset build
 Android Maven mirror: https://maven.aliyun.com/repository/google
 Additional Maven repository: Maven Central
 Google-hosted SDK or Maven downloads: prohibited

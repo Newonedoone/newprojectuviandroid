@@ -22,6 +22,10 @@ if [[ ! -f "$project_dir/settings.gradle" && ! -f "$project_dir/settings.gradle.
   exit 2
 fi
 
+if [[ "$project_dir" == "$repo_root/android" ]]; then
+  "$repo_root/scripts/build-android-renderer.sh"
+fi
+
 cd "$project_dir"
 if [[ -f ./gradlew ]]; then
   chmod +x ./gradlew

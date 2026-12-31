@@ -7,6 +7,7 @@ import HeaderContent from '@renderer/components/layout/HeaderContent';
 import PipelineErrorModal from '@renderer/components/PipelineErrorModal';
 import { OnboardingModal } from '@renderer/components/onboarding/OnboardingModal';
 import { initChatWindowHost } from '@renderer/lib/chat-window-link';
+import { IS_ANDROID } from '@renderer/lib/platform';
 
 function AppLayout(): React.JSX.Element {
   const [navigationOpened, navigation] = useDisclosure(false);
@@ -15,6 +16,7 @@ function AppLayout(): React.JSX.Element {
   // состояния + исполнение команд окна. Идемпотентно (guard в самом модуле),
   // подписки живут весь срок окна — AppLayout примонтирован постоянно.
   useEffect(() => {
+    if (IS_ANDROID) return;
     initChatWindowHost();
   }, []);
 
