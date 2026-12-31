@@ -44,7 +44,25 @@ final class AndroidProfileService {
   }
 
   private void ensureDefaultProfile() {
-    if (!readProfiles().isEmpty()) return;
+    JSONArray profiles = readProfiles();
+    if (profiles.length() > 0) {
+      String activeId = preferences.getString(ACTIVE_PROFILE_KEY, null);
+      for (int i = 0; i < profiles.length(); i++) {
+        try {
+          if (profiles.getJSONObject(i).getString("id").equals(activeId)) return;
+        } catch (JSONException error) {
+          throw new IllegalStateException("Stored profile registry is invalid", error);
+        }
+      }
+      try {
+        preferences.edit()
+            .putString(ACTIVE_PROFILE_KEY, profiles.getJSONObject(0).getString("id"))
+            .apply();
+      } catch (JSONException error) {
+        throw new IllegalStateException("Stored profile registry is invalid", error);
+      }
+      return;
+    }
     JSONObject profile = new JSONObject();
     try {
       profile.put("id", UUID.randomUUID().toString());
