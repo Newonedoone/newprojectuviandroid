@@ -8,7 +8,6 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
-import java.time.Instant;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Comparator;
@@ -91,7 +90,7 @@ final class AndroidSessionService {
     validateMessage(message);
     File dir = sessionsDirectory();
     if (!dir.exists() && !dir.mkdirs()) throw new IOException("Could not create session storage");
-    String now = Instant.now().toString();
+    String now = AndroidDateTime.nowIso();
     JSONObject record = new JSONObject(message.toString()).put("ts", now);
     appendJsonLine(logFile(id), record);
 
@@ -136,7 +135,7 @@ final class AndroidSessionService {
     if (summary.has("model") && !(summary.get("model") instanceof String)) {
       throw new IllegalArgumentException("model must be a string");
     }
-    JSONObject record = new JSONObject(summary.toString()).put("type", "summary").put("ts", Instant.now().toString());
+    JSONObject record = new JSONObject(summary.toString()).put("type", "summary").put("ts", AndroidDateTime.nowIso());
     File dir = sessionsDirectory();
     if (!dir.exists() && !dir.mkdirs()) throw new IOException("Could not create session storage");
     appendJsonLine(logFile(id), record);

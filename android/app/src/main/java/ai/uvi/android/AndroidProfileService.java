@@ -1,7 +1,6 @@
 package ai.uvi.android;
 
 import android.content.SharedPreferences;
-import java.time.Instant;
 import java.util.Locale;
 import java.util.UUID;
 import org.json.JSONArray;
@@ -50,7 +49,7 @@ final class AndroidProfileService {
     try {
       profile.put("id", UUID.randomUUID().toString());
       profile.put("name", "Uvi");
-      profile.put("createdAt", Instant.now().toString());
+      profile.put("createdAt", AndroidDateTime.nowIso());
       JSONArray profiles = new JSONArray().put(profile);
       preferences.edit()
           .putString(PROFILES_KEY, profiles.toString())
@@ -117,7 +116,7 @@ final class AndroidProfileService {
     profiles.put(new JSONObject()
         .put("id", id)
         .put("name", clean)
-        .put("createdAt", Instant.now().toString()));
+        .put("createdAt", AndroidDateTime.nowIso()));
     editor.putString(PROFILES_KEY, profiles.toString()).apply();
     return summaries();
   }
